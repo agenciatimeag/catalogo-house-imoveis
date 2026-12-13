@@ -1,0 +1,37 @@
+name: Atualizar catálogo de imóveis
+
+on:
+  schedule:
+    - cron: "0 9 * * *"   # todo dia às 06:00 (horário de Brasília)
+  workflow_dispatch:       # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalogo
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Varrer o site
+        run: |
+          python3 varredura.py
+          touch docs/.nojekyll
+
+      - name: Salvar a lista nova
+        run: |
+          git config user.name "catalogo-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Catálogo atualizado em $(date -u +'%Y-%m-%d')"
+          git push
