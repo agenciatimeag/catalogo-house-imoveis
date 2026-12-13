@@ -3,7 +3,9 @@
 
 Saídas (pasta docs/, publicada pelo GitHub Pages):
   imoveis.md    lista completa em Markdown
-  index.html    mesma lista em HTML simples (o que o Lemify vai raspar)
+  index.html    catálogo completo, com dados estruturados schema.org (o que o Lemify lê)
+  imovel/*.html uma página por imóvel, no mesmo formato do site da House
+  sitemap.xml   lista de todas as páginas
   estado.json   estado do dia, usado para comparar com o dia seguinte
 
 Uso:
@@ -117,11 +119,12 @@ def varrer(limite_paginas=0):
         pagina = 1
         while True:
             h = baixar(f"{BASE}{caminho}?pagina={pagina}")
-            achados = [i for i in ler_pagina(h, finalidade) if i["id"] not in todos]
+            # o mesmo imóvel pode estar à venda e para alugar: a chave inclui a finalidade
+            achados = [i for i in ler_pagina(h, finalidade) if f"{finalidade}-{i['id']}" not in todos]
             if not achados:
                 break
             for i in achados:
-                todos[i["id"]] = i
+                todos[f"{finalidade}-{i['id']}"] = i
             print(f"  {finalidade}, página {pagina}: +{len(achados)} (total {len(todos)})", flush=True)
             if limite_paginas and pagina >= limite_paginas:
                 break
@@ -138,7 +141,10 @@ def reais(v):
 
 
 def comparar(antes, agora):
-    a, b = antes.get("imoveis", {}), agora
+    # estados antigos usavam só o código como chave
+    a = {(k if "-" in k else f"{v['finalidade']}-{k}"): v for k, v in antes.get("imoveis", {}).items()}
+    antes["imoveis"] = a
+    b = agora
     novos = [i for i in b if i not in a]
     saiu = [i for i in a if i not in b]
     preco = [(i, a[i]["preco"], b[i]["preco"]) for i in b if i in a and a[i].get("preco") != b[i].get("preco")]
@@ -245,6 +251,122 @@ def md_para_html(md):
             "</head><body>\n" + "\n".join(out) + "\n</body></html>\n")
 
 
+PUBLICO = "https://agenciatimeag.github.io/catalogo-house-imoveis"
+CSS = ("body{font-family:system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#222}"
+       "img{max-width:100%;height:auto;border-radius:6px}article{border-top:1px solid #ddd;padding:1.5rem 0}"
+       "dl{display:grid;grid-template-columns:max-content 1fr;gap:.2rem 1rem}dt{font-weight:600}")
+
+
+def produto_ld(im, url_pagina):
+    """Dados estruturados no mesmo formato que o site da House usa (schema.org Product)."""
+    tipo = {"Apartamento": "Apartment", "Casa": "House", "Casa de Condomínio": "House",
+            "Cobertura": "Apartment", "Cobertura Duplex": "Apartment", "Kitnet": "Apartment"}.get(im["tipo"], "Place")
+    d = {
+        "@context": "https://schema.org",
+        "@type": ["Product", tipo],
+        "@id": url_pagina,
+        "sku": im["id"],
+        "name": im["titulo"],
+        "category": f"{im['tipo']} para {im['finalidade'].lower()}",
+        "image": im["foto"],
+        "description": im["descricao"],
+        "url": url_pagina,
+        "offers": {
+            "@type": "Offer",
+            "priceCurrency": "BRL",
+            "price": im["preco"],
+            "availability": "https://schema.org/InStock",
+            "url": im["link"],
+        },
+        "address": {"@type": "PostalAddress", "addressLocality": "Guarapari", "addressRegion": "ES",
+                    "addressCountry": "BR", "streetAddress": f"{im['bairro']}, Guarapari-ES"},
+    }
+    if im.get("quartos"):
+        d["numberOfBedrooms"] = im["quartos"]
+    if im.get("banheiros"):
+        d["numberOfBathroomsTotal"] = im["banheiros"]
+    if im.get("area_m2"):
+        d["floorSize"] = {"@type": "QuantitativeValue", "value": im["area_m2"], "unitCode": "MTK"}
+    return d
+
+
+def ficha(im):
+    e = html.escape
+    linhas = [("Código", im["id"]), ("Finalidade", im["finalidade"]), ("Tipo", im["tipo"]),
+              ("Bairro", f"{im['bairro']}, {im['cidade']}"), ("Preço", im.get("preco_texto") or reais(im["preco"]))]
+    for rot, ch, suf in (("Quartos", "quartos", ""), ("Banheiros", "banheiros", ""), ("Vagas", "vagas", ""), ("Área", "area_m2", " m²")):
+        if im.get(ch):
+            linhas.append((rot, f"{im[ch]}{suf}"))
+    if im.get("selo"):
+        linhas.append(("Destaque", im["selo"]))
+    return "<dl>" + "".join(f"<dt>{e(a)}</dt><dd>{e(str(b))}</dd>" for a, b in linhas) + "</dl>"
+
+
+def pagina(titulo, descricao, imagem, url, corpo, ld, extra_head=""):
+    e = html.escape
+    return (
+        "<!DOCTYPE html>\n<html lang=\"pt-BR\"><head><meta charset=\"utf-8\">"
+        f"<title>{e(titulo)}</title>"
+        "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+        f"<meta name=\"description\" content=\"{e(descricao)}\">"
+        f"<link rel=\"canonical\" href=\"{e(url)}\">"
+        f"<meta property=\"og:type\" content=\"product\"><meta property=\"og:locale\" content=\"pt_BR\">"
+        f"<meta property=\"og:title\" content=\"{e(titulo)}\"><meta property=\"og:description\" content=\"{e(descricao)}\">"
+        f"<meta property=\"og:image\" content=\"{e(imagem)}\"><meta property=\"og:url\" content=\"{e(url)}\">"
+        f"{extra_head}"
+        f"<style>{CSS}</style>"
+        "<script type=\"application/ld+json\">" + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+        "</head><body>\n" + corpo + "\n</body></html>\n"
+    )
+
+
+def gerar_site(imoveis, data, md):
+    e = html.escape
+    pasta = SAIDA / "imovel"
+    if pasta.exists():
+        for f in pasta.glob("*.html"):
+            f.unlink()
+    pasta.mkdir(parents=True, exist_ok=True)
+    ordem = sorted(imoveis.items(), key=lambda kv: (kv[1]["finalidade"], kv[1]["tipo"], kv[1]["bairro"], kv[1]["preco"] or 0))
+    cards, itens_ld, urls = [], [], [f"{PUBLICO}/"]
+    for pos, (chave, im) in enumerate(ordem, 1):
+        url = f"{PUBLICO}/imovel/{chave}.html"
+        urls.append(url)
+        ld = produto_ld(im, url)
+        itens_ld.append({"@type": "ListItem", "position": pos, "url": url, "item": ld})
+        preco = im.get("preco_texto") or reais(im["preco"])
+        corpo = (f"<p><a href=\"{PUBLICO}/\">← Catálogo completo</a></p>"
+                 f"<h1>{e(im['titulo'])}</h1><p><strong>{e(preco)}</strong> · {e(im['bairro'])}, {e(im['cidade'])}</p>"
+                 f"<img src=\"{e(im['foto'])}\" alt=\"{e(im['titulo'])}\" width=\"720\">{ficha(im)}"
+                 f"<h2>Descrição</h2><p>{e(im['descricao'] or 'Sem descrição.')}</p>"
+                 f"<p>Ver no site da House: <a href=\"{e(im['link'])}\">{e(im['link'])}</a></p>")
+        desc = f"{im['titulo']} em {im['bairro']}, Guarapari/ES. {preco}. " + (im["descricao"] or "")[:200]
+        extra = (f"<meta property=\"product:price:amount\" content=\"{im['preco'] or ''}\">"
+                 "<meta property=\"product:price:currency\" content=\"BRL\">")
+        (pasta / f"{chave}.html").write_text(pagina(f"{im['titulo']} | {preco}", desc, im["foto"], url, corpo, ld, extra), encoding="utf-8")
+        cards.append(
+            f"<article id=\"{chave}\"><h2><a href=\"imovel/{chave}.html\">{e(im['titulo'])}</a></h2>"
+            f"<p><strong>{e(preco)}</strong> · {e(im['bairro'])}, {e(im['cidade'])}</p>"
+            f"<img src=\"{e(im['foto'])}\" alt=\"{e(im['titulo'])}\" width=\"480\" loading=\"lazy\">{ficha(im)}"
+            f"<p>{e(im['descricao'] or '')}</p>"
+            f"<p>Link: <a href=\"{e(im['link'])}\">{e(im['link'])}</a></p></article>")
+    venda = sum(1 for i in imoveis.values() if i["finalidade"] == "Venda")
+    titulo = "Catálogo de imóveis da House Imobiliária (Guarapari/ES)"
+    resumo = f"Atualizado em {data}. {len(imoveis)} imóveis disponíveis: {venda} à venda e {len(imoveis) - venda} para alugar."
+    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": titulo, "description": resumo,
+          "numberOfItems": len(itens_ld), "itemListElement": itens_ld}
+    mudancas = md.split("## O que mudou desde a última atualização", 1)[1].split("\n---", 1)[0] if "## O que mudou" in md else ""
+    corpo = (f"<h1>{e(titulo)}</h1><p>{e(resumo)}</p>"
+             "<h2>O que mudou desde a última atualização</h2><pre style=\"white-space:pre-wrap\">"
+             f"{e(mudancas.strip())}</pre>" + "\n".join(cards))
+    primeira = ordem[0][1]["foto"] if ordem else ""
+    (SAIDA / "index.html").write_text(pagina(titulo, resumo, primeira, f"{PUBLICO}/", corpo, ld), encoding="utf-8")
+    (SAIDA / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+    (SAIDA / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {PUBLICO}/sitemap.xml\n", encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--paginas", type=int, default=0, help="limita páginas por finalidade (teste)")
@@ -278,7 +400,7 @@ def main():
     agora = dt.datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%d/%m/%Y às %H:%M")
     md = gerar_md(imoveis, agora, novos, saiu, preco, antes)
     (SAIDA / "imoveis.md").write_text(md, encoding="utf-8")
-    (SAIDA / "index.html").write_text(md_para_html(md), encoding="utf-8")
+    gerar_site(imoveis, agora, md)
     if not teste:
         arquivo_estado.write_text(json.dumps({"data": agora, "imoveis": imoveis}, ensure_ascii=False), encoding="utf-8")
     print(f"Pronto: {len(imoveis)} imóveis | novos {len(novos)} | saíram {len(saiu)} | preço mudou {len(preco)}", flush=True)
