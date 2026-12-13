@@ -3,8 +3,8 @@
 
 Saídas (pasta docs/, publicada pelo GitHub Pages):
   imoveis.md    lista completa em Markdown
-  index.html    catálogo completo, com dados estruturados schema.org (o que o Lemify lê)
-  imovel/*.html uma página por imóvel, no mesmo formato do site da House
+  index.html    página inicial curta com links para as partes (o link que vai no Lemify)
+  parte/NN.html o catálogo dividido em partes de até ~42 mil caracteres (limite de leitura do Lemify)
   sitemap.xml   lista de todas as páginas
   estado.json   estado do dia, usado para comparar com o dia seguinte
 
@@ -252,119 +252,111 @@ def md_para_html(md):
 
 
 PUBLICO = "https://agenciatimeag.github.io/catalogo-house-imoveis"
+LIMITE_TEXTO = 42000   # o Lemify lê ~50 mil caracteres por página; fica uma folga
 CSS = ("body{font-family:system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#222}"
-       "img{max-width:100%;height:auto;border-radius:6px}article{border-top:1px solid #ddd;padding:1.5rem 0}"
-       "dl{display:grid;grid-template-columns:max-content 1fr;gap:.2rem 1rem}dt{font-weight:600}")
+       "article{border-top:1px solid #ddd;padding:1rem 0}h2{font-size:1.1rem;margin:.2rem 0}")
 
 
-def produto_ld(im, url_pagina):
-    """Dados estruturados no mesmo formato que o site da House usa (schema.org Product)."""
-    tipo = {"Apartamento": "Apartment", "Casa": "House", "Casa de Condomínio": "House",
-            "Cobertura": "Apartment", "Cobertura Duplex": "Apartment", "Kitnet": "Apartment"}.get(im["tipo"], "Place")
-    d = {
-        "@context": "https://schema.org",
-        "@type": ["Product", tipo],
-        "@id": url_pagina,
-        "sku": im["id"],
-        "name": im["titulo"],
-        "category": f"{im['tipo']} para {im['finalidade'].lower()}",
-        "image": im["foto"],
-        "description": im["descricao"],
-        "url": url_pagina,
-        "offers": {
-            "@type": "Offer",
-            "priceCurrency": "BRL",
-            "price": im["preco"],
-            "availability": "https://schema.org/InStock",
-            "url": im["link"],
-        },
-        "address": {"@type": "PostalAddress", "addressLocality": "Guarapari", "addressRegion": "ES",
-                    "addressCountry": "BR", "streetAddress": f"{im['bairro']}, Guarapari-ES"},
-    }
-    if im.get("quartos"):
-        d["numberOfBedrooms"] = im["quartos"]
-    if im.get("banheiros"):
-        d["numberOfBathroomsTotal"] = im["banheiros"]
-    if im.get("area_m2"):
-        d["floorSize"] = {"@type": "QuantitativeValue", "value": im["area_m2"], "unitCode": "MTK"}
-    return d
-
-
-def ficha(im):
-    e = html.escape
-    linhas = [("Código", im["id"]), ("Finalidade", im["finalidade"]), ("Tipo", im["tipo"]),
-              ("Bairro", f"{im['bairro']}, {im['cidade']}"), ("Preço", im.get("preco_texto") or reais(im["preco"]))]
-    for rot, ch, suf in (("Quartos", "quartos", ""), ("Banheiros", "banheiros", ""), ("Vagas", "vagas", ""), ("Área", "area_m2", " m²")):
+def bloco_texto(im):
+    """Texto completo de um imóvel. Tudo junto, para cada trecho lido pela IA trazer código, preço e link."""
+    preco = im.get("preco_texto") or reais(im["preco"])
+    fin = "à venda" if im["finalidade"] == "Venda" else "para alugar"
+    dados = [f"Código {im['id']}", f"{im['tipo']} {fin}", f"Bairro {im['bairro']}, Guarapari/ES", f"Preço {preco}"]
+    for rot, ch, suf in (("quartos", "quartos", ""), ("banheiros", "banheiros", ""), ("vagas", "vagas", ""), ("área", "area_m2", " m²")):
         if im.get(ch):
-            linhas.append((rot, f"{im[ch]}{suf}"))
+            dados.append(f"{im[ch]}{suf} {rot}" if rot != "área" else f"Área {im[ch]}{suf}")
     if im.get("selo"):
-        linhas.append(("Destaque", im["selo"]))
-    return "<dl>" + "".join(f"<dt>{e(a)}</dt><dd>{e(str(b))}</dd>" for a, b in linhas) + "</dl>"
+        dados.append(f"Destaque: {im['selo']}")
+    return {
+        "titulo": f"{im['titulo']} — {im['bairro']} — {preco}",
+        "dados": ". ".join(dados) + ".",
+        "descricao": im["descricao"] or "Sem descrição.",
+        "foto": im["foto"],
+        "link": im["link"],
+    }
 
 
-def pagina(titulo, descricao, imagem, url, corpo, ld, extra_head=""):
+def tamanho(b):
+    return sum(len(v) for v in b.values()) + 40
+
+
+def pagina(titulo, corpo, descricao=""):
     e = html.escape
-    return (
-        "<!DOCTYPE html>\n<html lang=\"pt-BR\"><head><meta charset=\"utf-8\">"
-        f"<title>{e(titulo)}</title>"
-        "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
-        f"<meta name=\"description\" content=\"{e(descricao)}\">"
-        f"<link rel=\"canonical\" href=\"{e(url)}\">"
-        f"<meta property=\"og:type\" content=\"product\"><meta property=\"og:locale\" content=\"pt_BR\">"
-        f"<meta property=\"og:title\" content=\"{e(titulo)}\"><meta property=\"og:description\" content=\"{e(descricao)}\">"
-        f"<meta property=\"og:image\" content=\"{e(imagem)}\"><meta property=\"og:url\" content=\"{e(url)}\">"
-        f"{extra_head}"
-        f"<style>{CSS}</style>"
-        "<script type=\"application/ld+json\">" + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
-        "</head><body>\n" + corpo + "\n</body></html>\n"
-    )
+    return ("<!DOCTYPE html>\n<html lang=\"pt-BR\"><head><meta charset=\"utf-8\">"
+            f"<title>{e(titulo)}</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+            f"<meta name=\"description\" content=\"{e(descricao or titulo)}\"><style>{CSS}</style>"
+            "</head><body>\n" + corpo + "\n</body></html>\n")
+
+
+def artigo(b):
+    e = html.escape
+    return (f"<article><h2>{e(b['titulo'])}</h2><p>{e(b['dados'])}</p><p>{e(b['descricao'])}</p>"
+            f"<p>Foto: <a href=\"{e(b['foto'])}\">{e(b['foto'])}</a><br>"
+            f"Link do imóvel: <a href=\"{e(b['link'])}\">{e(b['link'])}</a></p></article>")
+
+
+def nome_grupo(itens):
+    tipos = list(dict.fromkeys(f"{i['tipo']} {'à venda' if i['finalidade'] == 'Venda' else 'para alugar'}" for i in itens))
+    bairros = sorted({i["bairro"] for i in itens})
+    t = ", ".join(tipos[:3]) + (" e outros" if len(tipos) > 3 else "")
+    bb = ", ".join(bairros[:4]) + (f" e mais {len(bairros) - 4} bairros" if len(bairros) > 4 else "")
+    return f"{t} ({bb})"
 
 
 def gerar_site(imoveis, data, md):
     e = html.escape
-    pasta = SAIDA / "imovel"
-    if pasta.exists():
-        for f in pasta.glob("*.html"):
-            f.unlink()
+    for velho in ("imovel", "parte"):
+        pasta = SAIDA / velho
+        if pasta.exists():
+            for f in pasta.glob("*.html"):
+                f.unlink()
+            pasta.rmdir()
+    pasta = SAIDA / "parte"
     pasta.mkdir(parents=True, exist_ok=True)
-    ordem = sorted(imoveis.items(), key=lambda kv: (kv[1]["finalidade"], kv[1]["tipo"], kv[1]["bairro"], kv[1]["preco"] or 0))
-    cards, itens_ld, urls = [], [], [f"{PUBLICO}/"]
-    for pos, (chave, im) in enumerate(ordem, 1):
-        url = f"{PUBLICO}/imovel/{chave}.html"
-        urls.append(url)
-        ld = produto_ld(im, url)
-        itens_ld.append({"@type": "ListItem", "position": pos, "url": url, "item": ld})
-        preco = im.get("preco_texto") or reais(im["preco"])
-        corpo = (f"<p><a href=\"{PUBLICO}/\">← Catálogo completo</a></p>"
-                 f"<h1>{e(im['titulo'])}</h1><p><strong>{e(preco)}</strong> · {e(im['bairro'])}, {e(im['cidade'])}</p>"
-                 f"<img src=\"{e(im['foto'])}\" alt=\"{e(im['titulo'])}\" width=\"720\">{ficha(im)}"
-                 f"<h2>Descrição</h2><p>{e(im['descricao'] or 'Sem descrição.')}</p>"
-                 f"<p>Ver no site da House: <a href=\"{e(im['link'])}\">{e(im['link'])}</a></p>")
-        desc = f"{im['titulo']} em {im['bairro']}, Guarapari/ES. {preco}. " + (im["descricao"] or "")[:200]
-        extra = (f"<meta property=\"product:price:amount\" content=\"{im['preco'] or ''}\">"
-                 "<meta property=\"product:price:currency\" content=\"BRL\">")
-        (pasta / f"{chave}.html").write_text(pagina(f"{im['titulo']} | {preco}", desc, im["foto"], url, corpo, ld, extra), encoding="utf-8")
-        cards.append(
-            f"<article id=\"{chave}\"><h2><a href=\"imovel/{chave}.html\">{e(im['titulo'])}</a></h2>"
-            f"<p><strong>{e(preco)}</strong> · {e(im['bairro'])}, {e(im['cidade'])}</p>"
-            f"<img src=\"{e(im['foto'])}\" alt=\"{e(im['titulo'])}\" width=\"480\" loading=\"lazy\">{ficha(im)}"
-            f"<p>{e(im['descricao'] or '')}</p>"
-            f"<p>Link: <a href=\"{e(im['link'])}\">{e(im['link'])}</a></p></article>")
+
+    ordem = sorted(imoveis.values(), key=lambda x: (x["finalidade"], x["tipo"], x["bairro"], x["preco"] or 0))
+    grupos, atual, soma = [], [], 0
+    for im in ordem:
+        b = bloco_texto(im)
+        if atual and soma + tamanho(b) > LIMITE_TEXTO:
+            grupos.append(atual)
+            atual, soma = [], 0
+        atual.append((im, b))
+        soma += tamanho(b)
+    if atual:
+        grupos.append(atual)
+
+    links = []
+    for n, g in enumerate(grupos, 1):
+        nome = nome_grupo([im for im, _ in g])
+        arq = f"parte/{n:02d}.html"
+        titulo = f"Imóveis da House Imobiliária — parte {n} de {len(grupos)}: {nome}"
+        corpo = (f"<h1>{e(titulo)}</h1><p>Catálogo atualizado em {e(data)}. {len(g)} imóveis nesta parte.</p>"
+                 + "\n".join(artigo(b) for _, b in g))
+        (SAIDA / arq).write_text(pagina(titulo, corpo), encoding="utf-8")
+        links.append(f"<li><a href=\"{arq}\">Parte {n}: {e(nome)}</a> ({len(g)} imóveis)</li>")
+
     venda = sum(1 for i in imoveis.values() if i["finalidade"] == "Venda")
     titulo = "Catálogo de imóveis da House Imobiliária (Guarapari/ES)"
-    resumo = f"Atualizado em {data}. {len(imoveis)} imóveis disponíveis: {venda} à venda e {len(imoveis) - venda} para alugar."
-    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": titulo, "description": resumo,
-          "numberOfItems": len(itens_ld), "itemListElement": itens_ld}
-    mudancas = md.split("## O que mudou desde a última atualização", 1)[1].split("\n---", 1)[0] if "## O que mudou" in md else ""
+    resumo = (f"Atualizado em {data}. {len(imoveis)} imóveis disponíveis: {venda} à venda e "
+              f"{len(imoveis) - venda} para alugar. A lista completa está dividida nas partes abaixo; "
+              "cada imóvel traz código, tipo, bairro, preço, quartos, banheiros, vagas, área, descrição, foto e link.")
+    mud = md.split("## O que mudou desde a última atualização", 1)[1].split("\n---", 1)[0].strip() if "## O que mudou" in md else ""
+    mud_linhas = mud.splitlines()
+    if len(mud_linhas) > 60:
+        mud_linhas = mud_linhas[:60] + [f"(e mais {len(mud.splitlines()) - 60} linhas)"]
     corpo = (f"<h1>{e(titulo)}</h1><p>{e(resumo)}</p>"
-             "<h2>O que mudou desde a última atualização</h2><pre style=\"white-space:pre-wrap\">"
-             f"{e(mudancas.strip())}</pre>" + "\n".join(cards))
-    primeira = ordem[0][1]["foto"] if ordem else ""
-    (SAIDA / "index.html").write_text(pagina(titulo, resumo, primeira, f"{PUBLICO}/", corpo, ld), encoding="utf-8")
+             f"<h2>Partes do catálogo</h2><ul>{''.join(links)}</ul>"
+             "<h2>O que mudou desde a última atualização</h2>"
+             + "".join(f"<p>{e(l.lstrip('- '))}</p>" for l in mud_linhas if l.strip()))
+    (SAIDA / "index.html").write_text(pagina(titulo, corpo, resumo), encoding="utf-8")
     (SAIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+        + f"<url><loc>{PUBLICO}/</loc></url>\n"
+        + "".join(f"<url><loc>{PUBLICO}/parte/{n:02d}.html</loc></url>\n" for n in range(1, len(grupos) + 1))
+        + "</urlset>\n", encoding="utf-8")
     (SAIDA / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {PUBLICO}/sitemap.xml\n", encoding="utf-8")
+    return len(grupos)
 
 
 def main():
