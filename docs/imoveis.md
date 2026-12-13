@@ -1,11 +1,11 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 13/12/2026 às 13:07. Total de imóveis disponíveis: 926.
-Venda: 914. Aluguel: 12.
+Atualizado em 13/12/2026 às 13:21. Total de imóveis disponíveis: 944.
+Venda: 914. Aluguel: 30.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 0
+- Novos imóveis: 18
 - Saíram do site (vendidos, alugados ou retirados): 0
 - Mudaram de preço: 0
 
@@ -75,6 +75,28 @@ Apartamento composto por 3 quartos, sendo 2 suítes, sala de estar e jantar, coz
 
 ---
 
+## Apartamento para Alugar com 2 quartos, 68m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17295255251504766/tr8nseo2yja1ntjintuwnwux_md.jpg)
+
+- **Código:** 9603
+- **Finalidade:** Aluguel
+- **Tipo:** Apartamento
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 3.500
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Vagas:** 1
+- **Área:** 68 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-2-quartos-centro-guarapari-es-68m2-id-9603
+
+**Descrição:**
+
+Apartamento novo dois quartos, suite, mobiliado, lazer completo, centro de Guarapari Se você busca morar em um condomínio com lazer completo e segurança 24 horas, essa é uma excelente oportunidade! Estrategicamente localizado, no Centro da cidade e penas pequenos passos de distância da Praia mais linda da cidade, Praia das Castnaheiras. Ideal para quem deseja investir em temporada. Para quem deseja morar, além de contar com fácil acesso a escolas, mercados e serviços para o seu dia a dia. O apartamento se divide em sala com varanda, dois quartos com varanda, sendo uma suíte com e blindex, banheiro social, cozinha com armário e área de serviço separada. O condomínio oferece piscina com hidromassagem, sauna, sala de jogos, brinquedoteca, espaço gourmet, garantindo momentos de lazer para toda a família.
+
+---
+
 ## Apartamento para Alugar com 3 quartos, 113m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17302766765700237/oh3jn882yja1nzawzdq4mjvm_md.jpg)
@@ -94,6 +116,28 @@ Apartamento composto por 3 quartos, sendo 2 suítes, sala de estar e jantar, coz
 **Descrição:**
 
 Apartamento para locação anual no Centro de Guarapari, com excelente localização Amplo apartamento com 113m² de área privativa, totalmente mobiliado, ideal para quem busca conforto, praticidade e a conveniência de entrar e morar. O imóvel conta com 3 quartos, sendo 1 suíte, além de uma planta bem distribuída que valoriza a ventilação e a iluminação natural. A sala é espaçosa e integrada à varanda com sol da manhã, criando um ambiente acolhedor e funcional. Localizado a apenas uma rua da praia, em uma das regiões mais valorizadas de Guarapari, o apartamento oferece fácil acesso a comércios, serviços, restaurantes e conveniências do dia a dia. A cozinha é ampla, equipada, com área de serviço separada e dependência completa (quarto de empregada), garantindo mais praticidade e organização. Diferenciais do imóvel: - 113m² de área privativa - Totalmente mobiliado - 3 quartos (1 suíte) - Ampla varanda com sol da manhã - Cozinha espaçosa e equipada - Área de serviço independente + dependência - Excelente ventilação e iluminação natural Agende sua visita e venha conhecer esse excelente imóvel pronto para morar. Critérios para locação: - Análise cadastral - Seguro fiança
+
+---
+
+## Apartamento para Alugar com 3 quartos, 105m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17296567020120967/bqghyk42yja1ntdkntzjzwfm_md.jpg)
+
+- **Código:** 9724
+- **Finalidade:** Aluguel
+- **Tipo:** Apartamento
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 4.500
+- **Quartos:** 3
+- **Banheiros:** 2
+- **Vagas:** 2
+- **Área:** 105 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-3-quartos-centro-guarapari-es-105m2-id-9724
+
+**Descrição:**
+
+Que belíssimo imóvel temos aqui!!! Do tipo que encanta as pessoas mais exigentes! Quer espaço? Temos aqui... Quer um prédio novo, com lazer imersivo na cobertura? Temos também! A localização é importante pra você? Aqui vc está a poucos passos da Praia na Avenida principal do Centro da Cidade de Guarapari! Ou seja, a localização despensa qualquer tipo de comentário! Estamos falando de um prédio novo (entregue em 2017), moderno, clean, espaçoso, com excelente localização e com algumas modificações na planta original que entregam muito além do que se espera! É um imóvel sem defeito! Capaz de agradar clientes exigentes e de bom gosto! Tipo você! O imóvel já tem um mobiliário capaz de atender sua demanda, já passou por uma modificação gerando ainda mais versatilidade ao apartamento! E tudo isso com um valor por metro quadrado justo e acessível a uma negociação! Vamos conferir de perto essa opção aqui no Centro de Guarapari? Que tal chamar as Praias da Região de seu quintal particular? Não perde tempo não, agende sua visita e venha se encantar por esse imóvel!
 
 ---
 
@@ -137,6 +181,28 @@ Amplo e arejado apartamento com 3 quartos, sendo 1 suíte, em excelente localiza
 **Descrição:**
 
 Este incrível imóvel beira-mar é a escolha perfeita para quem busca conforto, exclusividade e uma vista deslumbrante todos os dias. Localizado na charmosa Praia da Fonte, em Guarapari, o apartamento oferece uma experiência única de moradia, unindo sofisticação e o privilégio de estar a poucos passos do mar. Com três quartos bem distribuídos, sendo um deles uma confortável suíte, o imóvel foi pensado para proporcionar praticidade e bem-estar aos moradores. Os ambientes são amplos, arejados e recebem excelente iluminação natural, valorizando ainda mais cada detalhe do espaço. Um dos grandes destaques são as duas varandas com vista frontal para o mar, que proporcionam uma vista panorâmica espetacular da orla. Perfeitas para momentos de descanso, contemplação ou para receber amigos e familiares, essas varandas transformam o dia a dia em uma verdadeira experiência de lazer. A localização é privilegiada, em uma das regiões mais desejadas de Guarapari, com fácil acesso a comércios, restaurantes e serviços, sem abrir mão da tranquilidade e do charme de uma praia mais reservada. Disponível para aluguel anual, este imóvel é ideal tanto para quem deseja morar com qualidade de vida quanto para quem busca um refúgio sofisticado à beira-mar. Viva o melhor que o litoral capixaba pode oferecer, com conforto, segurança e uma vista inesquecível todos os dias.
+
+---
+
+## Apartamento para Alugar com 5 quartos, 288m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305957246739149/jz7y2yja1n2m4ndriyzni_md.jpg)
+
+- **Código:** 10592
+- **Finalidade:** Aluguel
+- **Tipo:** Apartamento
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 5.000
+- **Quartos:** 5
+- **Banheiros:** 6
+- **Vagas:** 2
+- **Área:** 288 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-5-quartos-centro-guarapari-es-288m2-id-10592
+
+**Descrição:**
+
+5 suítes, terraço com hidromassagem e liberdade para criar um ambiente do seu jeito! Já imaginou morar em uma cobertura espaçosa, com ambientes amplos, área externa privativa e a possibilidade de personalizar cada detalhe de acordo com seu estilo? A Cobertura é uma oportunidade para quem procura espaço, conforto e potencial para criar um imóvel verdadeiramente exclusivo. - UM PROJETO QUE SURPREENDE EM CADA AMBIENTE - Área íntima com 5 suítes 1 suíte master; 4 suítes canadenses; Uma configuração que favorece o conforto da família e a acomodação de convidados. - Sala ampla e pé-direito alto Um ambiente que impressiona pela amplitude e oferece inúmeras possibilidades de decoração. A escada de design curvo acrescenta personalidade ao espaço, criando um visual marcante para a composição da sala. - Cozinha com mobiliário fixo A cozinha já conta com móveis fixos, oferecendo uma base para você complementar o ambiente conforme suas preferências. - Terraço para aproveitar bons momentos Imagine desfrutar de momentos de descanso na hidromassagem, receber amigos para um encontro especial ou criar um espaço de convivência ao ar livre. O terraço conta com hidromassagem instalada, bancada em granito com cuba e áreas livres para você planejar ambientes com móveis externos, plantas e iluminação decorativa. - O GRANDE DIFERENCIAL: VOCÊ DECIDE COMO QUER MORAR! A cobertura está praticamente vazia, permanecendo apenas os móveis fixos da cozinha e uma mesa na sala de estar. Isso significa mais liberdade para escolher seus móveis, definir seu estilo de decoração e transformar cada ambiente de acordo com seus planos. Você não precisa adaptar seu gosto a uma decoração pronta. Aqui, pode começar com uma tela em branco e criar um projeto que tenha a sua identidade. A Cobertura é para quem procura mais do que um imóvel: procura espaço para viver, receber, relaxar e realizar novos projetos.
 
 ---
 
@@ -184,6 +250,115 @@ Amplo apartamento na avenida praiana, próximo ao mar, todo reformado com três 
 
 ---
 
+## Apartamento para Alugar com 4 quartos, 130m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17299797561754699/jouxcw2yja1njq3ndhmnjvl_md.jpg)
+
+- **Código:** 10038
+- **Finalidade:** Aluguel
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 3.500
+- **Quartos:** 4
+- **Banheiros:** 3
+- **Vagas:** 1
+- **Área:** 130 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-4-quartos-praia-do-morro-guarapari-es-130m2-id-10038
+
+**Descrição:**
+
+Apto três quartos + reversível, vaga marcada, elevador, frente rua na Praiana, Praia do morro Apartamento confortável, com planta bem distribuída. A área social conta com sala para dois ambientes integrada à varanda, oferecendo boa iluminação e ventilação, além de cozinha funcional com área de serviço e banheiro social. Na parte íntima, são três quartos, sendo suíte com varanda privativa, atendendo bem famílias ou quem busca mais espaço no dia a dia. O imóvel dispõe ainda de uma vaga de garagem marcada que cabem dois carros de pequeno porte e um box, trazendo mais praticidade e segurança. Localizado na Avenida Praiana, o apto é frente para rua e a poucos passos da orla da Praia do Morro. Além de contar com comércio e serviços que facilitam a rotina, mantendo boa mobilidade para outras regiões da cidade. Agende sua visita.
+
+---
+
+## Apartamento para Alugar com 3 quartos, 130m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17285099267896087/swhxnoi2yja1mmiwytrmzwi0_md.jpg)
+
+- **Código:** 8670
+- **Finalidade:** Aluguel
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 3.600
+- **Quartos:** 3
+- **Banheiros:** 2
+- **Vagas:** 2
+- **Área:** 130 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-3-quartos-praia-do-morro-guarapari-es-130m2-id-8670
+
+**Descrição:**
+
+Estamos diante de um excelente apartamento, um empreendimento novo, com poucos anos de entregue pela construtora e segundo dizem com uma das melhores áreas de lazer de toda Guarapari! O apartamento é uma obra de arte da arquitetura moderna, com cômodos amplos e pé direito alto o destaque fica para a posição solar e a vista deslumbrante mesmo na segunda quadra do Mar! Esse imóvel conta com as seguintes características: 1- 3 quartos , sendo uma suíte; 2 - Sala de jantar e estar integrada a Varanda, com uma belíssima vista para o Mar; 3 - Cozinha integrada com a área de serviço; 4 - 2 vagas de garagem; 5 - Hall decorado; 6 - 3 áreas de churrasco no espaço comum de lazer do prédio; 7 - Piscina enorme com sauna com acesso direto na piscina; 8 - Academia; 9 - Salão de Jogos; 10 - Salão de festas; 11- Excelente localização e diversas comodidade; Certamente esse imóvel é único. Caso você tenha se interessado em ter mais informações ou deseja agendar uma visita, entre em contato agora mesmo com um de nossos corretores. Nosso Time está pronto para lhe atender e lhe apresentar seu novo lar na Praia!
+
+---
+
+## Apartamento para Alugar com 2 quartos, 75m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305380122969851/qfnvnua2yja1n2e0mzjkogi3_md.jpg)
+
+- **Código:** 10542
+- **Finalidade:** Aluguel
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 4.500
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Vagas:** 1
+- **Área:** 75 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-2-quartos-praia-do-morro-guarapari-es-75m2-id-10542
+
+**Descrição:**
+
+Localizado na Avenida Oceânica, bem pertinho da orla da praia e também de supermercados, farmácias, padarias, restaurantes e lojas. Imóvel com excelente estado de conservação e acabamento moderno, completamente mobiliado, será vendido de porteira fechada. Composto por 02 quartos (sendo 01 suíte), sala, cozinha, área de serviço, banheiro social, varanda gourmet e 01 vaga de garagem marcada. Prédio com elevador, portaria e poucos anos de entregue.
+
+---
+
+## Apartamento para Alugar com 3 quartos, 106m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17302794128105760/nzp9slc2yja1nzayotjlzdc0_md.jpg)
+
+- **Código:** 10298
+- **Finalidade:** Aluguel
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 6.000
+- **Quartos:** 3
+- **Banheiros:** 2
+- **Vagas:** 2
+- **Área:** 106 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-3-quartos-praia-do-morro-guarapari-es-106m2-id-10298
+
+**Descrição:**
+
+Apartamento de 03 Quartos com VISTA MAR e 02 vagas de garagem na quadra do mar da Praia do Morro - Guarapari ES Excelente localização, final da praia, na quadra do mar, a poucos passos da orla da Praia do Morro e da Praia da Cerca, região de grande valorização. Imóvel em andar alto, com linda vista para o mar, composto por 03 quartos (sendo 01 suíte), varanda gourmet integrada, sala ampla, cozinha, área de serviço individual, banheiro social e 02 vagas de garagem marcadas e independentes + box. Acabamento moderno, já com armários planejados por todo o apartamento. Prédio na quadra do mar, moderno, com poucos anos de entregue.
+
+---
+
+## Casa para Alugar com 5 quartos
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17303250451160878/wlmghm2yja1nzfmmduymdy1_md.jpg)
+
+- **Código:** 10341
+- **Finalidade:** Aluguel
+- **Tipo:** Casa
+- **Bairro:** Ipiranga, Guarapari/ES
+- **Preço:** R$ 10.000
+- **Quartos:** 5
+- **Banheiros:** 5
+- **Vagas:** 2
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/casa-para-alugar-5-quartos-ipiranga-guarapari-es-id-10341
+
+**Descrição:**
+
+Exclusividade e sofisticação no bairro Ipiranga. Apresento uma residência imponente, ideal para quem busca espaço, conforto e alto padrão de qualidade. O imóvel conta com quatro suítes amplas e bem distribuídas, sendo a suíte principal com closet, além de um quarto adicional e banheiro social, garantindo praticidade e privacidade para toda a família. A área social encanta com uma sala espaçosa e excelente iluminação natural, integrada a uma copa e cozinha amplas, perfeitas para o dia a dia e também para receber convidados com elegância
+
+---
+
 ## Casa para Alugar com 3 quartos, 110m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17306253464047065/d2a8wlc2yja1n2rhyzdjztzk_md.jpg)
@@ -203,6 +378,94 @@ Amplo apartamento na avenida praiana, próximo ao mar, todo reformado com três 
 **Descrição:**
 
 More perto da praia! Casa localizada em Perocão, próxima à Praia do Boião, ideal para quem busca praticidade e qualidade de vida. Características do imóvel: *03 quartos, sendo 02 suítes; *03 banheiros; *Sala; *Cozinha; *Varanda; *Imóvel sem mobília. Excelente localização, próxima à praia! Entre em contato para mais informações e agende sua visita!
+
+---
+
+## Casa para Alugar com 3 quartos, 160m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17294246284039546/eqnqmmm2yja1ngvjntu0yjlk_md.jpg)
+
+- **Código:** 9514
+- **Finalidade:** Aluguel
+- **Tipo:** Casa
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 3.300
+- **Quartos:** 3
+- **Banheiros:** 3
+- **Vagas:** 2
+- **Área:** 160 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/casa-para-alugar-3-quartos-praia-do-morro-guarapari-es-160m2-id-9514
+
+**Descrição:**
+
+Apresentamos esta belíssima casa duplex recém-construída, localizada em uma das regiões que mais se valorizam em Guarapari - a charmosa e tranquila Praia do Morro. Com 160m² de área construída, o imóvel oferece conforto, modernidade e excelente aproveitamento de espaço. São 3 quartos amplos, sendo 1 suíte, perfeitos para acomodar sua família com privacidade e comodidade. A casa conta ainda com um lindo jardim de inverno, trazendo luz natural e um toque especial de tranquilidade ao ambiente. Destaques do imóvel: Casa nova, com acabamento de qualidade 3 quartos (1 suíte) Jardim de inverno Projeto moderno e funcional Rua calma, ideal para quem busca sossego Região em constante valorização Localizada a poucos minutos da orla da Praia do Morro, essa é a oportunidade ideal para quem deseja viver perto do mar com conforto e segurança, ou ainda investir em um imóvel com alto potencial de retorno. Agende uma visita e venha conhecer o seu novo lar!
+
+---
+
+## Casa para Alugar com 3 quartos, 200m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17286456414553102/qn3o8i2yja1mza1nzc0zdjl_md.jpg)
+
+- **Código:** 8791
+- **Finalidade:** Aluguel
+- **Tipo:** Casa
+- **Bairro:** Santa Mônica, Guarapari/ES
+- **Preço:** R$ 5.000
+- **Quartos:** 3
+- **Banheiros:** 5
+- **Vagas:** 2
+- **Área:** 200 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/casa-para-alugar-3-quartos-santa-monica-guarapari-es-200m2-id-8791
+
+**Descrição:**
+
+Bem-vindo à casa mais charmosa de Santa Mônica, onde o azul e a brisa do mar se fundem para criar uma experiência de vida verdadeiramente única. Aninhada em uma cidade encantadora, esta residência de três andares oferece o cenário perfeito para quem busca paz, conforto e experiências com vista mar. Você será recebido por uma atmosfera de serenidade e elegância. O primeiro contato convida você a relaxar e descontrair em uma espaçosa área de estar, que se abre para uma ampla área de lazer de madeira com vista deslumbrante do mar, além de um luxuoso ofurô que convida você a relaxar enquanto contempla o horizonte marítimo. Este espaço é perfeito para desfrutar de momentos preciosos com amigos e familiares. As três suítes espaçosas estão localizadas no terceiro andar, cada uma oferecendo acesso privativo a varandas isoladas. Os quartos são santuários de tranquilidade, equipados ar condicionado e banheiros com acabamentos rústicos que combinam muito com o estilo praiano. A Casa também oferece comodidades exclusivas, incluindo uma cozinha gourmet totalmente equipada, perfeita para preparar refeições deliciosas com ingredientes frescos locais, e uma área de jantar elegante com vista para o mar. Além disso, a casa conta com duas vagas de garagem, proporcionando conveniência e segurança para seus veículos. Venha descobrir o verdadeiro significado do luxo com uma linda vista mar. Aqui, cada momento é uma celebração da beleza natural e da serenidade do oceano, criando lembranças que durarão para sempre.
+
+---
+
+## Cobertura para Alugar com 4 quartos, 366m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17285059639342560/1uq8hfq2yja1mmflmwfjymiz_md.jpg)
+
+- **Código:** 8668
+- **Finalidade:** Aluguel
+- **Tipo:** Cobertura
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 10.000
+- **Quartos:** 4
+- **Banheiros:** 4
+- **Vagas:** 2
+- **Área:** 366 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/cobertura-para-alugar-4-quartos-praia-do-morro-guarapari-es-366m2-id-8668
+
+**Descrição:**
+
+Hoje eu te apresento o que há de mais cobiçado na Praia do Morro, uma lindíssima cobertura, dúplex, com mais de 280m2 de área privativa. É sem dúvidas algo impar, para poucos afortunados e eu diria até sortudos, pois para desfrutar de algo tão único, não basta apenas ter condições financeira, é necessário também encontrar tal oportunidade. Pois bem, se você estava a procura de algo tão inédito assim, sua espera acabou. Hoje eu te apresento uma joia da arquitetura contemporânea e ao mesmo tempo vintage! Segue algumas características dessa belíssima cobertura: 1- São 280m² de área privativa, dividida em dois belíssimos ambientes. Na parte inferior temos 3 quartos, sendo uma belíssima e espaçosa suíte com varanda privativa de frente para o mar ! e mais 2 quartos muito bem planejados tenho um banheiro em comum. Uma sala em &#039;L&#039; com divisão para estar e jantar, uma varanda magnífica que promove uma vista de tirar o fôlego literalmente! Ainda temos uma cozinha ampla e a área de serviço ao longo desse pavimento. 2- No segundo Pavimento temos uma sala sensacional, tipo cinema; uma suíte master com banheira de hidromassagem e um closet muito amplo. Na parte da frente maia uma varanda incrível, aberta e com acesso a mais uma sala para encontros sociais com familiares e amigos. Nessa sala temos um espaço gourmet com uma churrasqueira totalmente privativa,,, É realmente uma opção para poucos... 3- Além de toda parte privada, temos ainda a área social com pisicna, churrasqueira, sala de jogos e sauna... Um privilégio para poucos. Tudo isso tendo o Mar como sua maior referência... Se esse imóvel é o que você busca para coroar suas conquistas, então não perca tempo, entre agora mesmo em contato com nossos corretores e agende sua visita! será um prazer te apresentar sua nova e incrível cobertura na Praia!
+
+---
+
+## Cobertura Duplex para Alugar com 3 quartos, 182m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/1402172234653106/xrim9m2ywzmmjfhzjk4ngvk_md.jpg)
+
+- **Código:** 19
+- **Finalidade:** Aluguel
+- **Tipo:** Cobertura Duplex
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 5.800
+- **Quartos:** 3
+- **Banheiros:** 3
+- **Vagas:** 2
+- **Área:** 182 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/cobertura-duplex-para-alugar-3-quartos-centro-guarapari-es-182m2-id-19
+
+**Descrição:**
+
+Excelente cobertura, com 182 m² de área útil, oferecendo conforto e espaço em uma localização privilegiada no Centro de Guarapari. São 3 dormitórios, sendo 2 suítes, 2 vagas de garagem, sala de jantar, sacada e ar-condicionado instalado. O edifício conta com recepção e 2 elevadores, proporcionando praticidade e comodidade no dia a dia. Entre em contato com a House Imobiliária e agende sua visita!
 
 ---
 
@@ -227,6 +490,65 @@ Casa localizada na Praia do Morro na avenida Oceânica para residência e fins c
 
 ---
 
+## Imóvel Comercial para Alugar
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17278059673042253/8pl3jyi2yja1mgy4ywiyztbi_md.jpg)
+
+- **Código:** 7335
+- **Finalidade:** Aluguel
+- **Tipo:** Imóvel Comercial
+- **Bairro:** Santa Margarida, Guarapari/ES
+- **Preço:** R$ 2.500
+- **Banheiros:** 4
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/imovel-comercial-para-alugar-santa-margarida-guarapari-es-id-7335
+
+**Descrição:**
+
+Excelente imóvel no bairro Santa Margarida contendo 2 Galpões sendo 1 coberto de laje e outro aberto ideal para deposito de gás( já que não tem cobertura) cada galpão tem 180 mts2 e o que contem cobertura tem um pé direito de 4,5 metros de altura, você consegue entrar com caminhão dentro dele.na parte superior tem uma linda casa 2 quartos sala cozinha área de serviço e área gourmet montada. Como a casa fica no final da área do terreno toda a laje de um dos galpões serve de quintal para a casa, podendo ser usado para a construção de novas casas para locação ou simplesmente fazer paisagismo e colocar uma piscina por exemplo. Imóvel ideal para quem deseja morar bem e ter seu ponto comercial ou receber um aluguel todo mês.Este Imóvel está localizado a poucos metros de creches escolas de do condomínio morada das cássias, que fica localizado no bairro Kubitschek.Guarapari é um município brasileiro no litoral do estado do Espírito Santo, Região Sudeste do país. Localiza-se na Região Metropolitana de Vitória.
+
+---
+
+## Ponto Comercial/Loja para Alugar com 220m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17283625728566396/xendxck2yja1mju0ogmwzjkx_md.jpg)
+
+- **Código:** 8534
+- **Finalidade:** Aluguel
+- **Tipo:** Ponto Comercial/Loja
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 7.500
+- **Banheiros:** 2
+- **Área:** 220 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/ponto-comercial-loja-para-alugar-220m2-centro-guarapari-es-id-8534
+
+**Descrição:**
+
+Loja na Av. Principal do centro de guarapari
+
+---
+
+## Ponto Comercial/Loja para Alugar com 64m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17299569011330502/otr3pws2yja1njm4zjhkm2jm_md.jpg)
+
+- **Código:** 10013
+- **Finalidade:** Aluguel
+- **Tipo:** Ponto Comercial/Loja
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 3.500
+- **Banheiros:** 2
+- **Área:** 64 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/ponto-comercial-loja-para-alugar-64m2-praia-do-morro-guarapari-es-id-10013
+
+**Descrição:**
+
+Em plena Av. Paris, a maior da Praia do morro, em uma das regiões mais valorizadas e de maior fluxo de pessoas e novos investimentos, esta loja comercial oferece visibilidade e potencial para os mais variados segmentos. Com 64m² de área, distribuídos entre loja e dois banheiros, o imóvel possui vitrine com portas de vidro transparente frente para rua. Uma disposição pronta para sorveterias, açaiterias, lojas de roupas, distribuidoras de bebidas e outros... A localização estratégica garante acesso facilitado, grande circulação de pedestres e veículos, além de ampla fachada para destacar a sua marca. Um endereço pronto para receber seu negócio e potencializar seus resultados.
+
+---
+
 ## Ponto Comercial/Loja para Alugar com 130m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17286925805948590/56sgmi2yja1mziyyzy4mtm0_md.jpg)
@@ -247,6 +569,46 @@ Loja ampla localizada no segundo piso de um edifício no coração de Santa Môn
 
 ---
 
+## Prédio/Edifício para Alugar com 882m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17278729757350802/1gpkgxe2yja1mtiyogm3yzmz_md.jpg)
+
+- **Código:** 7915
+- **Finalidade:** Aluguel
+- **Tipo:** Prédio/Edifício
+- **Bairro:** Aeroporto, Guarapari/ES
+- **Preço:** R$ 20.000
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/predio-edificio-para-alugar-882m2-aeroporto-guarapari-es-id-7915
+
+**Descrição:**
+
+Ótimo ponto Comercial no Aeroporto, em uma localização privilegiada, onde o comercio só cresce, ao lado da Praia do Morro. A Praia mais visitada do Espirito Santo.Antigo Supermercado Santo Antônio, um ponto muito conhecido em toda cidade. Um bairro com ótima estrutura de comercio, o bairro que mais cresce nessa área.
+
+---
+
+## Sobrado para Alugar com 3 quartos, 141m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/972999903609610/tvnb0l02yje0ndrizdq4m2jl_md.jpg)
+
+- **Código:** 10677
+- **Finalidade:** Aluguel
+- **Tipo:** Sobrado
+- **Bairro:** Itapebussu, Guarapari/ES
+- **Preço:** R$ 5.000
+- **Quartos:** 3
+- **Banheiros:** 3
+- **Vagas:** 2
+- **Área:** 141 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/sobrado-para-alugar-3-quartos-itapebussu-guarapari-es-141m2-id-10677
+
+**Descrição:**
+
+Encontrar uma boa casa, independente e com documentação toda regular não é tarefa fácil! Ainda mais uma casa bem construída, com boa localização e poucos detalhes! Mas, se seu objetivo é uma casa assim, bem vindo ao seu novo lar. Tem clientes que não abrem mão de um quintal, e se tiver lazer, melhor ainda. Essa bela casa está localizada num bairro residencial, com muitos benefícios, tais como: proximidade com o Centro da Cidade, comércio e serviços em geral, curta distância até as mais belas praias; com diversas escolas e bom fluxo de trânsito local. E talvez o mais importante: Bom preço e uma condição de pagamento favorável. Com 30 ou 40% de entrada, o proprietário ouve e estuda uma proposta de parcelamento direto, talvez em até umas 50 parcelas com ou sem reforços anuais. Casa boa com condição de pagamento não aperece todos os dias! Gostou? Vamos agendar uma visita presencial!
+
+---
+
 ## Terreno/Lote para Alugar com 382m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17280916765335558/dzluage2yja1mwfim2m5owu2_md.jpg)
@@ -262,6 +624,24 @@ Loja ampla localizada no segundo piso de um edifício no coração de Santa Môn
 **Descrição:**
 
 Terreno extremamente bem localizado na Praia do Morro, com 382mt². Possui toda infraestrutura elétrica, arborização, muro alto, e próximo à diversos pontos do bairro. Excelente oportunidade para iniciar o seu negócio.Na House Desenvolvimento Imobiliário você consegue vender e comprar seu imóvel muito mais rápido do que nas imobiliárias tradicionais. Já vendemos diversos imóveis na cidade e região, isso porque temos uma equipe de marketing digital focada em produzir campanhas específicas para Guarapari, o que aumenta muito o número de contatos interessados e tendo como consequência uma maior chance de vender seu imóvel mais rápido. Contamos também com um time de programadores, corretores treinados e uma central de atendimento preparada para atender proprietários e inquilinos.
+
+---
+
+## Área para Alugar com 968m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17298235903297820/groa0km2yja1nwu1ywviymvm_md.jpg)
+
+- **Código:** 9876
+- **Finalidade:** Aluguel
+- **Tipo:** Área
+- **Bairro:** Boa Esperança, Guarapari/ES
+- **Preço:** R$ 7.600
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/area-para-alugar-968m2-boa-esperanca-guarapari-es-id-9876
+
+**Descrição:**
+
+Terreno Exclusivo com Lagoa - Rota da Ferradura, Buenos Aires Apresentamos uma oportunidade única de investimento em uma das regiões mais encantadoras e valorizadas de Buenos Aires. Localizado na Rota da Ferradura, este magnífico terreno de 10 alqueires combina beleza natural, localização estratégica e grande potencial de valorização. A propriedade conta com uma bela lagoa natural, que confere ao local um cenário deslumbrante e ideal para projetos de lazer, turismo ecológico, resort, haras ou mesmo uma residência de alto padrão voltada à tranquilidade e contato com a natureza. ? Localização: Rota da Ferradura, Buenos Aires
 
 ---
 

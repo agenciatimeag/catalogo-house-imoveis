@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://agenciatimeag.github.io/catalogo-house-imoveis/sitemap.xml
