@@ -253,6 +253,7 @@ def md_para_html(md):
 
 PUBLICO = "https://agenciatimeag.github.io/catalogo-house-imoveis"
 LIMITE_TEXTO = 42000   # o Lemify lê ~50 mil caracteres por página; fica uma folga
+PARTES = 40            # número fixo de partes: os endereços parte/01..40 nunca mudam
 CSS = ("body{font-family:system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#222}"
        "article{border-top:1px solid #ddd;padding:1rem 0}h2{font-size:1.1rem;margin:.2rem 0}")
 
@@ -315,26 +316,32 @@ def gerar_site(imoveis, data, md):
     pasta.mkdir(parents=True, exist_ok=True)
 
     ordem = sorted(imoveis.values(), key=lambda x: (x["finalidade"], x["tipo"], x["bairro"], x["preco"] or 0))
+    blocos = [(im, bloco_texto(im)) for im in ordem]
+    # espalha os imóveis pelas partes fixas, sem passar do limite de leitura em nenhuma
+    alvo = min(LIMITE_TEXTO, sum(tamanho(b) for _, b in blocos) / PARTES * 1.02)
     grupos, atual, soma = [], [], 0
-    for im in ordem:
-        b = bloco_texto(im)
-        if atual and soma + tamanho(b) > LIMITE_TEXTO:
+    for im, b in blocos:
+        if atual and (soma + tamanho(b) > LIMITE_TEXTO or (soma >= alvo and len(grupos) < PARTES - 1)):
             grupos.append(atual)
             atual, soma = [], 0
         atual.append((im, b))
         soma += tamanho(b)
     if atual:
         grupos.append(atual)
+    if len(grupos) > PARTES:
+        print(f"AVISO: o catálogo precisou de {len(grupos)} partes (mais que {PARTES}).", flush=True)
+    while len(grupos) < PARTES:
+        grupos.append([])
 
     links = []
     for n, g in enumerate(grupos, 1):
-        nome = nome_grupo([im for im, _ in g])
+        nome = nome_grupo([im for im, _ in g]) if g else "sem imóveis hoje"
         arq = f"parte/{n:02d}.html"
         titulo = f"Imóveis da House Imobiliária — parte {n} de {len(grupos)}: {nome}"
         corpo = (f"<h1>{e(titulo)}</h1><p>Catálogo atualizado em {e(data)}. {len(g)} imóveis nesta parte.</p>"
                  + "\n".join(artigo(b) for _, b in g))
         (SAIDA / arq).write_text(pagina(titulo, corpo), encoding="utf-8")
-        links.append(f"<li><a href=\"{arq}\">Parte {n}: {e(nome)}</a> ({len(g)} imóveis)</li>")
+        links.append(f"<li><a href=\"{PUBLICO}/{arq}\">Parte {n}: {e(nome)}</a> ({len(g)} imóveis)</li>")
 
     venda = sum(1 for i in imoveis.values() if i["finalidade"] == "Venda")
     titulo = "Catálogo de imóveis da House Imobiliária (Guarapari/ES)"
