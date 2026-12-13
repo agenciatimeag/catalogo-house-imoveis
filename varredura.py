@@ -1,0 +1,288 @@
+#!/usr/bin/env python3
+"""Varre o site da House Imóveis e gera uma lista de imóveis fácil de raspar.
+
+Saídas (pasta docs/, publicada pelo GitHub Pages):
+  imoveis.md    lista completa em Markdown
+  index.html    mesma lista em HTML simples (o que o Lemify vai raspar)
+  estado.json   estado do dia, usado para comparar com o dia seguinte
+
+Uso:
+  python3 varredura.py            # varre tudo
+  python3 varredura.py --paginas 1  # só 1 página de cada (teste)
+  python3 varredura.py --arquivo pagina.html  # teste sem acessar o site
+"""
+import argparse
+import datetime as dt
+import html
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+BASE = "https://houseimoveis.imb.br"
+LISTAGENS = [("/imoveis/a-venda", "Venda"), ("/imoveis/para-alugar", "Aluguel")]
+UA = "HouseCatalogo/1.0 (catalogo diario de imoveis do proprio site)"
+SAIDA = Path(__file__).parent / "docs"
+
+
+PAUSA = 4  # segundos entre uma página e outra, para não pesar no site
+
+
+class Bloqueado(Exception):
+    pass
+
+
+def baixar(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.read().decode("utf-8", errors="ignore")
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 405, 429, 503):
+            raise Bloqueado(f"o site respondeu {e.code} em {url}")
+        raise
+
+
+def limpa(t):
+    return html.unescape(re.sub(r"<[^>]+>", " ", t)).split()
+
+
+def texto(t):
+    return " ".join(limpa(t))
+
+
+def ler_pagina(h, finalidade):
+    produtos = {}
+    for b in re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', h, re.S):
+        if '"Product"' in b:
+            try:
+                d = json.loads(b, strict=False)
+            except ValueError:
+                continue
+            url = (d.get("offers") or {}).get("url")
+            if url:
+                produtos[url] = d
+    imoveis = []
+    for card in re.split(r'<div class="thumbnail_one', h)[1:]:
+        m = re.search(r'href="(/imovel/[^"#?]+-id-(\d+))"', card)
+        if not m:
+            continue
+        link, cod = BASE + m.group(1), m.group(2)
+        d = produtos.get(link, {})
+        of = d.get("offers") or {}
+        itens = [texto(x) for x in re.findall(r'<li class="flex-fill[^"]*"><span>(.*?)</span>', card)]
+        def num(palavra):
+            for x in itens:
+                if palavra in x.lower():
+                    n = re.search(r"\d+", x)
+                    return int(n.group()) if n else None
+        area = next((int(re.search(r"\d+", x).group()) for x in itens if "m²" in x and re.search(r"\d+", x)), None)
+        titulo = re.search(r'<span class="color-primary">(.*?)</span>', card, re.S)
+        endereco = re.search(r'property_card_address[^>]*title="([^"]*)"', card)
+        selo = re.search(r'class="sale [^"]*">\s*(.*?)\s*</div>', card, re.S)
+        rotulo = re.search(r'<span>([^<]*)</span>\s*<div class="property_pricing">\s*(.*?)\s*</div>', card, re.S)
+        foto = d.get("image") or (re.search(r'<img[^>]+src="([^"]+)"', card) or [None, ""])[1].replace("_sm.", "_md.")
+        desc = d.get("description") or texto((re.search(r'card_property_description">(.*?)</div>', card, re.S) or [None, ""])[1])
+        nome = d.get("name", "")
+        imoveis.append({
+            "id": cod,
+            "titulo": texto(titulo.group(1)) if titulo else nome,
+            "tipo": nome.split(" em ")[0] if " em " in nome else (texto(titulo.group(1)).split(" à ")[0].split(" para ")[0] if titulo else "Imóvel"),
+            "finalidade": finalidade,
+            "bairro": html.unescape(endereco.group(1)).split(",")[0].strip() if endereco else "",
+            "cidade": "Guarapari/ES",
+            "preco": of.get("price"),
+            "preco_texto": " ".join(x for x in (texto(rotulo.group(1)), texto(rotulo.group(2))) if x) if rotulo else "",
+            "selo": texto(selo.group(1)) if selo else "",
+            "quartos": d.get("numberOfBedrooms") or num("quarto"),
+            "banheiros": d.get("numberOfBathroomsTotal") or num("banheiro"),
+            "vagas": num("vaga"),
+            "area_m2": area,
+            "foto": foto,
+            "descricao": " ".join(desc.split()),
+            "link": link,
+            "disponivel": "InStock" in str(of.get("availability", "InStock")),
+        })
+    return imoveis
+
+
+def varrer(limite_paginas=0):
+    """Lê só as páginas de listagem, uma de cada vez, com pausa entre elas."""
+    todos = {}
+    for caminho, finalidade in LISTAGENS:
+        pagina = 1
+        while True:
+            h = baixar(f"{BASE}{caminho}?pagina={pagina}")
+            achados = [i for i in ler_pagina(h, finalidade) if i["id"] not in todos]
+            if not achados:
+                break
+            for i in achados:
+                todos[i["id"]] = i
+            print(f"  {finalidade}, página {pagina}: +{len(achados)} (total {len(todos)})", flush=True)
+            if limite_paginas and pagina >= limite_paginas:
+                break
+            pagina += 1
+            time.sleep(PAUSA)
+        time.sleep(PAUSA)
+    return todos
+
+
+def reais(v):
+    if v in (None, "", 0):
+        return "Consulte"
+    return "R$ " + f"{float(v):,.0f}".replace(",", ".")
+
+
+def comparar(antes, agora):
+    a, b = antes.get("imoveis", {}), agora
+    novos = [i for i in b if i not in a]
+    saiu = [i for i in a if i not in b]
+    preco = [(i, a[i]["preco"], b[i]["preco"]) for i in b if i in a and a[i].get("preco") != b[i].get("preco")]
+    return novos, saiu, preco
+
+
+def gerar_md(imoveis, data, novos, saiu, preco, antes):
+    linhas = [
+        "# Catálogo de imóveis da House Imobiliária (Guarapari/ES)",
+        "",
+        f"Atualizado em {data}. Total de imóveis disponíveis: {len(imoveis)}.",
+        f"Venda: {sum(1 for i in imoveis.values() if i['finalidade'] == 'Venda')}. "
+        f"Aluguel: {sum(1 for i in imoveis.values() if i['finalidade'] == 'Aluguel')}.",
+        "",
+        "## O que mudou desde a última atualização",
+        "",
+        f"- Novos imóveis: {len(novos)}",
+        f"- Saíram do site (vendidos, alugados ou retirados): {len(saiu)}",
+        f"- Mudaram de preço: {len(preco)}",
+    ]
+    for i, p0, p1 in preco:
+        linhas.append(f"  - {imoveis[i]['titulo']}: de {reais(p0)} para {reais(p1)}")
+    if saiu:
+        linhas.append("")
+        linhas.append("Imóveis que não estão mais disponíveis:")
+        for i in saiu:
+            linhas.append(f"- {antes['imoveis'][i]['titulo']} (código {i}) — INDISPONÍVEL")
+    linhas.append("")
+    ordem = sorted(imoveis.values(), key=lambda x: (x["finalidade"], x["tipo"], x["bairro"], x["preco"] or 0))
+    for im in ordem:
+        detalhes = [f"**Código:** {im['id']}", f"**Finalidade:** {im['finalidade']}", f"**Tipo:** {im['tipo']}",
+                    f"**Bairro:** {im['bairro']}, {im['cidade']}", f"**Preço:** {im.get('preco_texto') or reais(im['preco'])}"]
+        if im.get("selo"):
+            detalhes.append(f"**Destaque:** {im['selo']}")
+        if im["quartos"]:
+            detalhes.append(f"**Quartos:** {im['quartos']}")
+        if im["banheiros"]:
+            detalhes.append(f"**Banheiros:** {im['banheiros']}")
+        if im.get("vagas"):
+            detalhes.append(f"**Vagas:** {im['vagas']}")
+        if im["area_m2"]:
+            detalhes.append(f"**Área:** {im['area_m2']} m²")
+        detalhes.append("**Status:** Disponível" if im["disponivel"] else "**Status:** Indisponível")
+        linhas += [
+            "---", "",
+            f"## {im['titulo']}", "",
+            f"![Foto]({im['foto']})", "",
+            *[f"- {d}" for d in detalhes],
+            f"- **Link:** {im['link']}", "",
+            "**Descrição:**", "",
+            im["descricao"] or "Sem descrição.", "",
+        ]
+    return "\n".join(linhas)
+
+
+def md_para_html(md):
+    """Conversor mínimo, só para o formato que gerar_md produz."""
+    out, para = [], []
+
+    def inline(t):
+        t = html.escape(t)
+        t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+        t = re.sub(r"(https?://[^\s<]+)", r'<a href="\1">\1</a>', t)
+        return t
+
+    def fecha():
+        if para:
+            out.append("<p>" + "<br>".join(inline(p) for p in para) + "</p>")
+            para.clear()
+
+    lista = False
+    for linha in md.split("\n"):
+        img = re.match(r"!\[(.*?)\]\((.+?)\)", linha)
+        if linha.startswith("- ") or linha.startswith("  - "):
+            fecha()
+            if not lista:
+                out.append("<ul>")
+                lista = True
+            out.append(f"<li>{inline(linha.strip()[2:])}</li>")
+            continue
+        if lista:
+            out.append("</ul>")
+            lista = False
+        if not linha.strip():
+            fecha()
+        elif linha.startswith("# "):
+            fecha(); out.append(f"<h1>{inline(linha[2:])}</h1>")
+        elif linha.startswith("## "):
+            fecha(); out.append(f"<h2>{inline(linha[3:])}</h2>")
+        elif linha == "---":
+            fecha(); out.append("<hr>")
+        elif img:
+            fecha(); out.append(f'<img src="{html.escape(img.group(2))}" alt="{html.escape(img.group(1))}" width="480">')
+        else:
+            para.append(linha)
+    fecha()
+    if lista:
+        out.append("</ul>")
+    return ("<!DOCTYPE html>\n<html lang=\"pt-BR\"><head><meta charset=\"utf-8\">"
+            "<title>Catálogo de imóveis House Imobiliária</title>"
+            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+            "<style>body{font-family:system-ui,sans-serif;max-width:820px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#222}"
+            "img{max-width:100%;height:auto;border-radius:6px}hr{margin:2rem 0}</style>"
+            "</head><body>\n" + "\n".join(out) + "\n</body></html>\n")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--paginas", type=int, default=0, help="limita páginas por finalidade (teste)")
+    ap.add_argument("--arquivo", help="lê uma listagem salva em vez de acessar o site (teste)")
+    args = ap.parse_args()
+    SAIDA.mkdir(exist_ok=True)
+    teste = bool(args.paginas or args.arquivo)
+
+    if args.arquivo:
+        lidos = {i["id"]: i for i in ler_pagina(Path(args.arquivo).read_text(encoding="utf-8", errors="ignore"), "Venda")}
+    else:
+        print("Lendo as listagens do site...", flush=True)
+        try:
+            lidos = varrer(args.paginas)
+        except Bloqueado as e:
+            print(f"PAROU: {e}. Nada foi alterado; a lista de ontem continua no ar.", flush=True)
+            sys.exit(2)
+    imoveis = {k: v for k, v in lidos.items() if v["disponivel"]}
+
+    arquivo_estado = SAIDA / "estado.json"
+    antes = json.loads(arquivo_estado.read_text(encoding="utf-8")) if arquivo_estado.exists() else {}
+    if not teste and antes and len(imoveis) < 0.5 * len(antes.get("imoveis", {})):
+        print(f"PAROU: só {len(imoveis)} imóveis lidos contra {len(antes['imoveis'])} ontem. "
+              "Provável mudança no site; a lista de ontem continua no ar.", flush=True)
+        sys.exit(3)
+    if teste or not antes:
+        novos, saiu, preco = [], [], []
+    else:
+        novos, saiu, preco = comparar(antes, imoveis)
+
+    agora = dt.datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%d/%m/%Y às %H:%M")
+    md = gerar_md(imoveis, agora, novos, saiu, preco, antes)
+    (SAIDA / "imoveis.md").write_text(md, encoding="utf-8")
+    (SAIDA / "index.html").write_text(md_para_html(md), encoding="utf-8")
+    if not teste:
+        arquivo_estado.write_text(json.dumps({"data": agora, "imoveis": imoveis}, ensure_ascii=False), encoding="utf-8")
+    print(f"Pronto: {len(imoveis)} imóveis | novos {len(novos)} | saíram {len(saiu)} | preço mudou {len(preco)}", flush=True)
+
+
+if __name__ == "__main__":
+    main()
