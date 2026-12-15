@@ -1,11 +1,11 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 13/12/2026 às 13:29. Total de imóveis disponíveis: 944.
-Venda: 914. Aluguel: 30.
+Atualizado em 15/12/2026 às 02:52. Total de imóveis disponíveis: 947.
+Venda: 917. Aluguel: 30.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 0
+- Novos imóveis: 3
 - Saíram do site (vendidos, alugados ou retirados): 0
 - Mudaram de preço: 0
 
@@ -605,7 +605,7 @@ Loja ampla localizada no segundo piso de um edifício no coração de Santa Môn
 
 **Descrição:**
 
-Encontrar uma boa casa, independente e com documentação toda regular não é tarefa fácil! Ainda mais uma casa bem construída, com boa localização e poucos detalhes! Mas, se seu objetivo é uma casa assim, bem vindo ao seu novo lar. Tem clientes que não abrem mão de um quintal, e se tiver lazer, melhor ainda. Essa bela casa está localizada num bairro residencial, com muitos benefícios, tais como: proximidade com o Centro da Cidade, comércio e serviços em geral, curta distância até as mais belas praias; com diversas escolas e bom fluxo de trânsito local. E talvez o mais importante: Bom preço e uma condição de pagamento favorável. Com 30 ou 40% de entrada, o proprietário ouve e estuda uma proposta de parcelamento direto, talvez em até umas 50 parcelas com ou sem reforços anuais. Casa boa com condição de pagamento não aperece todos os dias! Gostou? Vamos agendar uma visita presencial!
+Encontrar uma boa casa, independente e com documentação toda regular não é tarefa fácil! Ainda mais uma casa bem construída, com boa localização e poucos detalhes! Mas, se seu objetivo é uma casa assim, bem vindo ao seu novo lar. Tem clientes que não abrem mão de um quintal, e se tiver lazer, melhor ainda. Essa bela casa está localizada num bairro residencial, com muitos benefícios, tais como: proximidade com o Centro da Cidade, comércio e serviços em geral, curta distância até as mais belas praias; com diversas escolas e bom fluxo de trânsito local. E talvez o mais importante: Bom preço e uma condição de pagamento favorável. Além de possuir 15 placas solares, o que gera muita economia de energia. Com 30 ou 40% de entrada, o proprietário ouve e estuda uma proposta de parcelamento direto, talvez em até umas 50 parcelas com ou sem reforços anuais. Casa boa com condição de pagamento não aperece todos os dias! Gostou? Vamos agendar uma visita presencial!
 
 ---
 
@@ -3825,6 +3825,27 @@ House Imóveis apresenta: Apartamento com 3 quartos, sendo 1 suíte, que reúne 
 
 ---
 
+## Apartamento à Venda com 3 quartos, 127m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/13425220348590/uprlslg2yjfmzmu1zdk1odhi_md.jpg)
+
+- **Código:** 10693
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 1.500.000
+- **Quartos:** 3
+- **Banheiros:** 3
+- **Área:** 127 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-centro-guarapari-es-127m2-id-10693
+
+**Descrição:**
+
+Imagina a praia à sua disposição todos os dias. Imagina acordar com uma vista para o mar, como uma pintura, num quadro, ali todos os dias. Esse é o tipo de imóvel que encanta e nos convida a desacelerar para viver o que há de melhor. Hoje te apresento um apartamento bem grande, com os cômodos amplos, arejados, ventilados e muito iluminados, sem vizinhos nas laterais, pois os prédios ao lado são mais baixos. CARACTERÍSTICAS DO APARTAMENTO: - 3 quartos, uma suíte com closet; - Suíte de empregada; - Sala ampla (dois ambientes); - Cozinha com copa (canto alemão); - Frente mar total (linda vista); CARACTERÍSTICAS DO PRÉDIO: - Dois elevadores; - Duas vagas soltas; - Zeladora; - Portaria Virtual; - Condomínio bem em conta; Um apartamento frente mar, com poucos detalhes, merecendo você como dono. Uma pequena reforma aqui é capaz de valorizar o imóvel além de torná-lo ainda mais aconchegante e acolhedor. Vamos combinar de conhecer essa joia. Garanto que seus dias aqui serão ainda mais revigorantes.
+
+---
+
 ## Apartamento à Venda com 3 quartos, 105m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17296567020120967/bqghyk42yja1ntdkntzjzwfm_md.jpg)
@@ -5219,6 +5240,28 @@ Descubra o Orchid Gardens Residence: O Seu Novo Lar na Enseada Azul! Bem-vindo a
 **Descrição:**
 
 Orchid Gardens: viva com exclusividade, conforto e qualidade de vida todos os dias. Descubra um novo padrão de viver no Orchid Gardens, um empreendimento pensado para quem valoriza conforto, elegância e uma localização privilegiada. Situado na charmosa região da Enseada Azul, em Guarapari, o residencial oferece a perfeita combinação entre a tranquilidade do litoral e a praticidade da vida urbana Com um projeto moderno e imponente, o edifício conta com 13 pavimentos e apenas 54 unidades, garantindo exclusividade e privacidade aos moradores. Os apartamentos foram cuidadosamente planejados, com opções de 2 e 3 quartos (incluindo suítes), além de unidades garden amplas que proporcionam ainda mais espaço e conforto. Cada detalhe foi pensado para elevar sua experiência: fechadura eletrônica, preparação para ar-condicionado, varanda gourmet equipada e infraestrutura para automação e conectividade trazem tecnologia e praticidade ao dia a dia A área de lazer é um verdadeiro convite ao bem-estar. Entregue totalmente montada, oferece piscina, spa aquecido, sauna, espaço fitness, salão de festas, salão de jogos, espaço kids e áreas gourmet com churrasqueira - ambientes ideais para relaxar e aproveitar momentos especiais com família e amigos Além disso, o empreendimento incorpora soluções sustentáveis, como geração de energia solar, reaproveitamento de água e iluminação eficiente, proporcionando mais economia e respeito ao meio ambiente Localizado próximo à Praia de Peracanga, o Orchid Gardens oferece uma vista deslumbrante e a oportunidade de viver cercado pela beleza natural, sem abrir mão da conveniência urbana, Orchid Gardens: viva com exclusividade, conforto e qualidade de vida todos os dias.
+
+---
+
+## Apartamento à Venda com 2 quartos, 69m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/30938497499726/twe4vsm2yjiwndjjn2q4y2i0_md.jpg)
+
+- **Código:** 10695
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Enseada Azul, Guarapari/ES
+- **Preço:** R$ 1.000.000
+- **Destaque:** Lançamento
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Área:** 69 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-enseada-azul-guarapari-es-69m2-id-10695
+
+**Descrição:**
+
+Repasse de uma unidade em obra no Residencial Magdala, da Aguiar de Paula Engenharia, na Enseada Azul, perto da Praia de Peracanga, em Guarapari. A planta tipo da coluna 05 tem 69,25 m² e dois quartos, com uma suíte e uma suíte canadense. O empreendimento prevê lazer com piscina, sauna, spa, espaço gourmet, salão de festas, salão de jogos, brinquedoteca, espaço fitness e coworking. O projeto também prevê elevadores, espaço delivery, lounge de acesso e captação de energia solar. Condição de repasse: de R$ 1.000.000 por R$ 950.000, com entrada e parcelas mensais de R$ 3.500. Consulte o valor da entrada, a quantidade de parcelas e as condições da cessão. Trata-se de repasse de cliente, não de oferta da tabela da construtora. Imagens ilustrativas. As perspectivas de outras colunas estão identificadas no material e não representam esta unidade.
 
 ---
 
@@ -10492,6 +10535,28 @@ Esse excelente apartamento de três quartos, sendo um suíte e duas vagas de gar
 
 ---
 
+## Apartamento à Venda com 2 quartos, 70m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/2693186521471938/ynxq0yk2yjiwmdnimwrknzy0_md.jpg)
+
+- **Código:** 10694
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 1.030.000
+- **Destaque:** Lançamento
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Área:** 70 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-praia-do-morro-guarapari-es-70m2-id-10694
+
+**Descrição:**
+
+Oportunidade de repasse em obra no Duna Residence, da Versática Construtora, na quadra do mar da Praia do Morro, em Guarapari. O apartamento, da coluna 03, tem 2 quartos e 70 m². O empreendimento reúne piscina, deck, brinquedoteca, salão de festas e salão de jogos no lazer da cobertura. É o repasse de uma unidade de cliente, não uma oferta da tabela da construtora. Valor de referência: R$ 1.030.000,00. Valor total do repasse: R$ 836.900,18. • Sinal: R$ 260.000,00 • 78 mensais de R$ 3.242,31 • 6 anuais de R$ 40.500,00 • Nas chaves: R$ 81.000,00 Confirme o saldo e as condições de cessão antes de formalizar a proposta. Imagens ilustrativas do empreendimento.
+
+---
+
 ## Apartamento à Venda com 4 quartos, 125m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/181543550377710/ummdjq2ywzkytuxnmu2ztjk_md.jpg)
@@ -13693,14 +13758,14 @@ Casa localizada no Bairro Ipiranga ótima para morar ou investir em aluguel, fic
 
 ## Casa à Venda com 2 quartos, 77m²
 
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17298603204081914/nuewre2yja1nwzjogm5mdy5_md.jpg)
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/9486492290297/7detnto2yjfmzwvmywq3yjkw_md.jpg)
 
 - **Código:** 9915
 - **Finalidade:** Venda
 - **Tipo:** Casa
 - **Bairro:** Ipiranga, Guarapari/ES
 - **Preço:** R$ 480.000
-- **Destaque:** Em Construção
+- **Destaque:** Pronto para Morar
 - **Quartos:** 2
 - **Banheiros:** 3
 - **Vagas:** 2
@@ -13710,7 +13775,7 @@ Casa localizada no Bairro Ipiranga ótima para morar ou investir em aluguel, fic
 
 **Descrição:**
 
-Excelente oportunidade para morar com conforto e praticidade em um bairro com toda infraestrutura para o seu dia a dia. Esta charmosa casa conta com 150m² de terreno e 77m² de área construída, distribuídos de forma inteligente para proporcionar funcionalidade e bem-estar. O imóvel possui duas suítes amplas no segundo pavimento, garantindo privacidade e conforto. No térreo, há um lavabo para maior praticidade no dia a dia e ao receber visitas. A garagem privativa oferece segurança e comodidade para o seu veículo. Localizada em uma região tranquila e com fácil acesso ao comércio local, escolas e serviços essenciais, esta casa é ideal para quem busca viver bem, em um imóvel novo e pronto para morar.
+Excelente oportunidade para morar com conforto e praticidade em um bairro com toda infraestrutura para o seu dia a dia. Esta charmosa casa conta com 150m² de terreno e 77m² de área construída, distribuídos de forma inteligente para proporcionar funcionalidade e bem-estar. O imóvel possui duas suítes amplas no segundo pavimento, garantindo privacidade e conforto. No térreo, há um lavabo para maior praticidade no dia a dia e ao receber visitas. A garagem privativa oferece segurança e comodidade para o seu veículo. Localizada em uma região tranquila e com fácil acesso ao comércio local, escolas e serviços essenciais, esta casa é ideal para quem busca viver bem, em um imóvel novo e pronto para morar. Nova e apta ser financiada por banco. Entre em contato e agende agora mesmo sua visita
 
 ---
 
@@ -18420,7 +18485,7 @@ Excelente localização, bem pertinho da pracinha de Santa Rosa, bairro totalmen
 
 **Descrição:**
 
-Encontrar uma boa casa, independente e com documentação toda regular não é tarefa fácil! Ainda mais uma casa bem construída, com boa localização e poucos detalhes! Mas, se seu objetivo é uma casa assim, bem vindo ao seu novo lar. Tem clientes que não abrem mão de um quintal, e se tiver lazer, melhor ainda. Essa bela casa está localizada num bairro residencial, com muitos benefícios, tais como: proximidade com o Centro da Cidade, comércio e serviços em geral, curta distância até as mais belas praias; com diversas escolas e bom fluxo de trânsito local. E talvez o mais importante: Bom preço e uma condição de pagamento favorável. Com 30 ou 40% de entrada, o proprietário ouve e estuda uma proposta de parcelamento direto, talvez em até umas 50 parcelas com ou sem reforços anuais. Casa boa com condição de pagamento não aperece todos os dias! Gostou? Vamos agendar uma visita presencial!
+Encontrar uma boa casa, independente e com documentação toda regular não é tarefa fácil! Ainda mais uma casa bem construída, com boa localização e poucos detalhes! Mas, se seu objetivo é uma casa assim, bem vindo ao seu novo lar. Tem clientes que não abrem mão de um quintal, e se tiver lazer, melhor ainda. Essa bela casa está localizada num bairro residencial, com muitos benefícios, tais como: proximidade com o Centro da Cidade, comércio e serviços em geral, curta distância até as mais belas praias; com diversas escolas e bom fluxo de trânsito local. E talvez o mais importante: Bom preço e uma condição de pagamento favorável. Além de possuir 15 placas solares, o que gera muita economia de energia. Com 30 ou 40% de entrada, o proprietário ouve e estuda uma proposta de parcelamento direto, talvez em até umas 50 parcelas com ou sem reforços anuais. Casa boa com condição de pagamento não aperece todos os dias! Gostou? Vamos agendar uma visita presencial!
 
 ---
 
