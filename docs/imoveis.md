@@ -1,17 +1,14 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 16/12/2026 às 01:02. Total de imóveis disponíveis: 946.
-Venda: 918. Aluguel: 28.
+Atualizado em 16/12/2026 às 16:16. Total de imóveis disponíveis: 947.
+Venda: 919. Aluguel: 28.
 
 ## O que mudou desde a última atualização
 
 - Novos imóveis: 1
-- Saíram do site (vendidos, alugados ou retirados): 2
-- Mudaram de preço: 0
-
-Imóveis que não estão mais disponíveis:
-- Apartamento para Alugar com 3 quartos, 113m² (código Aluguel-10296) — INDISPONÍVEL
-- Apartamento para Alugar com 1 quarto, 45m² (código Aluguel-10666) — INDISPONÍVEL
+- Saíram do site (vendidos, alugados ou retirados): 0
+- Mudaram de preço: 1
+  - Apartamento à Venda com 4 quartos, 146m²: de R$ 1.800.000 para R$ 1.700.000
 
 ---
 
@@ -6460,6 +6457,28 @@ Apartamento de Luxo à Venda - Palazzi Bacutia, Enseada Azul, Guarapari (ES) Des
 
 ---
 
+## Apartamento à Venda com 5 quartos, 150m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/1922550345407736/ipyrqjk2yjiyyzflymi0mgjk_md.jpg)
+
+- **Código:** 10697
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Enseada Azul, Guarapari/ES
+- **Preço:** R$ 4.600.000
+- **Quartos:** 5
+- **Banheiros:** 4
+- **Vagas:** 3
+- **Área:** 150 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-5-quartos-enseada-azul-guarapari-es-150m2-id-10697
+
+**Descrição:**
+
+Uma oportunidade para quem busca sofisticação, conforto e uma localização privilegiada em um dos endereços mais desejados de Guarapari. Com 150 m² de área, este apartamento oferece uma planta ampla e muito bem distribuída, composta por 4 quartos, sendo 2 suítes, além de um excelente quarto reversível, que proporciona versatilidade para diferentes necessidades. A varanda de frente para o mar da Praia de Peracanga é um convite para apreciar a paisagem e viver a experiência única de estar pertinho do mar. A ventilação cruzada garante ainda mais conforto e bem-estar aos ambientes. O imóvel conta ainda com 3 vagas de garagem e será entregue montado e mobiliado, pronto para morar! Uma combinação especial de espaço, localização e qualidade de vida na Enseada Azul. Entre em contato e conheça de perto este imóvel exclusivo!
+
+---
+
 ## Apartamento à Venda com 4 quartos, 218m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17287898905966511/ldcddsi2yja1mzvmowvjotew_md.jpg)
@@ -12241,6 +12260,28 @@ Viva com conforto e tenha o mar como cenário todos os dias. Este excelente apar
 
 ---
 
+## Apartamento à Venda com 4 quartos, 146m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305117078936043/dls0fyo2yja1nzkzymexotrj_md.jpg)
+
+- **Código:** 10518
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 1.700.000
+- **Quartos:** 4
+- **Banheiros:** 4
+- **Vagas:** 2
+- **Área:** 146 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-4-quartos-praia-do-morro-guarapari-es-146m2-id-10518
+
+**Descrição:**
+
+Apartamento à venda de 04 quartos, 02 vagas com vista na Praia do Morro, Guarapari/ES. Imagine acordar todos os dias com o azul do mar como cenário da sua janela. Este excelente apartamento reúne exatamente aquilo que os compradores mais procuram: localização privilegiada, ambientes amplos, vista permanente para o oceano e o conforto de um imóvel pensado para viver bem. Localizado na parte mais tranquila da Praia do Morro, o apartamento oferece uma vista panorâmica espetacular que acompanha praticamente toda a orla de Guarapari, proporcionando uma sensação única de exclusividade e qualidade de vida. Com uma planta generosa, os ambientes são amplos, muito bem distribuídos, iluminados naturalmente e extremamente ventilados. A varanda gourmet integrada à sala se transforma em um verdadeiro camarote particular para contemplar o nascer do sol sobre o mar ou receber amigos e familiares com todo conforto. Destaques do imóvel - 4 quartos amplos, sendo suítes confortáveis - Sala de estar e jantar integradas, com excelente iluminação natural - Varanda gourmet fechada em vidro, com vista panorâmica para o mar - Cozinha espaçosa e funcional, com excelente circulação - Dependência completa de serviço - Banheiros amplos e bem distribuídos - Ambientes climatizados e muito bem conservados - 2 vagas de garagem privativas - Prédio de excelente padrão construtivo Mais do que um apartamento, este imóvel oferece uma experiência de morar de frente para uma das praias mais desejadas do Espírito Santo. A Praia do Morro é reconhecida por sua completa infraestrutura urbana, oferecendo supermercados, restaurantes, cafeterias, farmácias, escolas, padarias e uma ampla variedade de comércio, tudo a poucos minutos de caminhada. Além disso, está próxima ao Parque Natural Municipal Morro da Pescaria, um dos cartões-postais de Guarapari, ideal para quem aprecia natureza, trilhas e praias preservadas. Seja para morar com conforto, aproveitar momentos inesquecíveis em família ou investir em uma das regiões mais valorizadas da cidade, esta é uma oportunidade que reúne localização, vista e qualidade construtiva em um único imóvel. Agende sua visita e venha conhecer pessoalmente tudo o que este apartamento tem a oferecer.
+
+---
+
 ## Apartamento à Venda com 3 quartos, 102m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17294163859340154/taktwe42yja1ngu3mmuxndjm_md.jpg)
@@ -12457,28 +12498,6 @@ Viver de frente para o mar nunca foi tão estratégico. Apresento este apartamen
 **Descrição:**
 
 Descubra o privilégio de viver em um dos empreendimentos mais desejados de Guarapari. Um novo conceito de moradia, unindo arquitetura contemporânea, conforto e uma localização estratégica na charmosa Praia da Cerca, ao lado da tradicional Praia do Morro. Desde o seu lançamento, o empreendimento se destacou por antecipar o potencial de valorização da região, tornando-se referência para quem busca qualidade de vida e excelente investimento. Projetado para proporcionar bem-estar em todos os momentos, o condomínio conta com duas torres e uma completa estrutura de lazer distribuída em diferentes ambientes, oferecendo aos moradores a sensação de viver em um verdadeiro clube particular. O apartamento anunciado está localizado em andar elevado, proporcionando uma vista privilegiada para o mar e para a belíssima Praia da Cerca, um dos cenários mais tranquilos e agradáveis de Guarapari, ideal para momentos de lazer, descanso e convivência em família. Além da vista espetacular, o imóvel oferece acabamento de alto padrão, ambientes modernos e toda a qualidade construtiva que consolidou o edifício como um dos empreendimentos mais valorizados da cidade. Se você procura um imóvel que reúna conforto, exclusividade, localização privilegiada e excelente potencial de valorização, esta é uma oportunidade que merece sua atenção. Agende uma visita e venha conhecer de perto tudo o que este incrível empreendimento tem a oferecer. Seu novo lar, de frente para uma das praias mais bonitas de Guarapari, espera por você.
-
----
-
-## Apartamento à Venda com 4 quartos, 146m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305117078936043/dls0fyo2yja1nzkzymexotrj_md.jpg)
-
-- **Código:** 10518
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 1.800.000
-- **Quartos:** 4
-- **Banheiros:** 4
-- **Vagas:** 2
-- **Área:** 146 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-4-quartos-praia-do-morro-guarapari-es-146m2-id-10518
-
-**Descrição:**
-
-Apartamento à venda de 04 quartos, 02 vagas com vista na Praia do Morro, Guarapari/ES. Imagine acordar todos os dias com o azul do mar como cenário da sua janela. Este excelente apartamento reúne exatamente aquilo que os compradores mais procuram: localização privilegiada, ambientes amplos, vista permanente para o oceano e o conforto de um imóvel pensado para viver bem. Localizado na parte mais tranquila da Praia do Morro, o apartamento oferece uma vista panorâmica espetacular que acompanha praticamente toda a orla de Guarapari, proporcionando uma sensação única de exclusividade e qualidade de vida. Com uma planta generosa, os ambientes são amplos, muito bem distribuídos, iluminados naturalmente e extremamente ventilados. A varanda gourmet integrada à sala se transforma em um verdadeiro camarote particular para contemplar o nascer do sol sobre o mar ou receber amigos e familiares com todo conforto. Destaques do imóvel - 4 quartos amplos, sendo suítes confortáveis - Sala de estar e jantar integradas, com excelente iluminação natural - Varanda gourmet fechada em vidro, com vista panorâmica para o mar - Cozinha espaçosa e funcional, com excelente circulação - Dependência completa de serviço - Banheiros amplos e bem distribuídos - Ambientes climatizados e muito bem conservados - 2 vagas de garagem privativas - Prédio de excelente padrão construtivo Mais do que um apartamento, este imóvel oferece uma experiência de morar de frente para uma das praias mais desejadas do Espírito Santo. A Praia do Morro é reconhecida por sua completa infraestrutura urbana, oferecendo supermercados, restaurantes, cafeterias, farmácias, escolas, padarias e uma ampla variedade de comércio, tudo a poucos minutos de caminhada. Além disso, está próxima ao Parque Natural Municipal Morro da Pescaria, um dos cartões-postais de Guarapari, ideal para quem aprecia natureza, trilhas e praias preservadas. Seja para morar com conforto, aproveitar momentos inesquecíveis em família ou investir em uma das regiões mais valorizadas da cidade, esta é uma oportunidade que reúne localização, vista e qualidade construtiva em um único imóvel. Agende sua visita e venha conhecer pessoalmente tudo o que este apartamento tem a oferecer.
 
 ---
 
