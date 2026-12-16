@@ -1,13 +1,17 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 15/12/2026 às 02:52. Total de imóveis disponíveis: 947.
-Venda: 917. Aluguel: 30.
+Atualizado em 16/12/2026 às 01:02. Total de imóveis disponíveis: 946.
+Venda: 918. Aluguel: 28.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 3
-- Saíram do site (vendidos, alugados ou retirados): 0
+- Novos imóveis: 1
+- Saíram do site (vendidos, alugados ou retirados): 2
 - Mudaram de preço: 0
+
+Imóveis que não estão mais disponíveis:
+- Apartamento para Alugar com 3 quartos, 113m² (código Aluguel-10296) — INDISPONÍVEL
+- Apartamento para Alugar com 1 quarto, 45m² (código Aluguel-10666) — INDISPONÍVEL
 
 ---
 
@@ -28,28 +32,6 @@ Venda: 917. Aluguel: 30.
 **Descrição:**
 
 APARTAMENTO QUARTO E SALA NO CENTRO DE GUARAPARI, PRÓXIMO A SUPERMERCADO, FARMÁCIA, BANCOS, CORREIOS, PRAIA, incluso o Condomínio, IPTU, água.
-
----
-
-## Apartamento para Alugar com 1 quarto, 45m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/12181263509551/etsktk02yjblzdywntlmowvl_md.jpg)
-
-- **Código:** 10666
-- **Finalidade:** Aluguel
-- **Tipo:** Apartamento
-- **Bairro:** Centro, Guarapari/ES
-- **Preço:** R$ 2.000
-- **Quartos:** 1
-- **Banheiros:** 1
-- **Vagas:** 1
-- **Área:** 45 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-1-quarto-centro-guarapari-es-45m2-id-10666
-
-**Descrição:**
-
-🏡 ALUGUEL ANUAL – CENTRO DE GUARAPARI Excelente oportunidade para quem busca praticidade, conforto e uma ótima localização! Apartamento de quarto e sala Prédio novo Elevador 1 vaga de garagem Rua tranquila e residencial Próximo a comércios, supermercados, restaurantes e tudo o que você precisa no dia a dia. More no coração de Guarapari, com a comodidade de ter tudo pertinho de você! Entre em contato para mais informações e agende uma visita!
 
 ---
 
@@ -94,28 +76,6 @@ Apartamento composto por 3 quartos, sendo 2 suítes, sala de estar e jantar, coz
 **Descrição:**
 
 Apartamento novo dois quartos, suite, mobiliado, lazer completo, centro de Guarapari Se você busca morar em um condomínio com lazer completo e segurança 24 horas, essa é uma excelente oportunidade! Estrategicamente localizado, no Centro da cidade e penas pequenos passos de distância da Praia mais linda da cidade, Praia das Castnaheiras. Ideal para quem deseja investir em temporada. Para quem deseja morar, além de contar com fácil acesso a escolas, mercados e serviços para o seu dia a dia. O apartamento se divide em sala com varanda, dois quartos com varanda, sendo uma suíte com e blindex, banheiro social, cozinha com armário e área de serviço separada. O condomínio oferece piscina com hidromassagem, sauna, sala de jogos, brinquedoteca, espaço gourmet, garantindo momentos de lazer para toda a família.
-
----
-
-## Apartamento para Alugar com 3 quartos, 113m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17302766765700237/oh3jn882yja1nzawzdq4mjvm_md.jpg)
-
-- **Código:** 10296
-- **Finalidade:** Aluguel
-- **Tipo:** Apartamento
-- **Bairro:** Centro, Guarapari/ES
-- **Preço:** R$ 4.500
-- **Quartos:** 3
-- **Banheiros:** 2
-- **Vagas:** 3
-- **Área:** 113 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-3-quartos-centro-guarapari-es-113m2-id-10296
-
-**Descrição:**
-
-Apartamento para locação anual no Centro de Guarapari, com excelente localização Amplo apartamento com 113m² de área privativa, totalmente mobiliado, ideal para quem busca conforto, praticidade e a conveniência de entrar e morar. O imóvel conta com 3 quartos, sendo 1 suíte, além de uma planta bem distribuída que valoriza a ventilação e a iluminação natural. A sala é espaçosa e integrada à varanda com sol da manhã, criando um ambiente acolhedor e funcional. Localizado a apenas uma rua da praia, em uma das regiões mais valorizadas de Guarapari, o apartamento oferece fácil acesso a comércios, serviços, restaurantes e conveniências do dia a dia. A cozinha é ampla, equipada, com área de serviço separada e dependência completa (quarto de empregada), garantindo mais praticidade e organização. Diferenciais do imóvel: - 113m² de área privativa - Totalmente mobiliado - 3 quartos (1 suíte) - Ampla varanda com sol da manhã - Cozinha espaçosa e equipada - Área de serviço independente + dependência - Excelente ventilação e iluminação natural Agende sua visita e venha conhecer esse excelente imóvel pronto para morar. Critérios para locação: - Análise cadastral - Seguro fiança
 
 ---
 
@@ -3825,6 +3785,28 @@ House Imóveis apresenta: Apartamento com 3 quartos, sendo 1 suíte, que reúne 
 
 ---
 
+## Apartamento à Venda com 3 quartos, 173m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/1240387106982281/kbmsde2ywzjytlinjc5nwjj_md.jpg)
+
+- **Código:** 13
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 1.500.000
+- **Quartos:** 3
+- **Banheiros:** 3
+- **Vagas:** 2
+- **Área:** 173 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-centro-guarapari-es-173m2-id-13
+
+**Descrição:**
+
+Se você busca espaço, conforto e localização privilegiada, esta é uma excelente oportunidade em Guarapari! Com aproximadamente 173,12 m² de área privativa, o apartamento possui uma planta generosa e muito bem distribuída, ideal para famílias que valorizam ambientes amplos e também para quem busca um imóvel com potencial de rentabilidade. São 3 quartos, sendo 1 suíte, sala ampla com excelente iluminação natural, cozinha com copa integrada, 3 banheiros, dependência completa de serviço, área de serviço independente e varandas que proporcionam ótima ventilação e luminosidade. O imóvel conta ainda com 2 vagas de garagem amplas e uma área de lazer com piscina e churrasqueira. O edifício dispõe de elevador, oferecendo mais comodidade aos moradores. Um dos grandes diferenciais é a localização: a poucos passos da Praia da Areia Preta, em uma das regiões mais tradicionais e valorizadas de Guarapari. Uma excelente opção para morar com conforto ou investir no mercado imobiliário do litoral capixaba. Entre em contato com a House Imobiliária e agende sua visita!
+
+---
+
 ## Apartamento à Venda com 3 quartos, 127m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/13425220348590/uprlslg2yjfmzmu1zdk1odhi_md.jpg)
@@ -3887,28 +3869,6 @@ Que belíssimo imóvel temos aqui!!! Do tipo que encanta as pessoas mais exigent
 **Descrição:**
 
 Localizado em um edifício de frente para a Praia dos Namorados, este excelente apartamento lateral reúne conforto, exclusividade e uma localização privilegiada. A praia é conhecida por suas águas calmas e ambiente acolhedor, sendo um dos cartões-postais da cidade. Com apenas 2 apartamentos por andar, o imóvel oferece mais privacidade e tranquilidade para toda a família. O apartamento conta com: * 3 quartos, sendo 2 suítes; * Sala ampla integrada à varanda com vista para o mar; * Lavabo; * Banheiro social; * Cozinha espaçosa; * Área de serviço; * Dependência completa de empregada; * 2 vagas de garagem. O condomínio oferece uma infraestrutura completa para proporcionar mais conforto e lazer aos moradores: * Portaria 24 horas; * 2 elevadores; * Sauna; * Espaço gourmet; * Salão de festas; * Sala de jogos. Tudo isso em uma das melhores localizações do centro de Guarapari, a poucos passos das praias mais charmosas da cidade, além de restaurantes, comércio, serviços e toda a conveniência que você precisa no dia a dia. Agende sua visita e descubra o prazer de viver com o mar como cenário todos os dias.
-
----
-
-## Apartamento à Venda com 3 quartos, 173m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/1240387106982281/kbmsde2ywzjytlinjc5nwjj_md.jpg)
-
-- **Código:** 13
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Centro, Guarapari/ES
-- **Preço:** R$ 1.500.000
-- **Quartos:** 3
-- **Banheiros:** 3
-- **Vagas:** 2
-- **Área:** 173 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-centro-guarapari-es-173m2-id-13
-
-**Descrição:**
-
-Se você busca espaço, conforto e localização privilegiada, esta é uma excelente oportunidade em Guarapari! Com aproximadamente 173,12 m² de área privativa, o apartamento possui uma planta generosa e muito bem distribuída, ideal para famílias que valorizam ambientes amplos e também para quem busca um imóvel com potencial de rentabilidade. São 3 quartos, sendo 1 suíte, sala ampla com excelente iluminação natural, cozinha com copa integrada, 3 banheiros, dependência completa de serviço, área de serviço independente e varandas que proporcionam ótima ventilação e luminosidade. O imóvel conta ainda com 2 vagas de garagem amplas e uma área de lazer com piscina e churrasqueira. O edifício dispõe de elevador, oferecendo mais comodidade aos moradores. Um dos grandes diferenciais é a localização: a poucos passos da Praia da Areia Preta, em uma das regiões mais tradicionais e valorizadas de Guarapari. Uma excelente opção para morar com conforto ou investir no mercado imobiliário do litoral capixaba. Entre em contato com a House Imobiliária e agende sua visita!
 
 ---
 
@@ -8546,6 +8506,28 @@ Este imóvel é perfeito para quem busca conforto, lazer e bem-estar para toda a
 **Descrição:**
 
 Quer morar na beira mar? Deseja ter a praia como seu quintal particular? Aqui você pode transformar seu sonho em realidade! Esse apartamento tem tudo que você e sua família precisa para uma viver harmonioso e cheio de memórias alegres e contagiantes! São dois quartos mais uma DCE (dependência completa), um 3° quarto com acesso pela cozinha; uma sala ampla, uma suíte, um quarto, hall de circulação, cozinha grande e bem equipada, área de serviço bem ventilada, varanda com vista para o mar para seus bate papos em família, tudo isso somado a uma área de lazer no prédio abrangendo piscina com vista mar, churrasqueira, sauna e chuveirão! Além de contar com uma vaga de garagem marcadinha e portaria 24h para sua segurança e conforto. É ou não irresistível? A localização é extremamente estratégica, com acesso imediato a todo o comércio local, trazendo ainda mais comodidade ao seu viver saudável! Interessou? Entre em contato agora mesmo conosco, venha desfrutar do melhor da vida em Guarapari!
+
+---
+
+## Apartamento à Venda com 2 quartos, 84m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/2788928170451226/kwai47g2yjixnzlhzjg2ytq3_md.jpg)
+
+- **Código:** 10690
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 750.000
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Vagas:** 1
+- **Área:** 84 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-praia-do-morro-guarapari-es-84m2-id-10690
+
+**Descrição:**
+
+Apartamento a venda em Guarapari na Praia do Morro Apartamento totalmente reformado à venda em Guarapari conforto, elegância e localização privilegiada. Este apartamento exclusivo à venda em Guarapari oferece o equilíbrio perfeito entre sofisticação, funcionalidade e praticidade. Totalmente reformado, o imóvel recebeu um projeto de iluminação moderno e clean, além de acabamentos de altíssima qualidade que valorizam cada ambiente. A sala e a cozinha são integradas, criando um espaço amplo e acolhedor, ideal para o convívio diário. O apartamento conta com três quartos, sendo uma suíte espaçosa, um quarto adicional e um quarto reversível que pode ser usado como escritório ou closet. Todos os cômodos possuem móveis planejados de excelente padrão, garantindo organização e conforto. O imóvel dispõe ainda de uma vaga de garagem fixa e coberta. Localizado em um prédio com elevador, o apartamento tem sol da manhã, vista agradável de frente para a rua e fica em andar baixo, oferecendo praticidade e comodidade no dia a dia. Sua localização é um grande diferencial: próximo à Avenida Paris, uma das regiões mais valorizadas da cidade, com fácil acesso a restaurantes, supermercados, farmácias e diversos comércios. Entre em contato com a House e agende sua visita com um dos nossos corretores.
 
 ---
 
