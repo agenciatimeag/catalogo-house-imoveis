@@ -1,14 +1,17 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 16/12/2026 às 16:16. Total de imóveis disponíveis: 947.
-Venda: 919. Aluguel: 28.
+Atualizado em 17/12/2026 às 12:31. Total de imóveis disponíveis: 945.
+Venda: 917. Aluguel: 28.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 1
-- Saíram do site (vendidos, alugados ou retirados): 0
-- Mudaram de preço: 1
-  - Apartamento à Venda com 4 quartos, 146m²: de R$ 1.800.000 para R$ 1.700.000
+- Novos imóveis: 0
+- Saíram do site (vendidos, alugados ou retirados): 2
+- Mudaram de preço: 0
+
+Imóveis que não estão mais disponíveis:
+- Terreno/Lote à Venda com 10600m² (código Venda-10649) — INDISPONÍVEL
+- Casa à Venda com 2 quartos, 360m² (código Venda-10242) — INDISPONÍVEL
 
 ---
 
@@ -15716,28 +15719,6 @@ A casa é recuada, possui estilo colonial com varanda frontal coberta ampla e fi
 
 ---
 
-## Casa à Venda com 2 quartos, 360m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17302149324732532/l06f3og2yja1nmrhndvlnznl_md.jpg)
-
-- **Código:** 10242
-- **Finalidade:** Venda
-- **Tipo:** Casa
-- **Bairro:** Santa Mônica, Guarapari/ES
-- **Preço:** R$ 620.000
-- **Quartos:** 2
-- **Banheiros:** 2
-- **Vagas:** 3
-- **Área:** 360 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/casa-a-venda-2-quartos-santa-monica-guarapari-es-360m2-id-10242
-
-**Descrição:**
-
-A CASA IDEAL PARA QUEM NÃO ABRE MÃO DE ESPAÇO, PRIVACIDADE E MOMENTOS INESQUECÍVEIS EM FAMÍLIA Se você procura um imóvel pronto para viver bem, receber família e amigos com conforto e ainda investir em qualidade de vida, essa propriedade foi pensada exatamente para você. Com um amplo terreno gramado, a casa oferece uma atmosfera acolhedora e funcional, perfeita para quem deseja sair do comum e conquistar um verdadeiro refúgio particular. - Destaques do imóvel: - Amplo quintal gramado - ideal para lazer, crianças e pets - Área gourmet completa com churrasqueira e espaço de convivência - Piscina com deck, perfeita para momentos de descanso e confraternizações - Varanda espaçosa integrada à área externa - Ambientes bem distribuídos, trazendo conforto e privacidade - Excelente incidência de luz natural e ventilação Aqui, cada detalhe convida você a desacelerar, aproveitar o dia e viver experiências que vão além de uma simples moradia. - Imóvel ideal para compradores exigentes, que buscam: - espaço real de lazer - privacidade - potencial para moradia ou casa de veraneio - investimento sólido em qualidade de vida Se você está realmente em busca de um imóvel diferenciado e pronto para proporcionar bons momentos, essa pode ser a oportunidade certa.
-
----
-
 ## Casa à Venda com 3 quartos, 135m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17285050903695943/svheubc2yja1mmfkowvjmmuy_md.jpg)
@@ -18730,24 +18711,6 @@ Descubra o equilíbrio perfeito entre natureza, exclusividade e localização! E
 **Descrição:**
 
 Se você busca um lugar tranquilo, rodeado pela natureza e com muito potencial, este terreno é ideal! Com 1.060m², a área possui diversas árvores frutíferas como laranja, limão, mexerica, cacau, acerola e muito mais. Um rio com uma charmosa queda d?água faz divisa com o terreno, trazendo uma atmosfera de paz e os sons relaxantes da natureza a todo momento. A região conta com energia elétrica e água de nascente, garantindo praticidade sem abrir mão do contato direto com o meio ambiente. Excelente opção para quem deseja investir em uma área promissora ou construir um cantinho especial para descanso e lazer. Entre em contato para mais informações e agende sua visita!
-
----
-
-## Terreno/Lote à Venda com 10600m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/1922764747234566/xy6nmdi2yja3mtm0mdixntux_md.jpg)
-
-- **Código:** 10649
-- **Finalidade:** Venda
-- **Tipo:** Terreno/Lote
-- **Bairro:** Camurugi, Guarapari/ES
-- **Preço:** R$ 5.500.000
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/terreno-lote-a-venda-10600m2-camurugi-guarapari-es-id-10649
-
-**Descrição:**
-
-Excelente propriedade com 10.600 m&#039; de terreno, localizada em região privilegiada de Camurugi, com acesso asfaltado até a portaria. Próximo ao Clube da AABB, o local combina conforto, praticidade e contato direto com a natureza. O sítio conta com rampa para lancha e jet ski, pier para embarcações de ate 26 pés, galpão para barco e praia particular, ideal para quem busca lazer, privacidade e momentos inesquecíveis à beira do canal. Com 45 metros de frente para o canal, a propriedade oferece uma vista encantadora e acesso direto à água um verdadeiro refúgio para quem ama o estilo de vida náutico. Perfeito para quem deseja investir em exclusividade ou viver com tranquilidade em meio à natureza. Entre em contato com a House Imóveis e agende uma visita.
 
 ---
 
