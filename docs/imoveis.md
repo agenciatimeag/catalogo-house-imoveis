@@ -1,17 +1,18 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 17/12/2026 às 12:31. Total de imóveis disponíveis: 945.
-Venda: 917. Aluguel: 28.
+Atualizado em 18/12/2026 às 12:32. Total de imóveis disponíveis: 948.
+Venda: 919. Aluguel: 29.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 0
+- Novos imóveis: 5
 - Saíram do site (vendidos, alugados ou retirados): 2
-- Mudaram de preço: 0
+- Mudaram de preço: 1
+  - Apartamento à Venda com 3 quartos, 109m²: de R$ 890.000 para R$ 950.000
 
 Imóveis que não estão mais disponíveis:
-- Terreno/Lote à Venda com 10600m² (código Venda-10649) — INDISPONÍVEL
-- Casa à Venda com 2 quartos, 360m² (código Venda-10242) — INDISPONÍVEL
+- Apartamento à Venda com 3 quartos, 151m² (código Venda-10223) — INDISPONÍVEL
+- Apartamento à Venda com 3 quartos, 117m² (código Venda-8925) — INDISPONÍVEL
 
 ---
 
@@ -382,6 +383,27 @@ Apresentamos esta belíssima casa duplex recém-construída, localizada em uma d
 **Descrição:**
 
 Bem-vindo à casa mais charmosa de Santa Mônica, onde o azul e a brisa do mar se fundem para criar uma experiência de vida verdadeiramente única. Aninhada em uma cidade encantadora, esta residência de três andares oferece o cenário perfeito para quem busca paz, conforto e experiências com vista mar. Você será recebido por uma atmosfera de serenidade e elegância. O primeiro contato convida você a relaxar e descontrair em uma espaçosa área de estar, que se abre para uma ampla área de lazer de madeira com vista deslumbrante do mar, além de um luxuoso ofurô que convida você a relaxar enquanto contempla o horizonte marítimo. Este espaço é perfeito para desfrutar de momentos preciosos com amigos e familiares. As três suítes espaçosas estão localizadas no terceiro andar, cada uma oferecendo acesso privativo a varandas isoladas. Os quartos são santuários de tranquilidade, equipados ar condicionado e banheiros com acabamentos rústicos que combinam muito com o estilo praiano. A Casa também oferece comodidades exclusivas, incluindo uma cozinha gourmet totalmente equipada, perfeita para preparar refeições deliciosas com ingredientes frescos locais, e uma área de jantar elegante com vista para o mar. Além disso, a casa conta com duas vagas de garagem, proporcionando conveniência e segurança para seus veículos. Venha descobrir o verdadeiro significado do luxo com uma linda vista mar. Aqui, cada momento é uma celebração da beleza natural e da serenidade do oceano, criando lembranças que durarão para sempre.
+
+---
+
+## Cobertura para Alugar com 3 quartos
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17289824583798444/gmptko2yja1m2q3zji1zgjm_md.jpg)
+
+- **Código:** 9120
+- **Finalidade:** Aluguel
+- **Tipo:** Cobertura
+- **Bairro:** Enseada Azul, Guarapari/ES
+- **Preço:** R$ 5.500
+- **Quartos:** 3
+- **Banheiros:** 4
+- **Vagas:** 2
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/cobertura-para-alugar-3-quartos-enseada-azul-guarapari-es-id-9120
+
+**Descrição:**
+
+Cobertura para Aluguel na Praia de Peracanga - 3 Suítes - Jacuzzi na Varanda - Área de Lazer no Condomínio Descubra o privilégio de morar na Praia de Peracanga, em uma cobertura exclusiva, perfeita para quem busca conforto e qualidade de vida. Esta unidade de 3 suítes é ideal para quem valoriza espaço e privacidade. A ampla varanda com jacuzzi oferece um refúgio particular, perfeito para relaxar após um dia na praia. O prédio conta com uma completa área de lazer, proporcionando momentos de diversão e bem-estar para toda a família. Com localização privilegiada, você estará a poucos passos da areia e perto dos melhores restaurantes, bares e opções de entretenimento de Guarapari. Aproveite a tranquilidade e a beleza natural que só a Praia de Peracanga pode oferecer. *Destaques do Imóvel:* - 3 suítes amplas - Varanda com jacuzzi - Prédio com área de lazer completa - Sem mobília, para você decorar ao seu gosto - Localização privilegiada, a poucos metros da praia Agende sua visita e viva a experiência única de morar em uma das melhores praias de Guarapari!
 
 ---
 
@@ -1122,6 +1144,27 @@ Apartamento de 02 Quartos (01 suíte) + Quarto de empregada à Venda a poucos me
 **Descrição:**
 
 Ótima oportunidade para morar ou investir no coração de Guarapari! Apartamento simples, com 2 quartos e 2 banheiros, localizado no melhor ponto da cidade, perto de tudo: comércio, farmácias, supermercados, bancos e praias. 2 quartos 2 banheiros Sala arejada Cozinha funcional Localização privilegiada, no centro de Guarapari Ideal para quem busca praticidade no dia a dia e a comodidade de estar em uma das regiões mais valorizadas da cidade. Não perca essa chance! Agende já sua visita.
+
+---
+
+## Apartamento à Venda com 2 quartos, 50m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/91329686712591/bzeeghs2yji1mjmzmdeyzjm5_md.jpg)
+
+- **Código:** 10700
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 495.000
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Área:** 50 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-centro-guarapari-es-50m2-id-10700
+
+**Descrição:**
+
+Apartamento 2 quartos sendo uma suíte, todo reformado, mobiliado e a um quarteirão da Praia das Castanheiras. Excelente oportunidade para quem busca conforto, praticidade e uma localização privilegiada em Guarapari! O imóvel conta com 2 quartos, além de um terceiro quarto de serviço, oferecendo mais espaço e versatilidade para sua família. Localizado a apenas 30 metros do tradicional Beco da Fome, com acesso rápido à charmosa Praia das Castanheiras, você estará pertinho do mar e de tudo o que precisa no dia a dia. Localização privilegiada, com portaria 24 horas e ampla variedade de comércios nas proximidades, como farmácias, bancos, restaurantes, pizzarias e lojas em geral. More ou invista em uma das regiões mais desejadas de Guarapari, com a comodidade de fazer praticamente tudo a pé!
 
 ---
 
@@ -2795,25 +2838,25 @@ Apartamento 2 Quartos com Vista Mar na Praia das Castanheiras Viva o melhor do C
 
 ---
 
-## Apartamento à Venda com 3 quartos, 151m²
+## Apartamento à Venda com 2 quartos, 83m²
 
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17301940936506311/iicjs82yja1nmnkmzbiymu2_md.jpg)
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/2954608247460724/tal5kfi2yji0mdbkzjlhogjm_md.jpg)
 
-- **Código:** 10223
+- **Código:** 10699
 - **Finalidade:** Venda
 - **Tipo:** Apartamento
 - **Bairro:** Centro, Guarapari/ES
-- **Preço:** R$ 920.000
-- **Quartos:** 3
-- **Banheiros:** 3
-- **Vagas:** 2
-- **Área:** 151 m²
+- **Preço:** R$ 950.000
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Vagas:** 6
+- **Área:** 83 m²
 - **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-centro-guarapari-es-151m2-id-10223
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-centro-guarapari-es-83m2-id-10699
 
 **Descrição:**
 
-Este excelente imóvel conta com 3 quartos, sendo 1 suíte, além de 2 vagas de garagem, oferecendo conforto e praticidade para toda a família. Localizado no coração de Guarapari, você estará próximo a comércios, bancos, restaurantes, escolas e a poucos passos da praia, garantindo comodidade no dia a dia e qualidade de vida. O Centro de Guarapari é uma das regiões mais valorizadas da cidade, com constante crescimento e forte demanda tanto para moradia quanto para investimento. A infraestrutura completa e a facilidade de acesso fazem com que os imóveis nessa região apresentem excelente liquidez e potencial de valorização ao longo do tempo. Ideal para quem busca morar bem ou investir com segurança em uma das localizações mais desejadas do litoral capixaba. Entre em contato para mais informações e agende sua visita!
+Apartamento à venda no Centro de Guarapari com 2 quartos e área de lazer. Localizado no Centro de Guarapari, este apartamento conta com 2 quartos, sendo 1 suíte, sala espaçosa, varanda gourmet, cozinha funcional, área de serviço separada e 1 vaga de garagem. Fica perto de praias, supermercados, farmácias, bancos e comércios, em um condomínio com piscina, sauna, academia, salão de festas, cozinha gourmet e churrasqueiras. Ótima opção de imóvel em Guarapari para morar ou investir. Entre em contato com a House e agende sua visita.
 
 ---
 
@@ -5792,6 +5835,28 @@ Apresentamos este excelente apartamento à venda na charmosa Praia de Peracanga,
 **Descrição:**
 
 Amplo apartamento de 3 quartos, sendo 1 suite, sala , cozinha americana, banheiro social, area de serviço, varanda, 2 vagas, piscina, sauna, churrasqueira, espaço gourmet, portaria 24 hs., na Praia da Peracanga.
+
+---
+
+## Apartamento à Venda com 3 quartos, 118m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/93631359518069/e5zptn02yji1mmmyzgi3nzvi_md.jpg)
+
+- **Código:** 10701
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Enseada Azul, Guarapari/ES
+- **Preço:** R$ 1.690.000
+- **Quartos:** 3
+- **Banheiros:** 4
+- **Vagas:** 2
+- **Área:** 118 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-enseada-azul-guarapari-es-118m2-id-10701
+
+**Descrição:**
+
+Apartamento 3 suítes com vista para o mar e para a lagoa no Residencial La Sofia, Enseada Azul 118,14 m² de apartamento novo, nunca habitado, na coluna 3 do Residencial La Sofia, um dos empreendimentos mais novos da Enseada Azul, a poucos metros da Praia de Peracanga. São 3 suítes, sala ampla integrada à varanda gourmet envidraçada, cozinha, área de serviço e lavabo. No total, 3 varandas, sendo uma gourmet e outra com SPA privativo, perfeita para relaxar apreciando a vista. E que vista: de um lado o mar da Enseada Azul, do outro a lagoa. Um cenário que muda ao longo do dia e valoriza cada ambiente do apartamento. Acabamento de alto padrão, ambientes claros e bem ventilados, piso em porcelanato e infraestrutura pronta para você montar o apartamento do seu jeito. Na cobertura, lazer completo para toda a família, com piscina e vista panorâmica para o mar. Características do imóvel: • 118,14 m² • 3 suítes • 3 banheiros + 1 lavabo • Sala ampla integrada • 3 varandas, sendo 1 gourmet e 1 com SPA privativo • Cozinha e área de serviço • Vista para o mar e para a lagoa • Lazer completo na cobertura, com piscina • Apartamento novo, nunca habitado • Localização privilegiada na Enseada Azul, próximo à Praia de Peracanga Entre em contato e agende sua visita. Letícia Almeida | CRECI 14928 F
 
 ---
 
@@ -9524,28 +9589,6 @@ Apartamento Completo com Vista Panorâmica para Guarapari - Seu Refúgio com Pô
 
 ---
 
-## Apartamento à Venda com 3 quartos, 109m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17306108138073245/ebg9a6q2yja1n2qxyjmxndgy_md.jpg)
-
-- **Código:** 10604
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 890.000
-- **Quartos:** 3
-- **Banheiros:** 3
-- **Vagas:** 2
-- **Área:** 109 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-109m2-id-10604
-
-**Descrição:**
-
-Imagine morar pertinho do mar, com conforto, praticidade e tudo o que você precisa ao seu redor! Este amplo apartamento de 109,60 m² de área privativa está localizado na Praia do Morro, em frente à rua, com sol da manhã e excelente iluminação natural. Destaques do imóvel: 03 quartos, sendo 01 suíte; Sala e copa conjugadas, proporcionando um ambiente amplo; Banheiro social; Cozinha funcional; Área de serviço; Varanda espaçosa para aproveitar bons momentos; 02 vagas de garagem, um diferencial que faz toda a diferença! Localização privilegiada, na quadra do mar! Próximo a restaurantes, supermercados, farmácias, posto de gasolina e comércio em geral, oferecendo praticidade para o dia a dia e mais comodidade para aproveitar tudo o que a Praia do Morro tem de melhor. Uma excelente oportunidade para quem busca espaço, localização e qualidade de vida, seja para morar, desfrutar das férias ou investir no litoral capixaba! Entre em contato e agende sua visita!
-
----
-
 ## Apartamento à Venda com 3 quartos, 90m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17299632417800110/c2xjonq2yja1njnjzwu4zjri_md.jpg)
@@ -9851,6 +9894,28 @@ Viva com mais conforto e praticidade neste excelente apartamento, localizado na 
 **Descrição:**
 
 Você está diante de uma excelente oportunidade, tanto para quem deseja morar perto da praia quanto para quem não deixa passar um excelente investimento! Temos uma oportunidade de negociação num prédio novinho, entregue dia 16/01/2026. O prédio está pronto para você morar, basta mobiliar do seu jeito, a seu gosto e desfrutar de toda estrutura desse condomínio! E se precisar de ajuda para montar o seu apartamento, temos profissionais qualificados para te indicar, e ainda podemos acompanhar todo esse processo bem de perto, tudo isso para você ficar tranquilo! Segue alguns benefícios desse imóvel: *Ventilação Nordeste e abrangência do Sol matutino; *Prédio novinho (com garantia da construtora); *Excelente localização, já validada ; *Ideal para monetizar com locação de temporada; *A poucos passos da Praia mais charmosa da região (Praia do Morro); *Condomínio com lazer completo; *Elevador moderno, vaga de garagem ampla; *Condição facilitada: Entrada de 30 a 40% e saldo a negociar; *Financiamento próprio, sem burocracia; Tudo isso e muito mais Curtiu essa opção? Faz o seguinte: faz contato aqui e agende sua visita! será um prazer te apresentar seu mais novo imóvel na Praia do Morro!
+
+---
+
+## Apartamento à Venda com 3 quartos, 109m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17306108138073245/ebg9a6q2yja1n2qxyjmxndgy_md.jpg)
+
+- **Código:** 10604
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 950.000
+- **Quartos:** 3
+- **Banheiros:** 3
+- **Vagas:** 2
+- **Área:** 109 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-109m2-id-10604
+
+**Descrição:**
+
+Imagine morar pertinho do mar, com conforto, praticidade e tudo o que você precisa ao seu redor! Este amplo apartamento de 109,60 m² de área privativa está localizado na Praia do Morro, em frente à rua, com sol da manhã e excelente iluminação natural. Destaques do imóvel: 03 quartos, sendo 01 suíte; Sala e copa conjugadas, proporcionando um ambiente amplo; Banheiro social; Cozinha funcional; Área de serviço; Varanda espaçosa para aproveitar bons momentos; 02 vagas de garagem, um diferencial que faz toda a diferença! Localização privilegiada, na quadra do mar! Próximo a restaurantes, supermercados, farmácias, posto de gasolina e comércio em geral, oferecendo praticidade para o dia a dia e mais comodidade para aproveitar tudo o que a Praia do Morro tem de melhor. Uma excelente oportunidade para quem busca espaço, localização e qualidade de vida, seja para morar, desfrutar das férias ou investir no litoral capixaba! Entre em contato e agende sua visita!
 
 ---
 
@@ -11775,28 +11840,6 @@ Apartamento Amplo com Vista para o Mar e Lazer na Cobertura Excelente apartament
 **Descrição:**
 
 Você já imaginou acordar todas as manhãs com os raios do sol acariciando suavemente seu rosto, enquanto uma brisa revigorante do mar preenche o seu novo lar? Bem-vindo ao seu refúgio na deslumbrante na Praia do Morro, em Guarapari. Este magnífico apartamento de 3 quartos, sendo 2 suítes, é uma verdadeira joia à beira-mar. Com duas vagas de garagem para acomodação com conforto dos seus veículos, você terá a comodidade e a praticidade que merece. Imagine poder desfrutar de um espaço amplo e arejado, onde a luz natural se espalha delicadamente em cada canto, criando uma atmosfera de paz e serenidade. A vista deslumbrante que se estende diante dos seus olhos, com o mar azul se fundindo com o céu em um horizonte infinito, é simplesmente inigualável. Cada dia será uma nova experiência para os seus sentidos, um convite para viver intensamente cada momento neste paraíso à beira-mar. Não perca a oportunidade de tornar este apartamento o seu novo lar. Com uma localização privilegiada, uma vista de tirar o fôlego e um ambiente inundado de luz e brisa marinha, este é o lugar onde os seus sonhos se tornam realidade. Agende agora mesmo uma visita, será uma satisfação te apresentar seu novo lar na praia!
-
----
-
-## Apartamento à Venda com 3 quartos, 117m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17287985779073416/w0v9lnw2yja1mzy0zmnmmda0_md.jpg)
-
-- **Código:** 8925
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 1.470.000
-- **Quartos:** 3
-- **Banheiros:** 3
-- **Vagas:** 2
-- **Área:** 117 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-117m2-id-8925
-
-**Descrição:**
-
-Este apartamento de 117m² com 3 suítes de frente para o mar é o sonho de muitos. Totalmente voltado para o sol da manhã, seu novo lar promete dias iluminados e repletos de bem-estar. Características do Apartamento: 3 Suítes: Confortáveis e espaçosas, todas com vista para o mar, proporcionando privacidade e uma atmosfera relaxante. Sala de Estar e Jantar: Ampla e integrada, perfeita para receber amigos e familiares, além de contar com um lavabo para maior comodidade. Varanda: Um espaço encantador para relaxar e apreciar a deslumbrante vista para o mar. Cozinha e Área de Serviço: Bem equipadas e funcionais, facilitando as tarefas do dia a dia. 2 Vagas de Garagem: Espaçosas e de fácil manobra, oferecendo praticidade e segurança. Localização Privilegiada: Situado na Praia do Morro, o apartamento oferece fácil acesso à praia, além de estar próximo a comércios e serviços essenciais. Aproveite ao máximo a vida à beira-mar com a conveniência de ter tudo ao seu alcance. Este é o lugar perfeito para viver momentos inesquecíveis com sua família e amigos. Venha conhecer e se encantar com sua nova casa!
 
 ---
 
@@ -17373,6 +17416,27 @@ Cobertura Duplex Exclusiva com Vista Panorâmica na Bacutia - Enseada Azul, Guar
 **Descrição:**
 
 Cobertura a Venda na Praia de PeracangaCobertura linear, bem pertinho das mais belas praias de Guarapari.Composta por 3 suítes com varanda mais dependência completa de empregada, sala ampla, 2 excelentes varandas com vista (uma delas gourmet), cozinha espaçosa, área de serviço, banheiro social e 3 vagas de garagem.Imediações: Início de Peracanga
+
+---
+
+## Cobertura à Venda com 3 quartos
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17289824583798444/gmptko2yja1m2q3zji1zgjm_md.jpg)
+
+- **Código:** 9120
+- **Finalidade:** Venda
+- **Tipo:** Cobertura
+- **Bairro:** Enseada Azul, Guarapari/ES
+- **Preço:** R$ 2.800.000
+- **Quartos:** 3
+- **Banheiros:** 4
+- **Vagas:** 2
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/cobertura-a-venda-3-quartos-enseada-azul-guarapari-es-id-9120
+
+**Descrição:**
+
+Cobertura para Aluguel na Praia de Peracanga - 3 Suítes - Jacuzzi na Varanda - Área de Lazer no Condomínio Descubra o privilégio de morar na Praia de Peracanga, em uma cobertura exclusiva, perfeita para quem busca conforto e qualidade de vida. Esta unidade de 3 suítes é ideal para quem valoriza espaço e privacidade. A ampla varanda com jacuzzi oferece um refúgio particular, perfeito para relaxar após um dia na praia. O prédio conta com uma completa área de lazer, proporcionando momentos de diversão e bem-estar para toda a família. Com localização privilegiada, você estará a poucos passos da areia e perto dos melhores restaurantes, bares e opções de entretenimento de Guarapari. Aproveite a tranquilidade e a beleza natural que só a Praia de Peracanga pode oferecer. *Destaques do Imóvel:* - 3 suítes amplas - Varanda com jacuzzi - Prédio com área de lazer completa - Sem mobília, para você decorar ao seu gosto - Localização privilegiada, a poucos metros da praia Agende sua visita e viva a experiência única de morar em uma das melhores praias de Guarapari!
 
 ---
 
