@@ -1,18 +1,16 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 18/12/2026 às 12:32. Total de imóveis disponíveis: 948.
-Venda: 919. Aluguel: 29.
+Atualizado em 19/12/2026 às 11:50. Total de imóveis disponíveis: 951.
+Venda: 921. Aluguel: 30.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 5
-- Saíram do site (vendidos, alugados ou retirados): 2
-- Mudaram de preço: 1
-  - Apartamento à Venda com 3 quartos, 109m²: de R$ 890.000 para R$ 950.000
+- Novos imóveis: 4
+- Saíram do site (vendidos, alugados ou retirados): 1
+- Mudaram de preço: 0
 
 Imóveis que não estão mais disponíveis:
-- Apartamento à Venda com 3 quartos, 151m² (código Venda-10223) — INDISPONÍVEL
-- Apartamento à Venda com 3 quartos, 117m² (código Venda-8925) — INDISPONÍVEL
+- Apartamento à Venda com 2 quartos, 71m² (código Venda-10442) — INDISPONÍVEL
 
 ---
 
@@ -488,6 +486,25 @@ Casa localizada na Praia do Morro na avenida Oceânica para residência e fins c
 **Descrição:**
 
 Excelente imóvel no bairro Santa Margarida contendo 2 Galpões sendo 1 coberto de laje e outro aberto ideal para deposito de gás( já que não tem cobertura) cada galpão tem 180 mts2 e o que contem cobertura tem um pé direito de 4,5 metros de altura, você consegue entrar com caminhão dentro dele.na parte superior tem uma linda casa 2 quartos sala cozinha área de serviço e área gourmet montada. Como a casa fica no final da área do terreno toda a laje de um dos galpões serve de quintal para a casa, podendo ser usado para a construção de novas casas para locação ou simplesmente fazer paisagismo e colocar uma piscina por exemplo. Imóvel ideal para quem deseja morar bem e ter seu ponto comercial ou receber um aluguel todo mês.Este Imóvel está localizado a poucos metros de creches escolas de do condomínio morada das cássias, que fica localizado no bairro Kubitschek.Guarapari é um município brasileiro no litoral do estado do Espírito Santo, Região Sudeste do país. Localiza-se na Região Metropolitana de Vitória.
+
+---
+
+## Ponto Comercial/Loja para Alugar
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17278594121766793/sokf182yja1mtfhmtjjyjbi_md.jpg)
+
+- **Código:** 7894
+- **Finalidade:** Aluguel
+- **Tipo:** Ponto Comercial/Loja
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 2.190
+- **Banheiros:** 1
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/ponto-comercial-loja-para-alugar-centro-guarapari-es-id-7894
+
+**Descrição:**
+
+Loja com sobreloja, na Joaquim da Silva Lima, na melhor localização do centro de Guarapari, com banheiro, cozinha, 39m, próximo a lojas, farmácias, bancos. Ideal para comércio com atendimento, estoque, manutenção, atelier, call center, atividades on line e outras.
 
 ---
 
@@ -6746,6 +6763,28 @@ Apartamento de 2 quartos à venda, Conforto, praticidade e excelente custo-benef
 
 ---
 
+## Apartamento à Venda com 2 quartos, 52m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17304006801828121/rczlvo42yja1nzrlntu4zjy4_md.jpg)
+
+- **Código:** 10409
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Kubitschek, Guarapari/ES
+- **Preço:** R$ 320.000
+- **Quartos:** 2
+- **Banheiros:** 1
+- **Vagas:** 1
+- **Área:** 52 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-kubitschek-guarapari-es-52m2-id-10409
+
+**Descrição:**
+
+Localizado no bairro Santa Margarida/Kubistchek, bairro totalmente residencial, próximo a ponto de ônibus, escolas, mercados, etc.. Apartamento em andar alto, posição sol da manhã, com pequena vista para o mar. Composto por 02 quartos, sala, cozinha, área de serviço, banheiro social, varanda e 01 vaga de garagem demarcada. Prédio com portaria 24 horas, elevadores, sistema de monitoramento, piscina, churrasqueiras, salão de festas, lavanderia e playground. Aceita financiamento bancário e financia pelo programa Minha Casa Minha Vida.
+
+---
+
 ## Apartamento à Venda com 2 quartos, 75m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17293333619482881/mejjmxm2yja1ngiznge2yzvl_md.jpg)
@@ -7867,28 +7906,6 @@ Apartamento de 02 quartos com vaga de garagem de frente para a rua a Venda na Pr
 **Descrição:**
 
 O desejo de chegar na varanda e ver o mar já pode ser realizado nesse imóvel! Perto do mar o suficiente para uma pequena caminhada, e ainda assim sem precisar enfrentar o tumulto dos dias mais cheios no auge do verão! É o tipo de imóvel que quem quer a praia, mas quer ter um tempo de descanso também. São 2 quartos, sendo 1 suíte, sala ampla com varanda frente rua com vista mar, posicionada para o sol da manhã e com uma ventilação maravilhosa, cozinha integrada com a lavanderia; os quartos estão posicionados de esquina e garantem vista mar também das janelas. O imóvel será vendido de porteira fechada, garantindo uma melhor negociação, você precisará apenas da roupa do corpo. Uma excelente oportunidade para quem busca praticidade, conforto e um imóvel pronto para aproveitar na Praia do Morro. Entre em contato agora mesmo e agende sua visita! Venha conhecer seu novo refúgio na Praia do Morro!
-
----
-
-## Apartamento à Venda com 2 quartos, 71m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17304348341301832/yzukmm2yja1nzyzyju5ymfj_md.jpg)
-
-- **Código:** 10442
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 525.000
-- **Quartos:** 2
-- **Banheiros:** 3
-- **Vagas:** 1
-- **Área:** 71 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-praia-do-morro-guarapari-es-71m2-id-10442
-
-**Descrição:**
-
-Apartamento de 02 Quartos (sendo 01 suíte) + Suíte de empregada e Área externa lateral na Praia do Morro Localizado na Avenida Praiana, bem pertinho de supermercados, padarias, farmácias, restaurantes e comercio em geral. A poucos metros da orla da praia. Imóvel de primeiro andar de escada, composto por 02 quartos (sendo 01 suíte) + Suíte de empregada, sala, cozinha, banheiro social, área de serviço, varanda de frente para a rua e área externa lateral. Possui 01 vaga de garagem marcada. Prédio com condomínio barato, interfone e localização privilegiada.
 
 ---
 
@@ -12872,6 +12889,28 @@ Se você busca qualidade de vida, praticidade e uma vista deslumbrante para o ma
 **Descrição:**
 
 Apartamento à venda de 04 Suíte, 02 vaga com vista na Praia do Morro, Guarapari/ES. Apartamento à venda de 04 Suíte, 02 vaga com vista na Praia do Morro, Guarapari/ES. Excelente localização com ótima estrutura, com restaurantes, bares, sorveterias, farmácias, supermercados, academias, bancos, com muitas alternativas de gastronomia, entretenimento, compras e lazer, conta com : 04 quartos sendo 04 suítes; Suíte master com acesso a varanda e Hidromassagem; Sala ampla e varanda frente ao mar da Praia do Morro; Semi mobiliado; Cozinha, área de serviço e DCE; 02 vagas de garagem; Condomínio possui: Portaria 24hs; 02 elevadores; Sauna; Piscina; Salão de jogos; Salão de festas; Excelente escolha para você e sua família!
+
+---
+
+## Apartamento à Venda com 3 quartos, 111m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17303055513401120/njqxqfo2yja1nzeyzte1ngrj_md.jpg)
+
+- **Código:** 10324
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 2.150.000
+- **Quartos:** 3
+- **Banheiros:** 2
+- **Vagas:** 2
+- **Área:** 111 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-111m2-id-10324
+
+**Descrição:**
+
+Apartamento frente mar, finamente mobiliado e decorado, com móveis e eletrodomésticos de altíssima qualidade. São 03 quartos, sendo 01 suíte, ampla sala de estar/jantar, cozinha planejada, banheiro social, área de serviço e área técnica para split. O imóvel conta ainda com 03 varandas, incluindo uma incrível varanda gourmet com fechamento em vidro na varanda frontal, proporcionando uma vista panorâmica espetacular do mar e de Guarapari. - 02 vagas de garagem - Área de lazer completa - Vista mar permanente - Ambientes modernos e sofisticados - Frente mar Um imóvel exclusivo para quem busca viver com conforto, elegância e uma paisagem única todos os dias!
 
 ---
 
@@ -18241,6 +18280,25 @@ A poucos passos da Praia da Areia Preta, no Centro de Guarapari, este flat de 37
 **Descrição:**
 
 Loft Mobiliado no Centro de Guarapari | Alta Rentabilidade o Ano Todo | A 2 Quadras do Mar Se você busca praticidade, localização estratégica e excelente retorno financeiro, este loft no Centro de Guarapari é a escolha perfeita. Totalmente mobiliado, pronto para uso imediato ou locação, ele é ideal para quem deseja investir com segurança e ter renda durante o ano inteiro. A alta procura por imóveis compactos e bem localizados garante excelente taxa de ocupação, tanto para temporada quanto para aluguel mensal. Localizado na rua do shopping e a apenas 2 quadras do mar, você estará no coração da cidade, cercado por supermercados, farmácias, restaurantes, bancos e todo o comércio local - um dos pontos mais valorizados e desejados por turistas e moradores. Mesmo sem vaga de garagem, a localização compensa com facilidade de acesso a tudo a pé, o que é um grande diferencial para quem busca praticidade e mobilidade. - Destaques do imóvel: - Totalmente mobiliado - Pronto para morar ou alugar - Alta rentabilidade comprovada - Localização privilegiada no Centro - A poucos passos do mar Uma excelente oportunidade para quem quer investir em um imóvel compacto, com baixo custo de manutenção e alto potencial de retorno. - Entre em contato e saiba mais!
+
+---
+
+## Ponto Comercial/Loja à Venda
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17278594121766793/sokf182yja1mtfhmtjjyjbi_md.jpg)
+
+- **Código:** 7894
+- **Finalidade:** Venda
+- **Tipo:** Ponto Comercial/Loja
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 238.000
+- **Banheiros:** 1
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/ponto-comercial-loja-a-venda-centro-guarapari-es-id-7894
+
+**Descrição:**
+
+Loja com sobreloja, na Joaquim da Silva Lima, na melhor localização do centro de Guarapari, com banheiro, cozinha, 39m, próximo a lojas, farmácias, bancos. Ideal para comércio com atendimento, estoque, manutenção, atelier, call center, atividades on line e outras.
 
 ---
 
