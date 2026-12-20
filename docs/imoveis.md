@@ -1,16 +1,16 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 19/12/2026 às 11:50. Total de imóveis disponíveis: 951.
+Atualizado em 20/12/2026 às 11:59. Total de imóveis disponíveis: 951.
 Venda: 921. Aluguel: 30.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 4
+- Novos imóveis: 1
 - Saíram do site (vendidos, alugados ou retirados): 1
 - Mudaram de preço: 0
 
 Imóveis que não estão mais disponíveis:
-- Apartamento à Venda com 2 quartos, 71m² (código Venda-10442) — INDISPONÍVEL
+- Apartamento à Venda com 1 quarto, 60m² (código Venda-10507) — INDISPONÍVEL
 
 ---
 
@@ -752,28 +752,6 @@ Está buscando uma opção de quarto-sala no Centro de Guarapari? um imóvel que
 **Descrição:**
 
 Excelente oportunidade para morar ou investir em uma das localizações mais desejadas de Guarapari! Este apartamento de 1 quarto está localizado no tradicional Edifício Guarapari Center, de frente para o mar, proporcionando uma vista privilegiada e toda a praticidade de viver no Centro da cidade. A região oferece infraestrutura completa, com restaurantes, padarias, supermercados, farmácias, bancos e comércio em geral, além de fácil acesso às principais praias de Guarapari. Você faz praticamente tudo a pé, unindo conforto, mobilidade e qualidade de vida. Imóveis de 1 quarto com localização frente mar possuem alta procura durante todo o ano, tanto para moradia quanto para locação por temporada, tornando-se uma excelente opção para quem busca rentabilidade e valorização patrimonial. A escassez de imóveis com essa característica no Centro contribui para que esse tipo de apartamento mantenha uma forte demanda e excelente potencial de valorização. Seja para aproveitar momentos inesquecíveis à beira-mar ou para realizar um investimento sólido, este imóvel reúne localização privilegiada, praticidade e grande potencial de retorno. Entre em contato e agende sua visita. Venha conhecer de perto essa excelente oportunidade no Centro de Guarapari!
-
----
-
-## Apartamento à Venda com 1 quarto, 60m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305026980950728/u8nd942yja1nzhlmthjytu5_md.jpg)
-
-- **Código:** 10507
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Centro, Guarapari/ES
-- **Preço:** R$ 340.000
-- **Quartos:** 1
-- **Banheiros:** 1
-- **Vagas:** 1
-- **Área:** 60 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-1-quarto-centro-guarapari-es-60m2-id-10507
-
-**Descrição:**
-
-Imagine acordar todos os dias com uma vista permanente para o mar e ter a praia literalmente aos seus pés. Este excelente apartamento de 60 m², localizado no Centro de Guarapari, oferece conforto, praticidade e uma localização privilegiada para morar ou investir. - Destaques do imóvel: 1 quarto amplo; Sala espaçosa e bem iluminada; Cozinha funcional; Banheiro social; Área de serviço; Frente total para o mar, com vista deslumbrante; 60 m² de área privativa. - Excelente oportunidade de investimento Ideal para moradia, veraneio ou locação por temporada, em uma região com alta procura durante todo o ano. - Entre em contato e agende sua visita. Venha conhecer de perto este apartamento e se encantar com a vista e a localização!
 
 ---
 
@@ -7199,6 +7177,28 @@ Viva o melhor da Enseada Azul em um apartamento que une conforto, sofisticação
 **Descrição:**
 
 Localizado na principal avenida do Centro de Guarapari, este apartamento é ideal para quem valoriza praticidade, conforto e a conveniência de fazer tudo a pé. Próximo às praias, supermercados, farmácias, restaurantes, bancos e comércio em geral, o imóvel oferece uma rotina muito mais funcional e agradável. Com 85 m² muito bem distribuídos, o apartamento foi totalmente reformado e apresenta ambientes modernos, confortáveis e prontos para morar. São 2 quartos, além de um cômodo reversível que pode ser utilizado como escritório, quarto extra ou sala íntima, adaptando-se facilmente às necessidades do dia a dia. A sala é ampla, bem iluminada e integrada à vista para o mar, um dos grandes diferenciais do imóvel. A cozinha possui armários planejados, assim como os quartos, trazendo mais organização e praticidade. O apartamento combina funcionalidade com um ambiente acolhedor, perfeito para quem busca qualidade de vida no Centro da cidade. Uma excelente escolha para moradia, segunda residência ou investimento em uma das regiões mais valorizadas e procuradas de Guarapari.
+
+---
+
+## Apartamento à Venda com 1 quarto, 50m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/186405786799498/ygehrvs2yji2oty5ndjinthk_md.jpg)
+
+- **Código:** 10703
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Parque da Areia Preta, Guarapari/ES
+- **Preço:** R$ 480.000
+- **Quartos:** 1
+- **Banheiros:** 1
+- **Vagas:** 1
+- **Área:** 50 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-1-quarto-parque-da-areia-preta-guarapari-es-50m2-id-10703
+
+**Descrição:**
+
+Excelente oportunidade para morar ou investir em uma das regiões mais valorizadas e práticas de Guarapari! Apartamento com 50,50 m², composto por 1 quarto, sala, cozinha e banheiro, oferecendo conforto e praticidade em uma localização privilegiada no Centro da cidade. O imóvel conta ainda com vaga de garagem, área de lazer no condomínio e uma linda vista para o canal, proporcionando mais qualidade de vida e comodidade no dia a dia. Uma excelente opção para quem busca praticidade, lazer e uma localização estratégica, próximo ao comércio, serviços e às principais conveniências da região. Entre em contato para mais informações e agende sua visita!
 
 ---
 
