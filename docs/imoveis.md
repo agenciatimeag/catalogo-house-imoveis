@@ -1,16 +1,18 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 20/12/2026 às 11:59. Total de imóveis disponíveis: 951.
+Atualizado em 21/12/2026 às 15:23. Total de imóveis disponíveis: 951.
 Venda: 921. Aluguel: 30.
 
 ## O que mudou desde a última atualização
 
 - Novos imóveis: 1
 - Saíram do site (vendidos, alugados ou retirados): 1
-- Mudaram de preço: 0
+- Mudaram de preço: 2
+  - Apartamento à Venda com 2 quartos, 80m²: de R$ 450.000 para R$ 470.000
+  - Casa à Venda com 4 quartos, 450m²: de R$ 4.500.000 para R$ 4.700.000
 
 Imóveis que não estão mais disponíveis:
-- Apartamento à Venda com 1 quarto, 60m² (código Venda-10507) — INDISPONÍVEL
+- Casa à Venda com 4 quartos, 294m² (código Venda-10097) — INDISPONÍVEL
 
 ---
 
@@ -1098,28 +1100,6 @@ Estúdio Reformado a 30 Metros da Praia da Areia Preta em Guarapari: Uma Oportun
 
 ---
 
-## Apartamento à Venda com 2 quartos, 80m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17298996431102728/bkvyjzw2yja1nje1mzc3y2fk_md.jpg)
-
-- **Código:** 9951
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Centro, Guarapari/ES
-- **Preço:** R$ 450.000
-- **Quartos:** 2
-- **Banheiros:** 2
-- **Vagas:** 1
-- **Área:** 80 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-centro-guarapari-es-80m2-id-9951
-
-**Descrição:**
-
-Apartamento de 02 Quartos (01 suíte) + Quarto de empregada à Venda a poucos metros do Centro de Guarapari- ES Apartamento de 02 Quartos (01 suíte) + Quarto de empregada à Venda a poucos metros do Centro de Guarapari-ES Localizado no Bairro São Judas Tadeu, bem pertinho do Centro da cidade, com uma boa vizinhança. Imóvel em segundo andar de escada, completamente reformado, composto por 02 quartos (sendo 01 suíte) + quarto de empregada, sala ampla, cozinha, banheiro social e área de serviço. Vendido semi mobiliado, já com armários planejados e móveis fixos. Prédio com estacionamento rotativo. Na House Imobiliária, o imóvel dos seus sonhos está mais perto do que você imagina! Com três escritórios localizados no Centro, na Praia do Morro e na Enseada Azul, estamos sempre prontos para atender você com agilidade, segurança e um atendimento personalizado que faz a diferença. Nossa equipe é formada por profissionais experientes, que conhecem profundamente o mercado local e estão preparados para apresentar as melhores oportunidades, sempre com transparência, ética e foco nas suas necessidades. Seja para comprar ou vender, oferecemos as melhores oportunidades do mercado, com total transparência e a confiança de quem conhece cada detalhe da nossa região. House Imobiliária ? confiança e oportunidade em cada negócio.
-
----
-
 ## Apartamento à Venda com 2 quartos, 50m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17294738455921886/sydnquy2yja1ntbimtdlzjix_md.jpg)
@@ -1139,6 +1119,28 @@ Apartamento de 02 Quartos (01 suíte) + Quarto de empregada à Venda a poucos me
 **Descrição:**
 
 Ótima oportunidade para morar ou investir no coração de Guarapari! Apartamento simples, com 2 quartos e 2 banheiros, localizado no melhor ponto da cidade, perto de tudo: comércio, farmácias, supermercados, bancos e praias. 2 quartos 2 banheiros Sala arejada Cozinha funcional Localização privilegiada, no centro de Guarapari Ideal para quem busca praticidade no dia a dia e a comodidade de estar em uma das regiões mais valorizadas da cidade. Não perca essa chance! Agende já sua visita.
+
+---
+
+## Apartamento à Venda com 2 quartos, 80m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17298996431102728/bkvyjzw2yja1nje1mzc3y2fk_md.jpg)
+
+- **Código:** 9951
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 470.000
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Vagas:** 1
+- **Área:** 80 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-centro-guarapari-es-80m2-id-9951
+
+**Descrição:**
+
+Localizado no Bairro São Judas Tadeu, bem pertinho do Centro da cidade, com uma boa vizinhança. Imóvel em segundo andar de escada, completamente reformado, composto por 02 quartos (sendo 01 suíte) + quarto de empregada, sala ampla, cozinha, banheiro social e área de serviço. Vendido semi mobiliado, já com armários planejados e móveis fixos. Prédio com estacionamento rotativo. Na House Imobiliária, o imóvel dos seus sonhos está mais perto do que você imagina! Com três escritórios localizados no Centro, na Praia do Morro e na Enseada Azul, estamos sempre prontos para atender você com agilidade, segurança e um atendimento personalizado que faz a diferença. Nossa equipe é formada por profissionais experientes, que conhecem profundamente o mercado local e estão preparados para apresentar as melhores oportunidades, sempre com transparência, ética e foco nas suas necessidades. Seja para comprar ou vender, oferecemos as melhores oportunidades do mercado, com total transparência e a confiança de quem conhece cada detalhe da nossa região. House Imobiliária ? confiança e oportunidade em cada negócio.
 
 ---
 
@@ -8283,6 +8285,28 @@ Viva o melhor da Praia do Morro com conforto, segurança e praticidade neste lin
 
 ---
 
+## Apartamento à Venda com 2 quartos, 62m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/193433847516287/s3ldjeq2yji2yjiwodnhmmvm_md.jpg)
+
+- **Código:** 10704
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 650.000
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Vagas:** 1
+- **Área:** 62 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-praia-do-morro-guarapari-es-62m2-id-10704
+
+**Descrição:**
+
+Imagina chegar num apartamento e não precisar incluir nada, nenhum item, nadinha. Isso facilita sua decisão na hora de comprar um imóvel não é verdade? Agora pensa que além de não precisar incluir nada, você ainda irá desfrutar de uma vista livre para o horizonte e o mar para apreciar. É exatamente isso que esse imóvel poderá te proporcionar! O apartamento conta com 2 quartos, sendo uma suíte, bem organizados, vista livre, ampla e com excelente ventilação e iluminação natural. Posicionado para o sol da manhã, o imóvel não sofre incidência de sol poente. Conta também com fechamento de varanda, e já está mobiliado e e bem decorado! O prédio é mais novo, moderno e com 2 elevadores rápidos, além de ter portaria presencial durante o dia e portaria virtual a noite. Tem também uma excelente vaga de garagem marcada, além de box na garagem! Sem dúvidas uma excelente opção de imóvel aqui na Praia do Morro! Curtiu? Agende agora mesmo uma visita com um de nossos corretores, seu próximo estilo de vida começa aqui!
+
+---
+
 ## Apartamento à Venda com 3 quartos, 89m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17304411302189831/ek5u2ba2yja1nzy3ytu5nji4_md.jpg)
@@ -14401,7 +14425,7 @@ Conforto, praticidade e ambientes bem iluminados para você e sua família! Em r
 - **Finalidade:** Venda
 - **Tipo:** Casa
 - **Bairro:** Lameirão, Guarapari/ES
-- **Preço:** R$ 4.500.000
+- **Preço:** R$ 4.700.000
 - **Quartos:** 4
 - **Banheiros:** 6
 - **Vagas:** 2
@@ -15731,28 +15755,6 @@ Entendi, aqui está uma descrição refinada para a divulgação da casa à vend
 **Descrição:**
 
 Imagine acordar todos os dias a poucos passos de uma das praias mais bonitas e valorizadas do Espírito Santo. Essa é a oportunidade perfeita para você que busca morar bem, ter uma casa de veraneio inesquecível ou conquistar uma excelente renda com aluguel por temporada! Destaques do Imóvel: - 125 m² de área construída com excelente distribuição. - Recém-construída: Acabamento moderno, estrutura impecável e zero custo com reformas. - Localização privilegiada na icônica Praia de Castelhanos (Anchieta - ES), famosa por suas piscinas naturais e infraestrutura completa. - Próximo com a mineradora Samarco atrai profissionais que buscam moradia fixa na região.
-
----
-
-## Casa à Venda com 4 quartos, 294m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17300381420855587/zzogsw2yja1njziymq2zmzl_md.jpg)
-
-- **Código:** 10097
-- **Finalidade:** Venda
-- **Tipo:** Casa
-- **Bairro:** Pria do Morro, Guarapari/ES
-- **Preço:** R$ 950.000
-- **Quartos:** 4
-- **Banheiros:** 5
-- **Vagas:** 4
-- **Área:** 294 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/casa-a-venda-4-quartos-pria-do-morro-guarapari-es-294m2-id-10097
-
-**Descrição:**
-
-Pensa num lugar tranquilo, com aquela sensação de sossego e paz! Agora imagina que esse lugar está no acesso de umas das mais belas praias da região! A Praia dos Adventistas. Pensou? É um lugar assim que você está buscando? Ah, posso te dizer ainda que aqui espaço não falta, estamos te apresentando uma casa muito bem desenhada, espaçosa, fresca com uma ventilação nordeste, aquela brisa que vem do mar, contínua! São 4 suítes gigantes; um banheiro social enorme, cozinha ampla, área de serviço com espaço para organizar tudo da casa, sala gigante, varanda, quintal, terraço e sacada, uma casa completa. Com espaço para você completar uma área gourmet ao seu gosto! Ao todo são 3 andares de área construída, sobre um terreno de 252m2. Aqui, temos vagas para até uns 4 carros, vizinhança pacata, e muito sossego! Qualidade de vida de verdade! A poucos passos, já temos comércio ao redor, completo, acesso à praia do Morro e toda conveniência necessária ao seu dia-dia. Interessou? Vamos agendar uma visita?
 
 ---
 
