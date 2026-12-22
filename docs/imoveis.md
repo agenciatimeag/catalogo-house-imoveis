@@ -1,18 +1,19 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 21/12/2026 às 15:23. Total de imóveis disponíveis: 951.
-Venda: 921. Aluguel: 30.
+Atualizado em 22/12/2026 às 13:21. Total de imóveis disponíveis: 949.
+Venda: 919. Aluguel: 30.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 1
-- Saíram do site (vendidos, alugados ou retirados): 1
+- Novos imóveis: 0
+- Saíram do site (vendidos, alugados ou retirados): 2
 - Mudaram de preço: 2
-  - Apartamento à Venda com 2 quartos, 80m²: de R$ 450.000 para R$ 470.000
-  - Casa à Venda com 4 quartos, 450m²: de R$ 4.500.000 para R$ 4.700.000
+  - Apartamento à Venda com 2 quartos, 80m²: de R$ 600.000 para R$ 580.000
+  - Casa à Venda com 3 quartos, 80m²: de R$ 650.000 para R$ 800.000
 
 Imóveis que não estão mais disponíveis:
-- Casa à Venda com 4 quartos, 294m² (código Venda-10097) — INDISPONÍVEL
+- Casa à Venda com 3 quartos, 162m² (código Venda-9680) — INDISPONÍVEL
+- Casa à Venda com 3 quartos, 300m² (código Venda-8370) — INDISPONÍVEL
 
 ---
 
@@ -13478,7 +13479,7 @@ Uma oportunidade diferenciada para quem busca amplitude, vista para o mar, excel
 - **Finalidade:** Venda
 - **Tipo:** Apartamento
 - **Bairro:** Prainha de Muquiçaba, Guarapari/ES
-- **Preço:** R$ 600.000
+- **Preço:** R$ 580.000
 - **Quartos:** 2
 - **Banheiros:** 3
 - **Vagas:** 1
@@ -14439,28 +14440,6 @@ Casa incrível em terreno de 1.500 m2, com 450 m2 de área construída, perfeita
 
 ---
 
-## Casa à Venda com 3 quartos, 80m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17273261448343620/xj7g0ko2yja0zmnjyzczzwqw_md.jpg)
-
-- **Código:** 4424
-- **Finalidade:** Venda
-- **Tipo:** Casa
-- **Bairro:** Meaípe, Guarapari/ES
-- **Preço:** R$ 650.000
-- **Quartos:** 3
-- **Banheiros:** 2
-- **Vagas:** 6
-- **Área:** 80 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/casa-a-venda-3-quartos-meaipe-guarapari-es-80m2-id-4424
-
-**Descrição:**
-
-Excelente casa linear para você que busca conforto e sossego e um único lugar! Casa composta por três quartos , sala ampla com cozinha estilo americano, área de serviço ,coberta com laje e telhado colonial ,com estrutura para segundo pavimento dando mais estilo ainda esse imóvel! Sua área externa tem 360 metros quadrados sendo totalmente Gramado ,com estilo de casa de praia, sabe aquele local aconchegante confortável para você poder levar a sua família este é o lugar! A House Desenvolvimento Imobiliário tem mais opções de apartamentos, casas residenciais, terrenos e lojas para venda, além de empreendimentos em construção ou lançamentos na planta na Praia do Morro, Centro, Enseada Azul e em outras regiões de Guarapari. Aqui você encontra milhares de ofertas para encontrar o imóvel que mais combina com seu estilo de vida.Negocie seu imóvel de forma totalmente online na House Desenvolvimento Imobiliário , com segurança e tranquilidade. Na House Desenvolvimento Imobiliário você consegue comprar um imóvel em Guarapari mesmo não estando na cidade e com a praticidade de fazer tudo online, direto do seu computador ou smartphone. Nós criamos soluções inovadoras para simplificar a relação de proprietários, inquilinos e compradores com o mercado imobiliário.Dentre todos os atrativos turísticos de Guarapari, a culinária capixaba merece uma atenção especial. Dos vários pratos baseados em frutos do mar, destacam-se a moqueca capixaba, a torta capixaba, e a caranguejada.Famosa internacionalmente, a moqueca capixaba é o prato mais conhecido da culinária do Espírito Santo. O nome &quot;moqueca&quot; designa um estilo de preparar o alimento que consiste no cozimento sem água apenas com os vegetais e frutos do mar. Ao contrário da moqueca baiana, a capixaba não leva azeite de dendê e nem leite de coco.Logo em seguida, vem a torta capixaba, preparada com vários frutos do mar, como siri desfiado, camarão, ostra e sururu, além de bacalhau e palmito. É prato tradicionalmente consumido durante a Semana Santa em algumas casas capixabas.VEJA O VIDEO ACESSE O LINK https://drive.google.com/file/d/17gDcxvwG95Zn-mYIZaERME7cM96nExdv/view?usp=drivesdk
-
----
-
 ## Casa à Venda com 4 quartos, 250m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17270538364472364/aoqy2u2yja0zjiyogu1nmnk_md.jpg)
@@ -14505,26 +14484,25 @@ Era uma vez, um lugarzinho no meio do nada, com sabor de chocolate e cheiro de t
 
 ---
 
-## Casa à Venda com 3 quartos, 162m²
+## Casa à Venda com 3 quartos, 80m²
 
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17296075571192918/u53urdi2yja1ntvlotk2ytzj_md.jpg)
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17273261448343620/xj7g0ko2yja0zmnjyzczzwqw_md.jpg)
 
-- **Código:** 9680
+- **Código:** 4424
 - **Finalidade:** Venda
 - **Tipo:** Casa
 - **Bairro:** Meaípe, Guarapari/ES
-- **Preço:** R$ 759.000
-- **Destaque:** Em Construção
+- **Preço:** R$ 800.000
 - **Quartos:** 3
-- **Banheiros:** 4
-- **Vagas:** 2
-- **Área:** 162 m²
+- **Banheiros:** 2
+- **Vagas:** 6
+- **Área:** 80 m²
 - **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/casa-a-venda-3-quartos-meaipe-guarapari-es-162m2-id-9680
+- **Link:** https://houseimoveis.imb.br/imovel/casa-a-venda-3-quartos-meaipe-guarapari-es-80m2-id-4424
 
 **Descrição:**
 
-Casas Alto Padrão à Venda em Meaípe - Guarapari/ES Em construção - duas casas disponíveis a venda em localização privilegiada, a menos de 100 metros da avenida principal de Meaípe, um dos bairros mais valorizados de Guarapari. Projetadas com acabamento prime e arquitetura moderna, cada casa possui: Detalhes do Imóvel: Terreno de 180m² Área construída: 162m² Dois pavimentos Pavimento térreo: 2 vagas de garagem Sala de estar e jantar integradas Cozinha com ilha personalizada Banheiro social Área gourmet coberta Área de serviço Quintal gramado Pavimento superior: 1 suíte máster com varanda frontal e closet 2 suítes adicionais Diferenciais: Localização estratégica, perto de restaurantes, mercados e da orla Rua tranquila e residencial Projeto moderno com excelente distribuição dos ambientes Ideal tanto para moradia quanto para investimento Entrega em fase final de construção. Entre em contato e agende sua visita para conhecer o projeto. Oportunidade exclusiva em Meaípe!
+Excelente casa linear para você que busca conforto e sossego e um único lugar! Casa composta por três quartos , sala ampla com cozinha estilo americano, área de serviço ,coberta com laje e telhado colonial ,com estrutura para segundo pavimento dando mais estilo ainda esse imóvel! Sua área externa tem 360 metros quadrados sendo totalmente Gramado ,com estilo de casa de praia, sabe aquele local aconchegante confortável para você poder levar a sua família este é o lugar! A House Desenvolvimento Imobiliário tem mais opções de apartamentos, casas residenciais, terrenos e lojas para venda, além de empreendimentos em construção ou lançamentos na planta na Praia do Morro, Centro, Enseada Azul e em outras regiões de Guarapari. Aqui você encontra milhares de ofertas para encontrar o imóvel que mais combina com seu estilo de vida.Negocie seu imóvel de forma totalmente online na House Desenvolvimento Imobiliário , com segurança e tranquilidade. Na House Desenvolvimento Imobiliário você consegue comprar um imóvel em Guarapari mesmo não estando na cidade e com a praticidade de fazer tudo online, direto do seu computador ou smartphone. Nós criamos soluções inovadoras para simplificar a relação de proprietários, inquilinos e compradores com o mercado imobiliário.Dentre todos os atrativos turísticos de Guarapari, a culinária capixaba merece uma atenção especial. Dos vários pratos baseados em frutos do mar, destacam-se a moqueca capixaba, a torta capixaba, e a caranguejada.Famosa internacionalmente, a moqueca capixaba é o prato mais conhecido da culinária do Espírito Santo. O nome &quot;moqueca&quot; designa um estilo de preparar o alimento que consiste no cozimento sem água apenas com os vegetais e frutos do mar. Ao contrário da moqueca baiana, a capixaba não leva azeite de dendê e nem leite de coco.Logo em seguida, vem a torta capixaba, preparada com vários frutos do mar, como siri desfiado, camarão, ostra e sururu, além de bacalhau e palmito. É prato tradicionalmente consumido durante a Semana Santa em algumas casas capixabas.VEJA O VIDEO ACESSE O LINK https://drive.google.com/file/d/17gDcxvwG95Zn-mYIZaERME7cM96nExdv/view?usp=drivesdk
 
 ---
 
@@ -15887,28 +15865,6 @@ Bem-vindo à casa mais charmosa de Santa Mônica, onde o azul e a brisa do mar s
 **Descrição:**
 
 A casa tem uma sala ampla, cozinha, quatro quartos, incluindo uma suíte e banheiro independente. Além disso, possui duas kitnets atrás com uma sala e suíte cada, o que pode ser excelente para investimento ou moradia. A localização com vista para o mar oferece uma experiência única e privilegiada para quem procura uma casa na praia. O imóvel contém: Casa principal: 4 quartos 1 suíte 1 sala de estar 1 sala de jantar 1 banheiro amplo 1 cozinha ampla 2 banheiros Primeira Kitnet: 1 suíte 1 sala ampla e arejada com vista para o mar Segunda Kitnet: Quarto e sala amplos e arejados. Entre em contato e agende uma visite
-
----
-
-## Casa à Venda com 3 quartos, 300m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17281776008137095/kbx7vfo2yja1mwuwzjexotu4_md.jpg)
-
-- **Código:** 8370
-- **Finalidade:** Venda
-- **Tipo:** Casa
-- **Bairro:** Santa Mônica, Guarapari/ES
-- **Preço:** R$ 1.500.000
-- **Quartos:** 3
-- **Banheiros:** 4
-- **Vagas:** 2
-- **Área:** 300 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/casa-a-venda-3-quartos-santa-monica-guarapari-es-300m2-id-8370
-
-**Descrição:**
-
-Apresentamos a você uma verdadeira joia imobiliária, uma casa triplex espetacularmente projetada, situada no charmoso bairro de Santa Mônica, em Guarapari. Com uma localização privilegiada e uma comodidade de conforto, esta residência é o local perfeito para você e sua família desfrutarem de conforto, elegância e momentos inesquecíveis juntos. ?? Espaçosos Quartos e Suíte Master: Com 3 quartos, sendo 1 suíte, esta casa triplex oferece o espaço ideal para você e sua família. Os são amplos, arejados e possuem acabamentos de quartos de alta qualidade. A suíte é um verdadeiro refúgio, com seu próprio banheiro privativo, perfeito para momentos de relaxamento. ? Piscina Privativa: Imagine-se aproveitando dias ensolarados na sua própria piscina privativa. A casa conta com uma bela área externa, onde você pode desfrutar de momentos de lazer, diversão e relaxamento em sua própria residência. ? Localização Estratégica em Santa Mônica: Esta casa triplex está estrategicamente localizada no bairro de Santa Mônica, conhecida por sua tranquilidade e infraestrutura completa. Permita-se estar próximo a escolas, supermercados, restaurantes e uma variedade de comércios locais. Além disso, você estará a poucos minutos das belas praias de Guarapari. ? Viva o Sonho em Santa Mônica: Não perca a oportunidade de adquirir esta casa triplex dos sonhos em Santa Mônica, Guarapari. Desfrute de uma vida cercada por belezas naturais, comodidades e todo o conforto que você merece. ? Entre em contato conosco agora mesmo e agende uma visita para conhecer pessoalmente esta espetacular casa triplex. Sua nova vida em Santa Mônica, Guarapari, está a apenas um passo de se tornar realidade! ??
 
 ---
 
