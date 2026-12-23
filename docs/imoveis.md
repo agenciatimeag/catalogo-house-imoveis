@@ -1,19 +1,18 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 22/12/2026 às 13:21. Total de imóveis disponíveis: 949.
-Venda: 919. Aluguel: 30.
+Atualizado em 23/12/2026 às 13:08. Total de imóveis disponíveis: 948.
+Venda: 918. Aluguel: 30.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 0
-- Saíram do site (vendidos, alugados ou retirados): 2
-- Mudaram de preço: 2
-  - Apartamento à Venda com 2 quartos, 80m²: de R$ 600.000 para R$ 580.000
-  - Casa à Venda com 3 quartos, 80m²: de R$ 650.000 para R$ 800.000
+- Novos imóveis: 2
+- Saíram do site (vendidos, alugados ou retirados): 3
+- Mudaram de preço: 0
 
 Imóveis que não estão mais disponíveis:
-- Casa à Venda com 3 quartos, 162m² (código Venda-9680) — INDISPONÍVEL
-- Casa à Venda com 3 quartos, 300m² (código Venda-8370) — INDISPONÍVEL
+- Casa à Venda com 3 quartos, 80m² (código Venda-4424) — INDISPONÍVEL
+- Casa à Venda com 3 quartos, 100m² (código Venda-9777) — INDISPONÍVEL
+- Apartamento à Venda com 4 quartos, 218m² (código Venda-8916) — INDISPONÍVEL
 
 ---
 
@@ -3010,6 +3009,28 @@ Esse apartamento conta com 2 quartos, sendo 1 suíte, sala, cozinha, varanda e 1
 **Descrição:**
 
 Descubra a Elegância e o Conforto de um Refúgio Urbano no Coração de Guarapari - Apartamento de 2 Quartos com Área Externa Descubra a Elegância e o Conforto de um Refúgio Urbano no Coração de Guarapari - Apartamento de 2 Quartos com Área Externa Bem-vindo ao equilíbrio perfeito entre a vida urbana e o conforto acolhedor. Este apartamento de 2 quartos, com uma espaçosa área externa que evoca a sensação de uma casa, é uma oportunidade única no centro de Guarapari. Cada detalhe foi cuidadosamente pensado para criar um ambiente que une estilo contemporâneo e aconchego. ? Localização Privilegiada no Centro Imagine viver no coração da cidade, com todas as conveniências e atrativos do centro de Guarapari a apenas passos de distância. Lojas, restaurantes, praias e entretenimento estarão ao alcance da sua mão, proporcionando uma vida urbana dinâmica e empolgante. ? Área Externa - Seu Oásis Pessoal O destaque deste apartamento é a sua área externa, um espaço que oferece a sensação de uma casa com o conforto de um apartamento. Ideal para relaxar, cultivar um jardim ou receber amigos em um ambiente ao ar livre, essa área será o cenário de momentos memoráveis e aconchegantes. ?? Ambientes Montados e Decorados Cada canto deste apartamento foi projetado para combinar funcionalidade com estilo. Os quartos, a sala de estar e a cozinha foram montados e decorados com um toque contemporâneo, criando um ambiente sofisticado e acolhedor. ?? Cozinha Integrada e Prática A cozinha integrada traz um toque moderno e funcional ao espaço. Projetada para facilitar a preparação de refeições enquanto você se conecta com os outros ambientes, ela é um ponto focal onde a conveniência encontra o design. ? Dois Quartos Aconchegantes Os quartos oferecem um refúgio privado para relaxar e recarregar as energias. Com atenção aos detalhes, eles proporcionam um ambiente tranquilo e sereno para o descanso, com a conveniência de estar no centro da cidade. ? Viva uma Vida Versátil Este apartamento oferece o melhor dos dois mundos: a vibração urbana e a intimidade de um espaço aconchegante. Você pode explorar as atrações da cidade ou simplesmente aproveitar a sua área externa como um retiro tranquilo - a escolha é sua. ? Um Investimento em Estilo de Vida Mais do que uma propriedade, este apartamento representa uma oportunidade de investir em qualidade de vida. O equilíbrio entre a comodidade do centro da cidade e o conforto pessoal é inigualável. ? Agende uma Visita Não deixe escapar essa oportunidade de possuir um espaço que une estilo, conforto e praticidade no centro de Guarapari. Entre em contato hoje mesmo para agendar uma visita e testemunhar pessoalmente o que é viver em um ambiente que equilibra o urbano com o acolhedor.
+
+---
+
+## Apartamento à Venda com 3 quartos, 135m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/25863052274840/amksl2q2yjjhymfmnzzjmtq1_md.jpg)
+
+- **Código:** 10702
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 990.000
+- **Quartos:** 3
+- **Banheiros:** 2
+- **Vagas:** 1
+- **Área:** 135 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-centro-guarapari-es-135m2-id-10702
+
+**Descrição:**
+
+Apartamento frente mar à venda no Centro de Guarapari, com acesso direto à Praia da Areia Preta, ideal para quem busca morar com vista para o mar e praticidade no dia a dia. O imóvel conta com 3 quartos, sendo 1 suíte, sala de estar e jantar, varanda com vista para o mar, cozinha com armários planejados, área de serviço e 1 vaga de garagem. Uma excelente oportunidade para moradia ou investimento em uma das regiões mais valorizadas e procuradas de Guarapari, com a praia praticamente na porta de casa. Características do imóvel: • 3 quartos, sendo 1 suíte • Sala de estar e jantar • Varanda com vista para o mar • Cozinha com armários planejados • Área de serviço • 1 vaga de garagem • Frente mar • Acesso direto à Praia da Areia Preta • Localização: Centro de Guarapari/ES Valor: R$ 990.000 Entre em contato para mais informações e agende sua visita.
 
 ---
 
@@ -6545,29 +6566,6 @@ Uma oportunidade para quem busca sofisticação, conforto e uma localização pr
 
 ---
 
-## Apartamento à Venda com 4 quartos, 218m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17287898905966511/ldcddsi2yja1mzvmowvjotew_md.jpg)
-
-- **Código:** 8916
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Enseada Azul, Guarapari/ES
-- **Preço:** R$ 4.800.000
-- **Destaque:** Em Construção
-- **Quartos:** 4
-- **Banheiros:** 6
-- **Vagas:** 3
-- **Área:** 218 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-4-quartos-enseada-azul-guarapari-es-218m2-id-8916
-
-**Descrição:**
-
-O mais moderno empreendimento de frente para Praia da BACUTIA, COM 4 SUITES , 3 VAGAS E LAZER COMPLETO O PALAZZI BACUTIA RESIDENCIAL, localizado na paradisíaca Praia da Bacutia, conta somente com 4 apartamentos por andar, divididos em 2 blocos, todos de frente para o mar, com 4 suítes, sala com vista panorâmica, lavabo, cozinha, área de serviço, varandão com ofurô, 3 vagas de garagem, lazer com sauna, piscina para adultos e infantil, spa aquecido, área gourmet, play ground, tudo isso será entregue mobiliado e equipado, sem falar da a tranquilidade e o contato com a natureza que este empreendimento de alto padrão oferece! Venha conhecer o melhor empreendimento da Enseada Azul!
-
----
-
 ## Apartamento à Venda com 3 quartos, 230m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17294814144882665/vmmmhmc2yja1ntbmzdmyzti5_md.jpg)
@@ -9518,6 +9516,27 @@ APARTAMENTO A VENDA FRENTE MAR NA PRAIA DO MORRO - CONFORTO, LOCALIZAÇÃO E VIS
 **Descrição:**
 
 Viva o Sonho de Guarapari: Um Refúgio Mobiliado e Decorado Esperando por Você Guarapari evolui, e com ela, o sonho de viver em um dos litorais mais desejados do Brasil. Este apartamento não é apenas um imóvel, é o cenário para os seus próximos melhores momentos. Criado com a alma de um lar, ele está pronto para receber sua história. Sinta a brisa do mar em uma das duas varandas. Desfrute de manhãs ensolaradas em um ambiente perfeitamente ventilado. O espaço é um convite à convivência, com sua sala integrada, 2 quartos aconchegantes (um deles uma suíte) e uma cozinha moderna que inspira novas receitas. A vida aqui é mais fácil e prazerosa: lazer completo na cobertura para relaxar, condomínio acessível para sua tranquilidade financeira e uma localização privilegiada perto de tudo que importa, especialmente da praia. Permita-se viver essa experiência. Vamos conhecer seu novo refúgio?
+
+---
+
+## Apartamento à Venda com 3 quartos
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/48217831874905/55hzj6g2yjjimti0ytm2mtbi_md.jpg)
+
+- **Código:** 10705
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 860.000
+- **Quartos:** 3
+- **Banheiros:** 3
+- **Vagas:** 1
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-id-10705
+
+**Descrição:**
+
+Excelente apartamento de planta ampla, localizado na Avenida Prainha, na Praia do Morro, a apenas duas quadras do mar. Situado em andar alto, de frente para a rua e com vista para o mar, o imóvel oferece ambientes bem ventilados, iluminados e confortáveis. São 3 quartos, sendo 1 suíte com varanda privativa, varanda gourmet, sala de estar e jantar, banheiro social, cozinha independente, dependência completa de empregada e 1 vaga de garagem. Diferenciais do imóvel: Planta ampla e bem distribuída. Vista para o mar. Andar alto e posição de frente para a rua. Excelente ventilação e iluminação natural. Portaria digital. Venda no sistema porteira fechada, permanecendo apenas a retirada dos pertences pessoais. Localização privilegiada! Na Avenida Praiana, a duas quadras do mar, próximo ao Extra Center, Pastelonça, padarias, comércios e diversos serviços da região. Uma excelente oportunidade para quem busca espaço, conforto, praticidade e a comodidade de morar perto do mar em uma das regiões mais valorizadas de Guarapari.
 
 ---
 
@@ -14484,28 +14503,6 @@ Era uma vez, um lugarzinho no meio do nada, com sabor de chocolate e cheiro de t
 
 ---
 
-## Casa à Venda com 3 quartos, 80m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17273261448343620/xj7g0ko2yja0zmnjyzczzwqw_md.jpg)
-
-- **Código:** 4424
-- **Finalidade:** Venda
-- **Tipo:** Casa
-- **Bairro:** Meaípe, Guarapari/ES
-- **Preço:** R$ 800.000
-- **Quartos:** 3
-- **Banheiros:** 2
-- **Vagas:** 6
-- **Área:** 80 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/casa-a-venda-3-quartos-meaipe-guarapari-es-80m2-id-4424
-
-**Descrição:**
-
-Excelente casa linear para você que busca conforto e sossego e um único lugar! Casa composta por três quartos , sala ampla com cozinha estilo americano, área de serviço ,coberta com laje e telhado colonial ,com estrutura para segundo pavimento dando mais estilo ainda esse imóvel! Sua área externa tem 360 metros quadrados sendo totalmente Gramado ,com estilo de casa de praia, sabe aquele local aconchegante confortável para você poder levar a sua família este é o lugar! A House Desenvolvimento Imobiliário tem mais opções de apartamentos, casas residenciais, terrenos e lojas para venda, além de empreendimentos em construção ou lançamentos na planta na Praia do Morro, Centro, Enseada Azul e em outras regiões de Guarapari. Aqui você encontra milhares de ofertas para encontrar o imóvel que mais combina com seu estilo de vida.Negocie seu imóvel de forma totalmente online na House Desenvolvimento Imobiliário , com segurança e tranquilidade. Na House Desenvolvimento Imobiliário você consegue comprar um imóvel em Guarapari mesmo não estando na cidade e com a praticidade de fazer tudo online, direto do seu computador ou smartphone. Nós criamos soluções inovadoras para simplificar a relação de proprietários, inquilinos e compradores com o mercado imobiliário.Dentre todos os atrativos turísticos de Guarapari, a culinária capixaba merece uma atenção especial. Dos vários pratos baseados em frutos do mar, destacam-se a moqueca capixaba, a torta capixaba, e a caranguejada.Famosa internacionalmente, a moqueca capixaba é o prato mais conhecido da culinária do Espírito Santo. O nome &quot;moqueca&quot; designa um estilo de preparar o alimento que consiste no cozimento sem água apenas com os vegetais e frutos do mar. Ao contrário da moqueca baiana, a capixaba não leva azeite de dendê e nem leite de coco.Logo em seguida, vem a torta capixaba, preparada com vários frutos do mar, como siri desfiado, camarão, ostra e sururu, além de bacalhau e palmito. É prato tradicionalmente consumido durante a Semana Santa em algumas casas capixabas.VEJA O VIDEO ACESSE O LINK https://drive.google.com/file/d/17gDcxvwG95Zn-mYIZaERME7cM96nExdv/view?usp=drivesdk
-
----
-
 ## Casa à Venda com 2 quartos, 125m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17304611538150524/of7rdo82yja1nzc0mjg4zjq5_md.jpg)
@@ -14679,29 +14676,6 @@ Morar nesse bairro é viver cercado de natureza, em um ambiente que transmite be
 **Descrição:**
 
 Buscando uma oportunidade de morarem um lugar calmo, arborizado e próximo a praia ? Duas casas com Excelente localização em nova Guarapari , cada uma com 95 m² , composto por dois dormitórios sendo ambas suítes , sala de TV, e cozinha, seu terreno tem 360m ² com uma área gourmet incrível com piscina e churrasqueira, perfeito para passar bons momentos com sua família e amigos. A House Desenvolvimento Imobiliário tem mais opções de apartamentos, casas residenciais e comerciais, sobrados, terrenos, lojas e barracões para venda, além de empreendimentos em construção ou lançamentos na planta em Praia de Santa Mônica e em outras regiões de Guarapari. Aqui você encontra milhares de ofertas para encontrar o imóvel que mais combina com seu estilo de vida. Negocie seu imóvel de forma totalmente online na House Desenvolvimento Imobiliário , com segurança e tranquilidade. Na House Desenvolvimento Imobiliário você consegue comprar um imóvel em Guarapari mesmo não estando na cidade e com a praticidade de fazer tudo online, direto do seu computador ou smartphone.Nós criamos soluções inovadoras para simplificar a relação de proprietários, inquilinos e compradores com o mercado imobiliário. Anuncie seu imóvel! É fácil, rápido e gratuito! A House Desenvolvimento Imobiliário é uma imobiliária digital com imóveis em diversas cidades do Brasil, incluindo Guarapari. Agende sua visita!
-
----
-
-## Casa à Venda com 3 quartos, 100m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17297192723437767/eut5cyu2yja1nwe0n2mwmwqz_md.jpg)
-
-- **Código:** 9777
-- **Finalidade:** Venda
-- **Tipo:** Casa
-- **Bairro:** Nova Guarapari, Guarapari/ES
-- **Preço:** R$ 600.000
-- **Destaque:** Em Construção
-- **Quartos:** 3
-- **Banheiros:** 1
-- **Vagas:** 1
-- **Área:** 100 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/casa-a-venda-3-quartos-nova-guarapari-guarapari-es-100m2-id-9777
-
-**Descrição:**
-
-Chegou a oportunidade perfeita para você que deseja conquistar a casa própria em uma das regiões mais tranquilas de Guarapari. Esta casa em construção traz um projeto moderno, pensado para oferecer conforto e praticidade: 3 quartos, sendo 1 suíte Sala ampla e bem iluminada Cozinha prática e funcional Banheiro social Área externa com espaço para lazer ou jardim O imóvel será entregue pronto e documentado, garantindo segurança na sua compra. Além disso, o bairro é perfeito para quem busca um ambiente calmo, ideal para criar os filhos e fugir da correria do dia a dia. Vantagem exclusiva: aproveite a fase de construção para dar o seu toque pessoal e transformar cada detalhe no lar dos seus sonhos. Entre em contato e saiba mais sobre essa oportunidade de investir em Nova Guarapari!
 
 ---
 
