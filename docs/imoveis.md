@@ -1,18 +1,20 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 23/12/2026 às 13:08. Total de imóveis disponíveis: 948.
-Venda: 918. Aluguel: 30.
+Atualizado em 24/12/2026 às 13:02. Total de imóveis disponíveis: 947.
+Venda: 916. Aluguel: 31.
 
 ## O que mudou desde a última atualização
 
 - Novos imóveis: 2
 - Saíram do site (vendidos, alugados ou retirados): 3
-- Mudaram de preço: 0
+- Mudaram de preço: 2
+  - Apartamento à Venda com 3 quartos, 115m²: de R$ 1.200.000 para R$ 990.000
+  - Apartamento à Venda com 2 quartos, 96m²: de R$ 600.000 para R$ 650.000
 
 Imóveis que não estão mais disponíveis:
-- Casa à Venda com 3 quartos, 80m² (código Venda-4424) — INDISPONÍVEL
-- Casa à Venda com 3 quartos, 100m² (código Venda-9777) — INDISPONÍVEL
-- Apartamento à Venda com 4 quartos, 218m² (código Venda-8916) — INDISPONÍVEL
+- Apartamento à Venda com 3 quartos, 87m² (código Venda-10622) — INDISPONÍVEL
+- Apartamento à Venda com 3 quartos, 158m² (código Venda-5) — INDISPONÍVEL
+- Casa à Venda com 5 quartos, 300m² (código Venda-10618) — INDISPONÍVEL
 
 ---
 
@@ -274,6 +276,28 @@ Estamos diante de um excelente apartamento, um empreendimento novo, com poucos a
 **Descrição:**
 
 Localizado na Avenida Oceânica, bem pertinho da orla da praia e também de supermercados, farmácias, padarias, restaurantes e lojas. Imóvel com excelente estado de conservação e acabamento moderno, completamente mobiliado, será vendido de porteira fechada. Composto por 02 quartos (sendo 01 suíte), sala, cozinha, área de serviço, banheiro social, varanda gourmet e 01 vaga de garagem marcada. Prédio com elevador, portaria e poucos anos de entregue.
+
+---
+
+## Apartamento para Alugar com 3 quartos, 95m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17985676144780/ro83x0s2yjjizwriytexnmrh_md.jpg)
+
+- **Código:** 10707
+- **Finalidade:** Aluguel
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 5.850
+- **Quartos:** 3
+- **Banheiros:** 2
+- **Vagas:** 2
+- **Área:** 95 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-3-quartos-praia-do-morro-guarapari-es-95m2-id-10707
+
+**Descrição:**
+
+Tá pensando em morar em Guarapari, mas ainda não decidiu onde? Está pensando em conhecer melhor primeiro a estrutura da cidade e ver se vai se adaptar antes de comprar seu imóvel? Eu tenho uma opção ideal pra você. Que tal uma locação anual, antes de se decidir realmente pela compra?! Esse apartamento oferece conforto, vista linda para o mar e excelente estrutura de lazer. Tem uma localização privilegiada e proporcionará a você uma experiência incrível. Semi mobiliado, com duas vagas de garagem, esse imóvel está te esperando! Entre em contato conosco e agende sua visita!
 
 ---
 
@@ -8174,28 +8198,6 @@ Imagine morar ou aproveitar seus momentos de descanso a poucos passos do mar? - 
 
 ---
 
-## Apartamento à Venda com 2 quartos, 96m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17301332508944530/qujq2ho2yja1nme3mzhiy2zi_md.jpg)
-
-- **Código:** 10167
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 600.000
-- **Quartos:** 2
-- **Banheiros:** 2
-- **Vagas:** 1
-- **Área:** 96 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-praia-do-morro-guarapari-es-96m2-id-10167
-
-**Descrição:**
-
-Apartamento à venda na quadra do mar da Praia do Morro - Conforto, espaço e excelente localização Apartamento à venda na quadra do mar da Praia do Morro - Conforto, espaço e excelente localização Localizado na tradicional Praia do Morro, na Avenida Oceânica, este apartamento é uma excelente oportunidade para quem busca morar perto do mar ou investir em uma das regiões mais valorizadas de Guarapari. Com aproximadamente 96 m² de área útil, o imóvel possui planta quadrada, bem distribuída e com ambientes amplos, claros e bem ventilados. A excelente circulação de ar proporciona conforto térmico e luminosidade natural em todos os cômodos. O apartamento está todo montado e decorado, pronto para morar ou aproveitar como imóvel de veraneio. Ambientes do imóvel Sala de estar e jantar Ampla sala em dois ambientes integrados, perfeita para receber amigos e familiares, com acesso à varanda. Varanda Varanda integrada à sala, proporcionando um ambiente agradável e maior sensação de espaço. Quartos O imóvel conta com 2 quartos confortáveis, além de dependência completa de empregada, oferecendo versatilidade para uso como terceiro quarto, escritório ou apoio. Banheiros São 2 banheiros no total, sendo 1 banheiro social e 1 banheiro na dependência de empregada. Cozinha Cozinha funcional com bancadas, pia e espaço recuado utilizado como despensa, além de área de serviço independente. Destaques do imóvel Localização na quadra do mar Aproximadamente 96 m² de área útil Planta linear bem distribuída Ambientes amplos, claros e ventilados Varanda integrada à sala Dependência completa de empregada Imóvel montado e decorado Ideal para quem deseja conforto, espaço e praticidade a poucos passos da praia, em uma das regiões mais procuradas de Guarapari.
-
----
-
 ## Apartamento à Venda com 1 quarto, 49m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17298924551669931/4htbg1k2yja1njewytg5ztez_md.jpg)
@@ -8281,6 +8283,28 @@ Em andar alto, este apartamento na Praia do Morro foi totalmente reformado e cui
 **Descrição:**
 
 Viva o melhor da Praia do Morro com conforto, segurança e praticidade neste lindo apartamento de 2 quartos, sendo 1 suíte, localizado a apenas uma rua da orla ? perto do mar e de tudo o que você precisa para o dia a dia. O imóvel é ideal tanto para moradia quanto para veraneio ou investimento, unindo uma excelente localização com a comodidade de um prédio moderno, com elevador e portaria. Destaques do Imóvel: * 2 quartos, sendo 1 suíte confortável * Sala ampla e bem iluminada, com espaço para dois ambientes * Cozinha funcional, com boa ventilação * Banheiros com acabamento moderno * Varanda aconchegante, perfeita para relaxar * 1 vaga de garagem coberta * Elevador * Portaria com controle de acesso * Hall de entrada moderno e bem cuidado * Local tranquilo e de fácil acesso à orla Localização Privilegiada Situado a apenas uma rua da praia, o apartamento está próximo a padarias, supermercados, restaurantes e comércios locais ? tudo o que você precisa a poucos passos de casa. Perfeito para quem deseja curtir a Praia do Morro com conforto e segurança, mantendo a tranquilidade de uma rua mais reservada.
+
+---
+
+## Apartamento à Venda com 2 quartos, 96m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17301332508944530/qujq2ho2yja1nme3mzhiy2zi_md.jpg)
+
+- **Código:** 10167
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 650.000
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Vagas:** 1
+- **Área:** 96 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-praia-do-morro-guarapari-es-96m2-id-10167
+
+**Descrição:**
+
+Apartamento à venda na quadra do mar da Praia do Morro - Conforto, espaço e excelente localização Apartamento à venda na quadra do mar da Praia do Morro - Conforto, espaço e excelente localização Localizado na tradicional Praia do Morro, na Avenida Oceânica, este apartamento é uma excelente oportunidade para quem busca morar perto do mar ou investir em uma das regiões mais valorizadas de Guarapari. Com aproximadamente 96 m² de área útil, o imóvel possui planta quadrada, bem distribuída e com ambientes amplos, claros e bem ventilados. A excelente circulação de ar proporciona conforto térmico e luminosidade natural em todos os cômodos. O apartamento está todo montado e decorado, pronto para morar ou aproveitar como imóvel de veraneio. Ambientes do imóvel Sala de estar e jantar Ampla sala em dois ambientes integrados, perfeita para receber amigos e familiares, com acesso à varanda. Varanda Varanda integrada à sala, proporcionando um ambiente agradável e maior sensação de espaço. Quartos O imóvel conta com 2 quartos confortáveis, além de dependência completa de empregada, oferecendo versatilidade para uso como terceiro quarto, escritório ou apoio. Banheiros São 2 banheiros no total, sendo 1 banheiro social e 1 banheiro na dependência de empregada. Cozinha Cozinha funcional com bancadas, pia e espaço recuado utilizado como despensa, além de área de serviço independente. Destaques do imóvel Localização na quadra do mar Aproximadamente 96 m² de área útil Planta linear bem distribuída Ambientes amplos, claros e ventilados Varanda integrada à sala Dependência completa de empregada Imóvel montado e decorado Ideal para quem deseja conforto, espaço e praticidade a poucos passos da praia, em uma das regiões mais procuradas de Guarapari.
 
 ---
 
@@ -8655,28 +8679,6 @@ Quer morar na beira mar? Deseja ter a praia como seu quintal particular? Aqui vo
 **Descrição:**
 
 Apartamento a venda em Guarapari na Praia do Morro Apartamento totalmente reformado à venda em Guarapari conforto, elegância e localização privilegiada. Este apartamento exclusivo à venda em Guarapari oferece o equilíbrio perfeito entre sofisticação, funcionalidade e praticidade. Totalmente reformado, o imóvel recebeu um projeto de iluminação moderno e clean, além de acabamentos de altíssima qualidade que valorizam cada ambiente. A sala e a cozinha são integradas, criando um espaço amplo e acolhedor, ideal para o convívio diário. O apartamento conta com três quartos, sendo uma suíte espaçosa, um quarto adicional e um quarto reversível que pode ser usado como escritório ou closet. Todos os cômodos possuem móveis planejados de excelente padrão, garantindo organização e conforto. O imóvel dispõe ainda de uma vaga de garagem fixa e coberta. Localizado em um prédio com elevador, o apartamento tem sol da manhã, vista agradável de frente para a rua e fica em andar baixo, oferecendo praticidade e comodidade no dia a dia. Sua localização é um grande diferencial: próximo à Avenida Paris, uma das regiões mais valorizadas da cidade, com fácil acesso a restaurantes, supermercados, farmácias e diversos comércios. Entre em contato com a House e agende sua visita com um dos nossos corretores.
-
----
-
-## Apartamento à Venda com 3 quartos, 87m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17306309082636043/gbdqm7c2yja1n2rlndiyzmy1_md.jpg)
-
-- **Código:** 10622
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 750.000
-- **Quartos:** 3
-- **Banheiros:** 2
-- **Vagas:** 2
-- **Área:** 87 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-87m2-id-10622
-
-**Descrição:**
-
-Conforto, vista privilegiada e lazer completo para você aproveitar o melhor de Guarapari! Apartamento entregue em 2025, totalmente novo e pronto para receber seu projeto de decoração. Uma excelente oportunidade para montar cada ambiente de acordo com seu estilo, suas necessidades e sua imaginação. O imóvel conta com 3 quartos, sendo 1 suíte, ampla sala de estar integrada à varanda, com uma agradável ventilação nordeste, proporcionando luminosidade, ventilação e bem-estar. Outro grande diferencial são as 2 vagas de garagem paralelas e soltas, com fácil acesso e manobras muito mais práticas no dia a dia. Lazer completo na cobertura: Piscina com vista para o mar; Churrasqueira; Sauna; Salão de festas; Sala de jogos; Vista panorâmica incrível da cidade. Localizado em uma região em crescimento e com ótima infraestrutura, é uma excelente opção tanto para moradia quanto para investimento, com potencial de valorização e oportunidades de locação. Um apartamento totalmente novo, esperando por você para ganhar personalidade e se transformar no imóvel dos seus sonhos! Entre em contato e agende sua visita.
 
 ---
 
@@ -10464,25 +10466,25 @@ Apartamento à Venda - Praia do Morro, Guarapari/ES Localização: Avenida Beira
 
 ---
 
-## Apartamento à Venda com 3 quartos, 158m²
+## Apartamento à Venda com 3 quartos, 115m²
 
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/14309594021578/hedy3ey2ywzimtdkngywywu2_md.jpg)
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305057221534928/ayicvk2yja1nzkwmdq1ytgz_md.jpg)
 
-- **Código:** 5
+- **Código:** 10511
 - **Finalidade:** Venda
 - **Tipo:** Apartamento
 - **Bairro:** Praia do Morro, Guarapari/ES
 - **Preço:** R$ 990.000
 - **Quartos:** 3
-- **Banheiros:** 2
-- **Vagas:** 2
-- **Área:** 158 m²
+- **Banheiros:** 3
+- **Vagas:** 1
+- **Área:** 115 m²
 - **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-158m2-id-5
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-115m2-id-10511
 
 **Descrição:**
 
-More a poucos passos do mar, desfrutando da brisa litorânea e de todo o conforto que este apartamento oferece. Localizado na quadra do mar, este imóvel reúne características que fazem a diferença: 3 quartos amplos, sendo 1 suíte com closet, proporcionando conforto e privacidade; Varanda com vista para o mar, perfeita para relaxar e apreciar a paisagem; Área externa privativa com espaço gourmet, ideal para receber amigos, aproveitar momentos em família ou criar um ambiente especial para seus pets; 2 vagas de garagem cobertas e independentes, oferecendo mais comodidade e segurança; Localização privilegiada, a poucos metros da praia e próximo a comércios e serviços. Um imóvel que combina qualidade de vida, praticidade e o privilégio de estar pertinho do mar. Entre em contato e agende sua visita. Venha conhecer de perto essa oportunidade de viver melhor em Guarapari!
+Viver na Praia do Morro é desfrutar do melhor que Guarapari tem a oferecer: qualidade de vida, excelente infraestrutura e um dos mercados imobiliários mais valorizados da região. Este belíssimo apartamento oferece aproximadamente 115 m² de conforto e funcionalidade, distribuídos em 3 quartos, sendo 1 suíte, ampla sala de estar integrada, varanda com uma agradável vista para o mar e 1 vaga de garagem. Um imóvel pensado para quem deseja morar com comodidade ou investir com segurança. Um dos grandes diferenciais desta oportunidade é que o apartamento será entregue totalmente mobiliado, permitindo que o novo proprietário aproveite cada ambiente desde o primeiro dia, sem a preocupação com mudanças ou novos investimentos em mobília. Sua localização é privilegiada, a poucos metros da Praia do Morro, cercada por restaurantes, supermercados, farmácias, comércios e toda a estrutura necessária para uma rotina prática e confortável. Além disso, a constante valorização da região, impulsionada pelo turismo e pelos novos empreendimentos, torna este imóvel uma excelente opção tanto para moradia quanto para investimento. Se você procura um imóvel completo, pronto para morar, com vista para o mar, excelente localização e alto potencial de valorização, esta é a oportunidade ideal. Agende sua visita e descubra de perto tudo o que este apartamento tem a oferecer.
 
 ---
 
@@ -10773,6 +10775,28 @@ Apartamento com vista mar para praia do morro e prainha, com 3 quartos sendo 1 s
 **Descrição:**
 
 Já pensou acordar pelas manhãs com essa vista incrível? O sol aquecendo seu rosto, o som das águas como uma canção motivacional te impulsionando a viver mais um dia, que experiência te aguarda aqui nesse apartamento, hein?! Quero te apresentar uma oportunidade única, um apartamento de 3 quartos, uma suíte + DCE, com duas vagas de garagem, dois elevadores, totalmente mobiliado, prontinho para te receber apenas com as roupas do corpo, tudo isso num ,prédio beira mar, com vista lateral para a Praia mais cobiçada do |Litoral de Guarapari, a Praia do Morro! São 110 metros quadrados de área privativa, numa planta extremante versátil, com os cômodos amplos e arejado, andar alto com excelente luminosidade e ventilação maravilhosa... A localização fala por si; estamos na Avenida Beira Mar, com proximidade aos mais requisitados restaurantes da região, um comércio local à sua disposição gerando mais comodidade ao seu dia-dia! É a realização do seu sonho de morar na praia! Curtiu? Faz contato agora mesmo conosco e agende uma visita. Venha viver essa experiência!
+
+---
+
+## Apartamento à Venda com 3 quartos, 100m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/1590505644297995/ubfyux42yjbmmza1ota3ndvk_md.jpg)
+
+- **Código:** 9581
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 1.100.000
+- **Quartos:** 3
+- **Banheiros:** 3
+- **Vagas:** 1
+- **Área:** 100 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-100m2-id-9581
+
+**Descrição:**
+
+Viva o sonho de acordar todos os dias com a vista deslumbrante do mar da Praia do Morro em Guarapari! Uma oportunidade única para quem busca qualidade de vida, conforto e a magia de estar frente ao mar. Com 100m² de área privativa, este apartamento oferece espaço e conforto para você e sua família. São 3 quartos amplos, sendo 2 suítes, proporcionando privacidade e comodidade para todos. A mobília simples já disponível permite que você se mude imediatamente ou personalize conforme seu estilo, sem a preocupação de adquirir todos os móveis de uma só vez. O grande diferencial deste imóvel é sua localização privilegiada e a vista panorâmica da Praia do Morro, uma das mais belas e estruturadas de Guarapari. Imagine-se apreciando o nascer do sol, o movimento das ondas e o horizonte infinito diretamente da sua varanda. Nos dias de verão, o espetáculo das águas azul-turquesa se mistura com o dourado da areia, criando um cenário de tirar o fôlego. O Edifício conta com 2 elevadores, garantindo praticidade no dia a dia, e oferece 1 vaga de garagem, essencial para quem possui veículo próprio. A localização frente ao mar não poderia ser mais conveniente - basta atravessar a rua para sentir a areia entre os dedos e mergulhar nas águas cristalinas da Praia do Morro.
 
 ---
 
@@ -11172,28 +11196,6 @@ Apartamento com Vista para o Mar na Av. Beira Mar, Praia do Morro, Guarapari - 1
 **Descrição:**
 
 APÊ DE LUXO, 3 QUARTOS, DCE, LAZER COMPLETO E 2 VAGAS A VENDA NA PRAIA DO MORRO - GUARAPARI ES Excelente apartamento com 109,30 m² de área privativa, localizado em um dos condomínios mais desejados da Praia do Morro. O imóvel conta com 3 quartos, sendo 1 suíte, dependência completa, ampla sala de estar e jantar, cozinha espaçosa integrada à área de serviço, varanda ampla e 2 vagas de garagem. O condomínio oferece infraestrutura completa de lazer, com piscina, churrasqueira, espaço kids, salão de festas, portaria presencial 24 horas, hall decorado e 2 elevadores por bloco, proporcionando conforto, segurança e qualidade de vida. Sua localização é um dos grandes diferenciais, com fácil acesso à Praia do Morro e à Praia da Cerca, além de estar em uma região de constante valorização. O proprietário estuda receber veículo e apartamento de menor valor como parte do pagamento, além de analisar parcelamento direto, mediante boa entrada. Uma excelente oportunidade para quem busca morar ou investir em uma das melhores regiões de Guarapari. Agende sua visita e venha conhecer este imóvel!
-
----
-
-## Apartamento à Venda com 3 quartos, 115m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305057221534928/ayicvk2yja1nzkwmdq1ytgz_md.jpg)
-
-- **Código:** 10511
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 1.200.000
-- **Quartos:** 3
-- **Banheiros:** 3
-- **Vagas:** 1
-- **Área:** 115 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-115m2-id-10511
-
-**Descrição:**
-
-Viver na Praia do Morro é desfrutar do melhor que Guarapari tem a oferecer: qualidade de vida, excelente infraestrutura e um dos mercados imobiliários mais valorizados da região. Este belíssimo apartamento oferece aproximadamente 115 m² de conforto e funcionalidade, distribuídos em 3 quartos, sendo 1 suíte, ampla sala de estar integrada, varanda com uma agradável vista para o mar e 1 vaga de garagem. Um imóvel pensado para quem deseja morar com comodidade ou investir com segurança. Um dos grandes diferenciais desta oportunidade é que o apartamento será entregue totalmente mobiliado, permitindo que o novo proprietário aproveite cada ambiente desde o primeiro dia, sem a preocupação com mudanças ou novos investimentos em mobília. Sua localização é privilegiada, a poucos metros da Praia do Morro, cercada por restaurantes, supermercados, farmácias, comércios e toda a estrutura necessária para uma rotina prática e confortável. Além disso, a constante valorização da região, impulsionada pelo turismo e pelos novos empreendimentos, torna este imóvel uma excelente opção tanto para moradia quanto para investimento. Se você procura um imóvel completo, pronto para morar, com vista para o mar, excelente localização e alto potencial de valorização, esta é a oportunidade ideal. Agende sua visita e descubra de perto tudo o que este apartamento tem a oferecer.
 
 ---
 
@@ -14191,28 +14193,6 @@ Excelente Casa linear a venda no bairro Itapebussu. Casa com 3 quartos sendo 1 s
 **Descrição:**
 
 O imóvel conta com três suítes bem distribuídas, sendo uma delas com varanda e outra com varanda e closet, oferecendo mais conforto, privacidade e valorização do espaço. A área externa é um grande diferencial, com terreno totalmente gramado, piscina privativa e uma excelente área de churrasco, ideal para momentos em família e receber amigos. Projeto moderno, pensado para quem busca qualidade de vida, com ambientes amplos, bem ventilados e acabamento superior em todos os detalhes. Localização em região em crescimento, com fácil acesso e ótimo potencial de valorização.
-
----
-
-## Casa à Venda com 5 quartos, 300m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17306273911093317/tmk0ki2yja1n2rjmdy3owq3_md.jpg)
-
-- **Código:** 10618
-- **Finalidade:** Venda
-- **Tipo:** Casa
-- **Bairro:** Itapebussu, Guarapari/ES
-- **Preço:** R$ 1.200.000
-- **Quartos:** 5
-- **Banheiros:** 4
-- **Vagas:** 4
-- **Área:** 300 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/casa-a-venda-5-quartos-itapebussu-guarapari-es-300m2-id-10618
-
-**Descrição:**
-
-Espaço, conforto, lazer e uma vista encantadora para o Rio Guarapari! Se você procura um imóvel amplo, com ambientes versáteis e espaço para aproveitar bons momentos em família, esta casa triplex no bairro Itapebussu é uma excelente oportunidade. Localizada em uma região com boa infraestrutura para o dia a dia, próxima a supermercados, padarias, academias e farmácias, oferece praticidade e comodidade para toda a família. Destaques do imóvel: Pavimento térreo Espaço para garagem de veículos. Quintal com piscina, ideal para momentos de lazer. 1º pavimento - Em fase de acabamento Ampla sala de estar e jantar. 2 quartos. Cozinha espaçosa. Área de serviço. 2º pavimento - Casa pronta 3 quartos, sendo 1 suíte master. (banheira) Banheiro social. Sacada com acesso pela sala de estar e jantar. 3º pavimento - Terraço gourmet Área gourmet com churrasqueira, perfeita para receber amigos e familiares. Banheiro de apoio. Terraço aberto com uma linda vista para o Rio Guarapari e toda a vegetação ao redor. Terreno com dimensões de 12 x 15 metros. Condição especial de negociação: o proprietário estuda propostas com veículo ou apartamento como parte do pagamento. Uma casa com grande potencial para quem valoriza espaço, lazer e uma vista privilegiada em Guarapari! Entre em contato e agende sua visita para conhecer de perto essa oportunidade.
 
 ---
 
