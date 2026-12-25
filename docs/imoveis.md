@@ -1,20 +1,13 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 24/12/2026 às 13:02. Total de imóveis disponíveis: 947.
+Atualizado em 25/12/2026 às 13:07. Total de imóveis disponíveis: 947.
 Venda: 916. Aluguel: 31.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 2
-- Saíram do site (vendidos, alugados ou retirados): 3
-- Mudaram de preço: 2
-  - Apartamento à Venda com 3 quartos, 115m²: de R$ 1.200.000 para R$ 990.000
-  - Apartamento à Venda com 2 quartos, 96m²: de R$ 600.000 para R$ 650.000
-
-Imóveis que não estão mais disponíveis:
-- Apartamento à Venda com 3 quartos, 87m² (código Venda-10622) — INDISPONÍVEL
-- Apartamento à Venda com 3 quartos, 158m² (código Venda-5) — INDISPONÍVEL
-- Casa à Venda com 5 quartos, 300m² (código Venda-10618) — INDISPONÍVEL
+- Novos imóveis: 0
+- Saíram do site (vendidos, alugados ou retirados): 0
+- Mudaram de preço: 0
 
 ---
 
