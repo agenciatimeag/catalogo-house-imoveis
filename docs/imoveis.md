@@ -1,11 +1,11 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 25/12/2026 às 13:07. Total de imóveis disponíveis: 947.
-Venda: 916. Aluguel: 31.
+Atualizado em 26/12/2026 às 12:28. Total de imóveis disponíveis: 949.
+Venda: 916. Aluguel: 33.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 0
+- Novos imóveis: 2
 - Saíram do site (vendidos, alugados ou retirados): 0
 - Mudaram de preço: 0
 
@@ -181,6 +181,50 @@ Este incrível imóvel beira-mar é a escolha perfeita para quem busca conforto,
 **Descrição:**
 
 Apartamento para locação anual, totalmente mobiliado, ideal para quem busca conforto e excelente localização. Conta com 3 quartos, sendo 1 suíte, sala de estar e jantar integradas, varanda, cozinha funcional, dependência completa de empregada, vaga de garagem e portaria. Localizado a apenas uma quadra da praia, em região valorizada, com fácil acesso a comércios, serviços e tudo o que você precisa no dia a dia. Disponível após o carnaval/2026
+
+---
+
+## Apartamento para Alugar com 2 quartos, 63m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/1208761130500066/nqkt1pi2yjjjzjvhztdlzddi_md.jpg)
+
+- **Código:** 10709
+- **Finalidade:** Aluguel
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 2.600
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Vagas:** 1
+- **Área:** 63 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-2-quartos-praia-do-morro-guarapari-es-63m2-id-10709
+
+**Descrição:**
+
+Apartamento para locação anual na Praia do Morro, com 63 m² bem distribuídos: sala ampla integrada à varanda gourmet envidraçada, com vista livre para a cidade e as montanhas, 2 quartos sendo 1 suíte, banheiro social, cozinha com área de serviço e 1 vaga de garagem. Ambientes claros e ventilados, com ventiladores de teto, banheiros com box de vidro e bancadas em granito. Prédio com elevador. Aluguel de R$ 2.600 já com condomínio e IPTU inclusos — é entrar e morar, a poucos minutos da praia.
+
+---
+
+## Apartamento para Alugar com 2 quartos, 70m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/26583453254001/kbidvhc2yjjjmgy0zmnmnzgz_md.jpg)
+
+- **Código:** 10706
+- **Finalidade:** Aluguel
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 2.800
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Vagas:** 1
+- **Área:** 70 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-2-quartos-praia-do-morro-guarapari-es-70m2-id-10706
+
+**Descrição:**
+
+Excelente apartamento localizado na Praia do Morro, em Guarapari, totalmente mobiliado e pronto para morar! O imóvel é composto por 2 quartos, sendo 1 suíte, sala de estar e jantar, varanda com fechamento em vidro, cozinha equipada, área de serviço e 1 vaga de garagem. O edifício conta com elevador, proporcionando mais praticidade e conforto no dia a dia. Ideal para quem busca conforto, praticidade e qualidade de vida em uma das praias mais procuradas de Guarapari. Disponível para locação anual.
 
 ---
 
