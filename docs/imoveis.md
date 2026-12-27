@@ -1,13 +1,16 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 26/12/2026 às 12:28. Total de imóveis disponíveis: 949.
-Venda: 916. Aluguel: 33.
+Atualizado em 27/12/2026 às 12:49. Total de imóveis disponíveis: 948.
+Venda: 915. Aluguel: 33.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 2
-- Saíram do site (vendidos, alugados ou retirados): 0
+- Novos imóveis: 0
+- Saíram do site (vendidos, alugados ou retirados): 1
 - Mudaram de preço: 0
+
+Imóveis que não estão mais disponíveis:
+- Apartamento à Venda com 2 quartos, 55m² (código Venda-9863) — INDISPONÍVEL
 
 ---
 
@@ -2871,28 +2874,6 @@ Se você busca praticidade, conforto e uma excelente localização, este apartam
 **Descrição:**
 
 Apresento a você uma oportunidade rara de morar em uma das localizações mais cobiçadas de Guarapari: a Rua Joaquim da Silva Lima, no coração do Parque Areia Preta. Este apartamento de 134m² oferece espaço e conforto com: - 4 quartos - sendo 2 suítes - Sala ampla e ventilada - Varanda espaçosa - Banheiro social - Prédio bem localizado e valorizado Ideal para quem deseja morar com qualidade, conforto e tudo ao redor: praia, comércio, padarias, farmácias e os eventos mais prestigiados de Guarapari. Não perca essa chance única! Entre em contato agora mesmo e agende sua visita. Esse imóvel é para poucos! - Fale comigo: (27) 99699-5604 Raquel Ribeiro - Corretora de Imóveis
-
----
-
-## Apartamento à Venda com 2 quartos, 55m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17298096528709271/bsvuoay2yja1nwrjzjizodiy_md.jpg)
-
-- **Código:** 9863
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Centro, Guarapari/ES
-- **Preço:** R$ 900.000
-- **Quartos:** 2
-- **Banheiros:** 2
-- **Vagas:** 2
-- **Área:** 55 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-centro-guarapari-es-55m2-id-9863
-
-**Descrição:**
-
-Apartamento 2 Quartos com Vista Mar na Praia das Castanheiras Viva o melhor do Centro de Guarapari em um apartamento que combina conforto, elegância e localização privilegiada. Este belo imóvel conta com 2 quartos, sendo 1 suíte, além de uma ampla sala de estar integrada à cozinha por uma bancada americana moderna e funcional, perfeita para reunir amigos e família. O apartamento possui vista encantadora para o mar da Praia das Castanheiras e frente para a piscina, proporcionando uma atmosfera de lazer e tranquilidade todos os dias. Com duas vagas de garagem e acesso a uma completa área de lazer, o morador desfruta de conforto, praticidade e qualidade de vida ? tudo isso a poucos passos da praia, restaurantes e comércios locais. Ideal tanto para moradia quanto para investimento, este é o imóvel que une localização nobre, estrutura moderna e uma vista de tirar o fôlego. Entre em contato com nossos corretores e agende sua visita!
 
 ---
 
@@ -7576,6 +7557,28 @@ Para você que está buscando uma opção de imóvel para moradia, ou para inves
 
 ---
 
+## Apartamento à Venda com 2 quartos, 72m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17306117616245074/ogfbynw2yja1n2qynge2mgmz_md.jpg)
+
+- **Código:** 10605
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 400.000
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Vagas:** 1
+- **Área:** 72 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-praia-do-morro-guarapari-es-72m2-id-10605
+
+**Descrição:**
+
+Você é investidor e deseja gerar renda com locação por temporada ou está em busca do seu primeiro imóvel? Esta pode ser a oportunidade que você procura! Localizado na Praia do Morro, este apartamento semi-mobiliado oferece praticidade, conforto e facilidade no dia a dia, próximo a supermercados, padarias e comércio em geral. O imóvel conta com 02 quartos, sendo 01 suíte, banheiro social, sala aconchegante, cozinha americana, 02 varandas e 01 vaga de garagem. Uma opção para quem deseja conquistar a casa própria ou investir em Guarapari, aproveitando as possibilidades de locação por temporada. Gostou dessa oportunidade? Entre em contato e agende sua visita!
+
+---
+
 ## Apartamento à Venda com 2 quartos, 50m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/27130362934847/sujzjpu2yjexyjm3mgi2othk_md.jpg)
@@ -7595,28 +7598,6 @@ Para você que está buscando uma opção de imóvel para moradia, ou para inves
 **Descrição:**
 
 Apartamento à venda a 10 minutos da praia, próximo de restaurantes, lanchonetes.O imóvel conta com 2 quartos, sala, cozinha, banheiro social e uma vaga de garagem demarcada. Imóvel ideal para as pessoas que gostam de uma rua tranquila, mas também gosta de curtir os finais de semanas badalados da Praia do Morro com a entrada de garagem tranquila e com pouco desnível da rua que facilita a entrada de quem tem carro baixo e a vaga é de fácil acesso. Entre em contato com a House Imóveis e agende sua visita com um dos nossos corretores
-
----
-
-## Apartamento à Venda com 2 quartos, 72m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17306117616245074/ogfbynw2yja1n2qynge2mgmz_md.jpg)
-
-- **Código:** 10605
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 400.000
-- **Quartos:** 2
-- **Banheiros:** 1
-- **Vagas:** 1
-- **Área:** 72 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-praia-do-morro-guarapari-es-72m2-id-10605
-
-**Descrição:**
-
-Você é investidor e deseja gerar renda com locação por temporada ou está em busca do seu primeiro imóvel? Esta pode ser a oportunidade que você procura! Localizado na Praia do Morro, este apartamento semi-mobiliado oferece praticidade, conforto e facilidade no dia a dia, próximo a supermercados, padarias e comércio em geral. O imóvel conta com 02 quartos, sendo 01 suíte, banheiro social, sala aconchegante, cozinha americana, 02 varandas e 01 vaga de garagem. Uma opção para quem deseja conquistar a casa própria ou investir em Guarapari, aproveitando as possibilidades de locação por temporada. Gostou dessa oportunidade? Entre em contato e agende sua visita!
 
 ---
 
