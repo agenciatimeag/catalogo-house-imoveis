@@ -1,16 +1,18 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 27/12/2026 às 12:49. Total de imóveis disponíveis: 948.
-Venda: 915. Aluguel: 33.
+Atualizado em 28/12/2026 às 16:35. Total de imóveis disponíveis: 946.
+Venda: 914. Aluguel: 32.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 0
-- Saíram do site (vendidos, alugados ou retirados): 1
+- Novos imóveis: 1
+- Saíram do site (vendidos, alugados ou retirados): 3
 - Mudaram de preço: 0
 
 Imóveis que não estão mais disponíveis:
-- Apartamento à Venda com 2 quartos, 55m² (código Venda-9863) — INDISPONÍVEL
+- Apartamento à Venda com 4 quartos, 170m² (código Venda-9212) — INDISPONÍVEL
+- Apartamento à Venda com 2 quartos, 75m² (código Venda-10542) — INDISPONÍVEL
+- Apartamento para Alugar com 2 quartos, 75m² (código Aluguel-10542) — INDISPONÍVEL
 
 ---
 
@@ -294,28 +296,6 @@ Apto três quartos + reversível, vaga marcada, elevador, frente rua na Praiana,
 **Descrição:**
 
 Estamos diante de um excelente apartamento, um empreendimento novo, com poucos anos de entregue pela construtora e segundo dizem com uma das melhores áreas de lazer de toda Guarapari! O apartamento é uma obra de arte da arquitetura moderna, com cômodos amplos e pé direito alto o destaque fica para a posição solar e a vista deslumbrante mesmo na segunda quadra do Mar! Esse imóvel conta com as seguintes características: 1- 3 quartos , sendo uma suíte; 2 - Sala de jantar e estar integrada a Varanda, com uma belíssima vista para o Mar; 3 - Cozinha integrada com a área de serviço; 4 - 2 vagas de garagem; 5 - Hall decorado; 6 - 3 áreas de churrasco no espaço comum de lazer do prédio; 7 - Piscina enorme com sauna com acesso direto na piscina; 8 - Academia; 9 - Salão de Jogos; 10 - Salão de festas; 11- Excelente localização e diversas comodidade; Certamente esse imóvel é único. Caso você tenha se interessado em ter mais informações ou deseja agendar uma visita, entre em contato agora mesmo com um de nossos corretores. Nosso Time está pronto para lhe atender e lhe apresentar seu novo lar na Praia!
-
----
-
-## Apartamento para Alugar com 2 quartos, 75m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305380122969851/qfnvnua2yja1n2e0mzjkogi3_md.jpg)
-
-- **Código:** 10542
-- **Finalidade:** Aluguel
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 4.500
-- **Quartos:** 2
-- **Banheiros:** 2
-- **Vagas:** 1
-- **Área:** 75 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-2-quartos-praia-do-morro-guarapari-es-75m2-id-10542
-
-**Descrição:**
-
-Localizado na Avenida Oceânica, bem pertinho da orla da praia e também de supermercados, farmácias, padarias, restaurantes e lojas. Imóvel com excelente estado de conservação e acabamento moderno, completamente mobiliado, será vendido de porteira fechada. Composto por 02 quartos (sendo 01 suíte), sala, cozinha, área de serviço, banheiro social, varanda gourmet e 01 vaga de garagem marcada. Prédio com elevador, portaria e poucos anos de entregue.
 
 ---
 
@@ -7423,28 +7403,6 @@ Imagina acordar pela manhã com o sol aquecendo seu dia. Energia que nos impulsi
 
 ---
 
-## Apartamento à Venda com 4 quartos, 170m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17290818072918256/cg0yqkw2yja1nde2mdlingjl_md.jpg)
-
-- **Código:** 9212
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia das Virtudes, Guarapari/ES
-- **Preço:** R$ 2.100.000
-- **Quartos:** 4
-- **Banheiros:** 6
-- **Vagas:** 2
-- **Área:** 170 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-4-quartos-praia-das-virtudes-guarapari-es-170m2-id-9212
-
-**Descrição:**
-
-Apartamento de Luxo com Vista Deslumbrante para o Mar na Praia das Virtudes, Guarapari Descubra o verdadeiro significado de sofisticação e conforto neste magnífico apartamento localizado na icônica Praia das Virtudes, uma das mais belas de Guarapari. Com uma vista panorâmica espetacular, apreciada ainda mais através de um elevador panorâmico, este imóvel é a perfeita combinação de luxo e localização privilegiada. O apartamento conta com 4 suítes espaçosas, cada uma oferecendo seu próprio toque de elegância e privacidade. Desfrute das sacadas privadas e das 2 hidromassagens, uma delas com uma vista inesquecível para o mar, proporcionando momentos de relaxamento e contemplação em um ambiente verdadeiramente especial. Além da beleza e conforto excepcionais, você estará situado em uma localização excelente, próximo a uma variedade de comércios, bares, cafeterias e outras atrações, além de estar rodeado por outras belas praias. Não perca a chance de viver o que há de melhor. Venha conhecer este apartamento e se encantar com cada detalhe que faz dele uma oportunidade única!
-
----
-
 ## Apartamento à Venda com 3 quartos, 106m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17290055085360208/dis4r7e2yja1m2u2ngmyzjuz_md.jpg)
@@ -10283,28 +10241,6 @@ Excelente oportunidade para quem busca conforto, praticidade e uma localização
 **Descrição:**
 
 Este apartamento de 3 quartos está localizado na Praia do Morro, um dos bairros mais procurados de Guarapari, ideal para quem busca praticidade, conforto e lazer. Características do Apartamento: 3 Quartos amplos, sendo 1 suíte. Sala de estar bem espaçosa e arejada. Banheiro social. Área de serviço integrada com a cozinha Características do Condomínio: Piscina adulto, perfeita para se refrescar e relaxar. Sala de Jogos com diversas opções de entretenimento. Salão de Festas amplo e climatizado, ideal para celebrações com amigos e familiares. Segurança 12h para maior tranquilidade dos moradores. Localização: Localizado a poucos metros da Praia do Morro, oferecendo fácil acesso à orla e suas belezas naturais. Próximo de comércios, restaurantes, bares, supermercados e farmácias, garantindo praticidade no dia a dia. Este apartamento é uma ótima opção para quem deseja viver em uma das melhores regiões de Guarapari, com excelente infraestrutura de lazer no condomínio, além de estar muito próximo à praia. Agende sua visita e venha conhecer!
-
----
-
-## Apartamento à Venda com 2 quartos, 75m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305380122969851/qfnvnua2yja1n2e0mzjkogi3_md.jpg)
-
-- **Código:** 10542
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 980.000
-- **Quartos:** 2
-- **Banheiros:** 2
-- **Vagas:** 1
-- **Área:** 75 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-praia-do-morro-guarapari-es-75m2-id-10542
-
-**Descrição:**
-
-Localizado na Avenida Oceânica, bem pertinho da orla da praia e também de supermercados, farmácias, padarias, restaurantes e lojas. Imóvel com excelente estado de conservação e acabamento moderno, completamente mobiliado, será vendido de porteira fechada. Composto por 02 quartos (sendo 01 suíte), sala, cozinha, área de serviço, banheiro social, varanda gourmet e 01 vaga de garagem marcada. Prédio com elevador, portaria e poucos anos de entregue.
 
 ---
 
@@ -17165,6 +17101,28 @@ Excelente cobertura, no centro de Guarapari, com 4 dormitórios, sendo uma suít
 **Descrição:**
 
 Uma oportunidade rara para quem busca conforto, localização privilegiada e excelente potencial de valorização. Localizada na Avenida Joaquim da Silva Lima, uma das principais vias do Centro de Guarapari, esta cobertura linear oferece uma vista incrível para o mar e toda a praticidade de viver próximo a comércios, bancos, restaurantes, supermercados e às melhores praias da região. Com 120 m² muito bem distribuídos, o imóvel conta com: - 3 quartos, sendo 1 suíte; - Sala ampla e arejada; - Cozinha funcional; - 2 vagas de garagem; - Porteira fechada - pronta para morar ou rentabilizar imediatamente; - Vista panorâmica para o mar. Além de ser uma excelente opção para moradia, o imóvel também se destaca como investimento. O Centro de Guarapari mantém alta demanda por locações de temporada e longa duração, impulsionado pela infraestrutura completa, proximidade da praia e facilidade de acesso a toda a cidade. Um endereço consolidado que oferece segurança patrimonial e potencial de valorização contínua. Se você procura um imóvel diferenciado, com localização estratégica e uma vista que transforma o dia a dia, esta cobertura merece sua atenção. Entre em contato para mais informações e agende sua visita.
+
+---
+
+## Cobertura à Venda com 4 quartos, 140m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/115627147297811/nwjppmy2yjjjmtk5yjgzmwix_md.jpg)
+
+- **Código:** 10708
+- **Finalidade:** Venda
+- **Tipo:** Cobertura
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 2.100.000
+- **Quartos:** 4
+- **Banheiros:** 6
+- **Vagas:** 2
+- **Área:** 140 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/cobertura-a-venda-4-quartos-centro-guarapari-es-140m2-id-10708
+
+**Descrição:**
+
+Imagine morar em um apartamento amplo, com uma vista maravilhosa para o mar e a poucos passos de uma das praias mais charmosas de Guarapari! Localizado de frente para a Praia das Virtudes, este imóvel reúne espaço, conforto e sofisticação para proporcionar uma experiência única de moradia. Características do imóvel: - 140 m² de área privativa; - 04 suítes com varanda; - 03 suítes com hidromassagem; - 06 banheiros; - Ampla sala de estar; - Varanda com maravilhosa vista para o mar; - Cozinha com armários embutidos; - Banheiro social; - Dependência completa de empregada; - 02 vagas de garagem. Sobre o edifício: - Prédio com elevadores; - Localização privilegiada; - De frente para a Praia das Virtudes. Um imóvel diferenciado, ideal para quem valoriza amplitude, privacidade e uma localização especial, seja para morar com a família ou desfrutar de momentos inesquecíveis no litoral capixaba. Agende sua visita!
 
 ---
 
