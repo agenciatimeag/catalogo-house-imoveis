@@ -1,18 +1,19 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 28/12/2026 às 16:35. Total de imóveis disponíveis: 946.
-Venda: 914. Aluguel: 32.
+Atualizado em 29/12/2026 às 13:54. Total de imóveis disponíveis: 944.
+Venda: 912. Aluguel: 32.
 
 ## O que mudou desde a última atualização
 
 - Novos imóveis: 1
 - Saíram do site (vendidos, alugados ou retirados): 3
-- Mudaram de preço: 0
+- Mudaram de preço: 1
+  - Apartamento à Venda com 3 quartos, 116m²: de R$ 750.000 para R$ 850.000
 
 Imóveis que não estão mais disponíveis:
-- Apartamento à Venda com 4 quartos, 170m² (código Venda-9212) — INDISPONÍVEL
-- Apartamento à Venda com 2 quartos, 75m² (código Venda-10542) — INDISPONÍVEL
-- Apartamento para Alugar com 2 quartos, 75m² (código Aluguel-10542) — INDISPONÍVEL
+- Apartamento à Venda com 3 quartos, 100m² (código Venda-10541) — INDISPONÍVEL
+- Apartamento à Venda com 3 quartos, 121m² (código Venda-6) — INDISPONÍVEL
+- Apartamento à Venda com 3 quartos, 114m² (código Venda-9401) — INDISPONÍVEL
 
 ---
 
@@ -2592,28 +2593,6 @@ Apartamento de 3 Quartos no Centro de Guarapari, Próximo às Principais Praias 
 
 ---
 
-## Apartamento à Venda com 3 quartos, 100m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305372558630701/rgcpdkc2yja1n2ezowuzyjbh_md.jpg)
-
-- **Código:** 10541
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Centro, Guarapari/ES
-- **Preço:** R$ 820.000
-- **Quartos:** 3
-- **Banheiros:** 3
-- **Vagas:** 1
-- **Área:** 100 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-centro-guarapari-es-100m2-id-10541
-
-**Descrição:**
-
-Uma excelente oportunidade para quem busca espaço, conforto e praticidade. Este apartamento amplo e mobiliado conta com 03 quartos, sendo 01 suíte, 01 banheiro social, sala conjugada com copa, varanda, cozinha, área de serviço e dependência de empregada. O imóvel possui ventilação cruzada, proporcionando ambientes mais arejados e agradáveis, além de uma excelente distribuição dos espaços. Com localização privilegiada no Centro de Guarapari, você estará próximo a comércios, restaurantes, serviços e tudo o que precisa para tornar sua rotina mais prática. Um apartamento completo, amplo e pronto para morar, ideal para quem valoriza conforto, localização e comodidade. Agende sua visita e venha conhecer!
-
----
-
 ## Apartamento à Venda com 2 quartos, 93m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/97032888834154/vpk3gq2yjfhywq3odq0ndaz_md.jpg)
@@ -2633,6 +2612,28 @@ Uma excelente oportunidade para quem busca espaço, conforto e praticidade. Este
 **Descrição:**
 
 Apartamento de 2 quartos no Centro de Guarapari, a apenas 120 passos do mar! De R$ 830.000 por R$ 790.000. Uma excelente oportunidade para quem busca praticidade e qualidade de vida no litoral. Com sol da manhã, o imóvel dispõe de dois quartos, suíte canadense, opção de banheiro adicional, sala de estar e jantar, varanda com rede de proteção, cozinha com armários e área de serviço, além de uma vaga de garagem não demarcada. Localização privilegiada próxima às praias, restaurantes, padarias, supermercados, farmácias e comércio local. Ideal para moradia, veraneio ou investimento imobiliário. Agende sua visita! Conforme matrícula, o apartamento possui 93,45 m² de área de construção, totalizando 120,70 m² com a vaga.
+
+---
+
+## Apartamento à Venda com 2 quartos, 55m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17298100369732844/aefocgk2yja1nwrkmzvjzju4_md.jpg)
+
+- **Código:** 9863
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Centro, Guarapari/ES
+- **Preço:** R$ 850.000
+- **Quartos:** 2
+- **Banheiros:** 2
+- **Vagas:** 2
+- **Área:** 55 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-2-quartos-centro-guarapari-es-55m2-id-9863
+
+**Descrição:**
+
+Apartamento 2 Quartos com Vista Mar na Praia das Castanheiras Viva o melhor do Centro de Guarapari em um apartamento que combina conforto, elegância e localização privilegiada. Este belo imóvel conta com 2 quartos, sendo 1 suíte, além de uma ampla sala de estar integrada à cozinha por uma bancada americana moderna e funcional, perfeita para reunir amigos e família. O apartamento possui vista encantadora para o mar da Praia das Castanheiras e frente para a piscina, proporcionando uma atmosfera de lazer e tranquilidade todos os dias. Com duas vagas de garagem e acesso a uma completa área de lazer, o morador desfruta de conforto, praticidade e qualidade de vida - tudo isso a poucos passos da praia, restaurantes e comércios locais. Ideal tanto para moradia quanto para investimento, este é o imóvel que une localização nobre, estrutura moderna e uma vista de tirar o fôlego. Entre em contato com nossos corretores e agende sua visita!
 
 ---
 
@@ -7071,28 +7072,6 @@ Se você busca qualidade de vida, conforto e a tranquilidade de viver perto da n
 
 ---
 
-## Apartamento à Venda com 3 quartos, 114m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17293098360462550/jpwibws2yja1nge0ogrhndjk_md.jpg)
-
-- **Código:** 9401
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Nova Guarapari, Guarapari/ES
-- **Preço:** R$ 900.000
-- **Quartos:** 3
-- **Banheiros:** 3
-- **Vagas:** 2
-- **Área:** 114 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-nova-guarapari-guarapari-es-114m2-id-9401
-
-**Descrição:**
-
-Apartamento de 03 Quartos com 02 vagas e linda vista para a lagoa à venda na Enseada Azul / Nova Guarapari Apartamento de 03 Quartos com 02 vagas e linda vista para a lagoa à venda na Enseada Azul / Nova Guarapari Localizado na Enseada Azul / Nova Guarapari, bairro totalmente residencial com presença de diversos grandes investimentos imobiliários e alta valorização de mercado. Imóvel amplo composto por 03 quartos (sendo 01 suíte), sala, cozinha, área de serviço com dependência completa de empregada, banheiro social e varanda gourmet com linda vista para a lagoa e pequena vista mar. Possui 02 vagas de garagem marcadas. Prédio recém construído, com portaria 24 horas, elevadores e área de lazer completa. Enseada Azul / Nova Guarapari é uma área nobre de Guarapari, é formada pelas praias de Guaibura, Peracanga e Bacutia. Cenário formado por areias brancas, águas claras e mansas, morros e costões. Os mergulhadores também marcam presença, explorando o cargueiro alemão naufragado em 1942. A 300 metros da orla e a oito metros de profundidade, pode ser apreciado em detalhes, tamanha a transparência da água. Fica a sete quilômetros do Centro de Guarapari. Lugar ideal para quem procura paz em meio a uma natureza exuberante. Praia de Guaibura - É um reduto de pescadores que possui um visual bem rústico e agradável. Faz divisa com a Praia do Riacho. Indo em direção ao sul, vocês verão alguns condomínios e algumas casas. Possui o mar aberto, a ondulação é um pouco forte e costuma ventar bem. Praia de Pecaranga - Vizinha da Bacutia, Peracanga é uma praia bem longa, de mar tranquilo, cercada pela vegetação rasteira. Por ser uma praia longa e que está mais distante do circuito de badalação, costuma ser um lugar procurado por quem ser sossego e está em família. Praia de Bacutia - É uma das mais conhecidas de Guarapari e uma das mais procuradas entre os jovens. Ela não tem quiosques ou barracas, mas conta com vendedores ambulantes e pessoas que alugam guarda-sol e cadeiras. A praia tem mar calmo, areia de um tom amarelo escuro e água clara. No verão a praia fica cheia, mas em outros períodos do ano é mais tranquila. Está pensando em comprar seu imóvel? Você chegou ao lugar certo! A House Desenvolvimento Imobiliário possui excelentes oportunidades de apartamentos, casas, terrenos, chácaras, pontos comerciais, entre outros, e uma equipe de corretores qualificados, prontos para melhor te atender. Nossa imobiliária conta com 02 escritórios nos melhores pontos da cidade, um na Av. Beira Mar na Praia do Morro e outro na Rua Joaquim da Silva Lima no Centro de Guarapari. Trabalhamos com imóveis em toda a região, bairros como Centro, Praia do Morro, Enseada Azul, Nova Guarapari, Meaípe, Ipiranga, Kubistchek, Santa Margarida, Parque Areia Preta, São Judas Tadeu, Olaria, Muquiçaba, Itapebussu, Lagoa Funda, Sol Nascente, Fátima Cidade Jardim, Jardim Santa Rosa, Aeroporto, Jardim Boa Vista, Perocão, Santa Mônica, Setiba, entre outros..
-
----
-
 ## Apartamento à Venda com 3 quartos, 112m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17292757319789432/clhwfei2yja1ndhmndvkowm2_md.jpg)
@@ -7910,28 +7889,6 @@ O desejo de chegar na varanda e ver o mar já pode ser realizado nesse imóvel! 
 
 ---
 
-## Apartamento à Venda com 3 quartos, 121m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/19815107822922/0wwprcy2ywzimmq1njc5ntdl_md.jpg)
-
-- **Código:** 6
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 550.000
-- **Quartos:** 3
-- **Banheiros:** 3
-- **Vagas:** 1
-- **Área:** 121 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-121m2-id-6
-
-**Descrição:**
-
-Se você procura um apartamento espaçoso, com ambientes amplos, excelente localização e a comodidade de morar próximo ao mar, esta é uma ótima oportunidade! Localizado na Avenida Praiana, em uma das regiões mais valorizadas e desejadas de Guarapari, este imóvel se destaca pela distribuição generosa dos ambientes e pelo excelente aproveitamento dos espaços. O apartamento conta com uma ampla sala, que integra confortavelmente os ambientes de estar e jantar, além de uma varanda que proporciona ainda mais ventilação e luminosidade ao imóvel. A cozinha é espaçosa, com excelente área de trabalho, integrada à área de serviço. O imóvel também dispõe de dependência completa de empregada (DCE), oferecendo praticidade e versatilidade para o dia a dia. Na área íntima, são **3 quartos, sendo 1 suíte**, com dimensões confortáveis e boa distribuição interna. Outro diferencial é a vaga de garagem com box privativo, proporcionando espaço adicional para armazenamento e organização. O apartamento está localizado no segundo andar, com acesso por escadas, em um edifício residencial tranquilo, com apenas **2 apartamentos por andar**, garantindo maior privacidade aos moradores. Com aproximadamente **148,36 m² de área real total do apartamento**, além de **11,61 m² de área real total da garagem**, este imóvel reúne espaço, conforto e uma localização privilegiada na Avenida Praiana. Uma excelente oportunidade para quem valoriza apartamentos de planta ampla, ambientes generosos e uma localização estratégica em Guarapari.
-
----
-
 ## Apartamento à Venda com 3 quartos, 93m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17300242406802381/gt3ttxc2yja1njyzmdc3ytqz_md.jpg)
@@ -8702,28 +8659,6 @@ Localizado na Segunda Avenida da Praia do Morro, este imóvel é ideal para quem
 
 ---
 
-## Apartamento à Venda com 3 quartos, 116m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17303576680433031/2shj6y2yja1nzmznzm1zdvk_md.jpg)
-
-- **Código:** 10365
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 750.000
-- **Quartos:** 3
-- **Banheiros:** 3
-- **Vagas:** 1
-- **Área:** 116 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-116m2-id-10365
-
-**Descrição:**
-
-Apartamento 03 quartos - Vista lateral do mar - Ventilação cruzada e iluminação natural Amplitude, conforto e a brisa do mar esperando por você! Este excelente apartamento encanta pela sua metragem generosa e pelos ambientes amplos, bem distribuídos e extremamente confortáveis. Com vista lateral para o mar, o imóvel oferece uma atmosfera leve e agradável, beneficiada pela excelente iluminação natural e ventilação cruzada proporcionadas pelas varandas e amplas aberturas. São 3 quartos independentes, sendo 1 suíte, além de banheiro social. A área social se destaca pelas espaçosas salas de estar e jantar, perfeitas para receber familiares e amigos com todo o conforto. A cozinha equipada oferece praticidade para o dia a dia e é complementada por uma área de serviço funcional e uma DCE completa (dependência completa de empregada), agregando ainda mais versatilidade e comodidade ao imóvel. A combinação entre a ampla metragem, a luminosidade natural e a constante circulação de ar torna cada ambiente ainda mais acolhedor e agradável durante todas as estações do ano. O apartamento conta ainda com 1 vaga de garagem, e o edifício dispõe de dois elevadores, garantindo praticidade e comodidade aos moradores. Uma oportunidade única para quem busca espaço, conforto e a qualidade de vida de viver próximo ao mar. Agende sua visita e descubra todo o potencial deste incrível apartamento. Tatiane Corretora de Imóveis - Transformando sonhos em endereços.
-
----
-
 ## Apartamento à Venda com 3 quartos, 110m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17297582795733046/svlsdhy2yja1nwjjyzzjnmvk_md.jpg)
@@ -9274,6 +9209,28 @@ Apartamento Pronto para Morar - em Guarapari Aproveite essa oportunidade Apartam
 **Descrição:**
 
 Apartamento 2 quartos (1 suíte) com vista mar e lazer - a uma rua da Praia do Morro Apartamento à venda na Praia do Morro, em Guarapari, com localização privilegiada - situado na segunda rua da praia, a poucos metros da orla e com fácil acesso à areia. Ideal para quem procura praticidade e conforto em uma das regiões mais valorizadas da cidade. O imóvel possui 2 quartos, sendo 1 suíte, sala ampla com varanda e vista para o mar, proporcionando ótima ventilação e luminosidade. A cozinha conta com armários planejados e é integrada à área de serviço. Dispõe ainda de 1 vaga de garagem e está localizado em prédio com excelente área de lazer, composta por piscina, churrasqueira, sauna e salão de festas - ideal para momentos de descanso e convivência com a família. A proximidade com a praia, padarias, mercados, restaurantes e diversos outros serviços torna este apartamento uma ótima opção para moradia, segunda residência ou investimento em locações de temporada. Documentação regularizada. Visitas com agendamento.
+
+---
+
+## Apartamento à Venda com 3 quartos, 116m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17303576680433031/2shj6y2yja1nzmznzm1zdvk_md.jpg)
+
+- **Código:** 10365
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 850.000
+- **Quartos:** 3
+- **Banheiros:** 3
+- **Vagas:** 1
+- **Área:** 116 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-116m2-id-10365
+
+**Descrição:**
+
+Apartamento 03 quartos - Vista lateral do mar - Ventilação cruzada e iluminação natural Amplitude, conforto e a brisa do mar esperando por você! Este excelente apartamento encanta pela sua metragem generosa e pelos ambientes amplos, bem distribuídos e extremamente confortáveis. Com vista lateral para o mar, o imóvel oferece uma atmosfera leve e agradável, beneficiada pela excelente iluminação natural e ventilação cruzada proporcionadas pelas varandas e amplas aberturas. São 3 quartos independentes, sendo 1 suíte, além de banheiro social. A área social se destaca pelas espaçosas salas de estar e jantar, perfeitas para receber familiares e amigos com todo o conforto. A cozinha equipada oferece praticidade para o dia a dia e é complementada por uma área de serviço funcional e uma DCE completa (dependência completa de empregada), agregando ainda mais versatilidade e comodidade ao imóvel. A combinação entre a ampla metragem, a luminosidade natural e a constante circulação de ar torna cada ambiente ainda mais acolhedor e agradável durante todas as estações do ano. O apartamento conta ainda com 1 vaga de garagem, e o edifício dispõe de dois elevadores, garantindo praticidade e comodidade aos moradores. Uma oportunidade única para quem busca espaço, conforto e a qualidade de vida de viver próximo ao mar. Agende sua visita e descubra todo o potencial deste incrível apartamento. Tatiane Corretora de Imóveis - Transformando sonhos em endereços.
 
 ---
 
