@@ -1,19 +1,17 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 29/12/2026 às 13:54. Total de imóveis disponíveis: 944.
-Venda: 912. Aluguel: 32.
+Atualizado em 30/12/2026 às 15:01. Total de imóveis disponíveis: 943.
+Venda: 912. Aluguel: 31.
 
 ## O que mudou desde a última atualização
 
-- Novos imóveis: 1
-- Saíram do site (vendidos, alugados ou retirados): 3
+- Novos imóveis: 0
+- Saíram do site (vendidos, alugados ou retirados): 1
 - Mudaram de preço: 1
-  - Apartamento à Venda com 3 quartos, 116m²: de R$ 750.000 para R$ 850.000
+  - Apartamento à Venda com 3 quartos, 107m²: de R$ 1.800.000 para R$ 1.950.000
 
 Imóveis que não estão mais disponíveis:
-- Apartamento à Venda com 3 quartos, 100m² (código Venda-10541) — INDISPONÍVEL
-- Apartamento à Venda com 3 quartos, 121m² (código Venda-6) — INDISPONÍVEL
-- Apartamento à Venda com 3 quartos, 114m² (código Venda-9401) — INDISPONÍVEL
+- Apartamento para Alugar com 3 quartos, 94m² (código Aluguel-9854) — INDISPONÍVEL
 
 ---
 
@@ -100,28 +98,6 @@ Apartamento novo dois quartos, suite, mobiliado, lazer completo, centro de Guara
 **Descrição:**
 
 Que belíssimo imóvel temos aqui!!! Do tipo que encanta as pessoas mais exigentes! Quer espaço? Temos aqui... Quer um prédio novo, com lazer imersivo na cobertura? Temos também! A localização é importante pra você? Aqui vc está a poucos passos da Praia na Avenida principal do Centro da Cidade de Guarapari! Ou seja, a localização despensa qualquer tipo de comentário! Estamos falando de um prédio novo (entregue em 2017), moderno, clean, espaçoso, com excelente localização e com algumas modificações na planta original que entregam muito além do que se espera! É um imóvel sem defeito! Capaz de agradar clientes exigentes e de bom gosto! Tipo você! O imóvel já tem um mobiliário capaz de atender sua demanda, já passou por uma modificação gerando ainda mais versatilidade ao apartamento! E tudo isso com um valor por metro quadrado justo e acessível a uma negociação! Vamos conferir de perto essa opção aqui no Centro de Guarapari? Que tal chamar as Praias da Região de seu quintal particular? Não perde tempo não, agende sua visita e venha se encantar por esse imóvel!
-
----
-
-## Apartamento para Alugar com 3 quartos, 94m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17298010116322855/fo9ys9k2yja1nwq3otjjmdrl_md.jpg)
-
-- **Código:** 9854
-- **Finalidade:** Aluguel
-- **Tipo:** Apartamento
-- **Bairro:** Centro, Guarapari/ES
-- **Preço:** R$ 4.500
-- **Quartos:** 3
-- **Banheiros:** 2
-- **Vagas:** 2
-- **Área:** 94 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-para-alugar-3-quartos-centro-guarapari-es-94m2-id-9854
-
-**Descrição:**
-
-Amplo e arejado apartamento com 3 quartos, sendo 1 suíte, em excelente localização no Centro de Guarapari. O imóvel conta com 2 varandas com vista para o mar, ideal para quem busca conforto e qualidade de vida. Com sol da manhã e ventilação nordeste, oferece ambientes iluminados e agradáveis o dia todo. Possui 2 vagas de garagem cobertas e box privativo para armazenamento extra. Prédio bem localizado, próximo a supermercados, bancos, farmácias e aos principais comércios da cidade, tudo a poucos passos de distância. Entre em contato para mais informações ou agende uma visita com um de nossos corretores!
 
 ---
 
@@ -12455,28 +12431,6 @@ Frente mar na Praia do Morro: conforto, espaço e uma vista incrível todos os d
 
 ---
 
-## Apartamento à Venda com 3 quartos, 107m²
-
-![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305165370943845/cr94mpq2yja1nzk2yjzkmmjh_md.jpg)
-
-- **Código:** 10521
-- **Finalidade:** Venda
-- **Tipo:** Apartamento
-- **Bairro:** Praia do Morro, Guarapari/ES
-- **Preço:** R$ 1.800.000
-- **Quartos:** 3
-- **Banheiros:** 2
-- **Vagas:** 2
-- **Área:** 107 m²
-- **Status:** Disponível
-- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-107m2-id-10521
-
-**Descrição:**
-
-Descubra o privilégio de viver em um dos empreendimentos mais desejados de Guarapari. Um novo conceito de moradia, unindo arquitetura contemporânea, conforto e uma localização estratégica na charmosa Praia da Cerca, ao lado da tradicional Praia do Morro. Desde o seu lançamento, o empreendimento se destacou por antecipar o potencial de valorização da região, tornando-se referência para quem busca qualidade de vida e excelente investimento. Projetado para proporcionar bem-estar em todos os momentos, o condomínio conta com duas torres e uma completa estrutura de lazer distribuída em diferentes ambientes, oferecendo aos moradores a sensação de viver em um verdadeiro clube particular. O apartamento anunciado está localizado em andar elevado, proporcionando uma vista privilegiada para o mar e para a belíssima Praia da Cerca, um dos cenários mais tranquilos e agradáveis de Guarapari, ideal para momentos de lazer, descanso e convivência em família. Além da vista espetacular, o imóvel oferece acabamento de alto padrão, ambientes modernos e toda a qualidade construtiva que consolidou o edifício como um dos empreendimentos mais valorizados da cidade. Se você procura um imóvel que reúna conforto, exclusividade, localização privilegiada e excelente potencial de valorização, esta é uma oportunidade que merece sua atenção. Agende uma visita e venha conhecer de perto tudo o que este incrível empreendimento tem a oferecer. Seu novo lar, de frente para uma das praias mais bonitas de Guarapari, espera por você.
-
----
-
 ## Apartamento à Venda com 3 quartos, 106m²
 
 ![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17300264862715556/f8a0ls02yja1njy0nzcyotu4_md.jpg)
@@ -12692,6 +12646,28 @@ Cobertura Duplex de Alto Padrão | 243 m² de Exclusividade e Sofisticação Viv
 **Descrição:**
 
 Descubra o equilíbrio perfeito entre conforto, elegância e localização neste incrível apartamento de 4 quartos, sendo 2 suítes, ideal para quem busca viver com qualidade e sofisticação. Com uma ampla área interna, o imóvel foi projetado para oferecer praticidade e bem-estar em cada detalhe. A sala de estar integrada à varanda proporciona uma vista panorâmica deslumbrante da praia, permitindo apreciar o nascer e o pôr do sol em um cenário privilegiado. O apartamento conta com duas vagas de garagem, garantindo conveniência e segurança para você e sua família. Localizado em uma das regiões mais valorizadas da orla, o imóvel está próximo aos principais comércios, restaurantes, serviços e pontos turísticos da praia, oferecendo praticidade e facilidade no dia a dia. Viva momentos únicos e desfrute do melhor que o litoral pode oferecer em um endereço que une exclusividade, conforto e uma vista inesquecível. Entre em contato e agende sua visita. Seu novo lar à beira-mar está esperando por você.
+
+---
+
+## Apartamento à Venda com 3 quartos, 107m²
+
+![Foto](https://cdn3.praedium.com.br/16499E6JLLXqVykQWW2/17305165370943845/cr94mpq2yja1nzk2yjzkmmjh_md.jpg)
+
+- **Código:** 10521
+- **Finalidade:** Venda
+- **Tipo:** Apartamento
+- **Bairro:** Praia do Morro, Guarapari/ES
+- **Preço:** R$ 1.950.000
+- **Quartos:** 3
+- **Banheiros:** 2
+- **Vagas:** 2
+- **Área:** 107 m²
+- **Status:** Disponível
+- **Link:** https://houseimoveis.imb.br/imovel/apartamento-a-venda-3-quartos-praia-do-morro-guarapari-es-107m2-id-10521
+
+**Descrição:**
+
+Descubra o privilégio de viver em um dos empreendimentos mais desejados de Guarapari. Um novo conceito de moradia, unindo arquitetura contemporânea, conforto e uma localização estratégica na charmosa Praia da Cerca, ao lado da tradicional Praia do Morro. Desde o seu lançamento, o empreendimento se destacou por antecipar o potencial de valorização da região, tornando-se referência para quem busca qualidade de vida e excelente investimento. Projetado para proporcionar bem-estar em todos os momentos, o condomínio conta com duas torres e uma completa estrutura de lazer distribuída em diferentes ambientes, oferecendo aos moradores a sensação de viver em um verdadeiro clube particular. O apartamento anunciado está localizado em andar elevado, proporcionando uma vista privilegiada para o mar e para a belíssima Praia da Cerca, um dos cenários mais tranquilos e agradáveis de Guarapari, ideal para momentos de lazer, descanso e convivência em família. Além da vista espetacular, o imóvel oferece acabamento de alto padrão, ambientes modernos e toda a qualidade construtiva que consolidou o edifício como um dos empreendimentos mais valorizados da cidade. Se você procura um imóvel que reúna conforto, exclusividade, localização privilegiada e excelente potencial de valorização, esta é uma oportunidade que merece sua atenção. Agende uma visita e venha conhecer de perto tudo o que este incrível empreendimento tem a oferecer. Seu novo lar, de frente para uma das praias mais bonitas de Guarapari, espera por você.
 
 ---
 
