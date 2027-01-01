@@ -1,6 +1,6 @@
 # Catálogo de imóveis da House Imobiliária (Guarapari/ES)
 
-Atualizado em 31/12/2026 às 13:55. Total de imóveis disponíveis: 943.
+Atualizado em 01/01/2027 às 14:02. Total de imóveis disponíveis: 943.
 Venda: 912. Aluguel: 31.
 
 ## O que mudou desde a última atualização
